@@ -846,3 +846,86 @@
     }
 
 }
+/* ======================================
+   KTS CONSTRUCTION - MOVING BRAND NAME
+====================================== */
+
+.kts-header .kts-moving-brand-container {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    container-type: inline-size;
+}
+
+.kts-header .kts-moving-brand {
+    display: block;
+    width: max-content;
+
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    white-space: nowrap;
+
+    color: #D4AF37;
+
+    text-shadow:
+        0 0 5px rgba(212, 175, 55, 0.6),
+        0 0 10px rgba(212, 175, 55, 0.4);
+
+    animation:
+        ktsBrandMovement 4s ease-in-out infinite alternate;
+}
+
+/* CONTINUOUS LEFT AND RIGHT MOVEMENT */
+
+@keyframes ktsBrandMovement {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(
+            max(0px, calc(100cqw - 100%))
+        );
+    }
+
+}
+
+/* LAPTOP AND TABLET RESPONSIVE */
+
+@media (max-width: 1200px) {
+
+    .kts-header .kts-moving-brand {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .kts-header .kts-moving-brand-container {
+        width: 100%;
+        flex: none;
+    }
+
+    .kts-header .kts-moving-brand {
+        font-size: 14px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-header .kts-moving-brand {
+        animation: none !important;
+        margin: 0 auto;
+    }
+
+}

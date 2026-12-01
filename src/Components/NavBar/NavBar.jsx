@@ -14,35 +14,35 @@ export const NavBar = () => {
   };
 
   const services = [
-  {
-    name: "Residential Construction",
-    path: "/services/residential-construction"
-  },
-  {
-    name: "Commercial Construction",
-    path: "/services/commercial-construction"
-  },
-  {
-    name: "Interior Design & Estimation",
-    path: "/services/interior-design"
-  },
-  {
-    name: "2D Plan & 3D Elevation",
-    path: "/services/architectural-design"
-  },
-  {
-    name: "Renovations",
-    path: "/services/renovations"
-  },
-  {
-    name: "Construction Consulting",
-    path: "/services/consulting"
-  },
-  {
-    name: "Real Estate",
-    path: "/real-estate"
-  }
-];
+    {
+      name: "Residential Construction",
+      path: "/services/residential-construction"
+    },
+    {
+      name: "Commercial Construction",
+      path: "/services/commercial-construction"
+    },
+    {
+      name: "Interior Design & Estimation",
+      path: "/services/interior-design"
+    },
+    {
+      name: "2D Plan & 3D Elevation",
+      path: "/services/architectural-design"
+    },
+    {
+      name: "Renovations",
+      path: "/services/renovations"
+    },
+    {
+      name: "Construction Consulting",
+      path: "/services/consulting"
+    },
+    {
+      name: "Real Estate",
+      path: "/real-estate"
+    }
+  ];
 
   return (
     <header className="kts-header">
@@ -62,6 +62,16 @@ export const NavBar = () => {
           <a href="tel:+916383263524">
             63832 63524
           </a>
+
+        </div>
+
+        {/* KTS CONSTRUCTION MOVING TEXT */}
+
+        <div className="kts-moving-brand-container">
+
+          <span className="kts-moving-brand">
+            KTS CONSTRUCTION
+          </span>
 
         </div>
 
@@ -165,8 +175,6 @@ export const NavBar = () => {
             </ul>
 
           </li>
-
-          
 
           <li>
             <NavLink to="/projects" onClick={closeMenu}>
