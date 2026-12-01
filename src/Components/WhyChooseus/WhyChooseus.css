@@ -1,0 +1,1204 @@
+/* =========================================
+   KTS CONSTRUCTION - WHY CHOOSE US
+   BURGUNDY | GOLD | SILVER | GLOSSY BLUE
+========================================= */
+
+.kts-why {
+    --burgundy: #581C36;
+    --wine: #93415C;
+    --deep-burgundy: #350817;
+    --gold: #D4AF37;
+    --silver: #C0C0C0;
+    --blue: #007BFF;
+    --glow-blue: #00BFFF;
+    --dark-blue: #06234F;
+    --white: #FFFFFF;
+
+    --gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2 0%,
+        #F5D76E 25%,
+        #D4AF37 45%,
+        #FFF1A3 65%,
+        #A67812 100%
+    );
+
+    --silver-gradient: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #E8EBEF 22%,
+        #A5ACB5 45%,
+        #FFFFFF 52%,
+        #D9DDE3 72%,
+        #969DA7 90%,
+        #FFFFFF 100%
+    );
+
+    --blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    padding: 100px 5%;
+
+    background: linear-gradient(
+        135deg,
+        #350817 0%,
+        #581C36 30%,
+        #701C40 50%,
+        #581C36 75%,
+        #350817 100%
+    );
+
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.kts-why *,
+.kts-why *::before,
+.kts-why *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   BACKGROUND LIGHT EFFECT
+========================================= */
+
+.kts-why::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 15%,
+            rgba(147, 65, 92, 0.5),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 85% 80%,
+            rgba(0, 123, 255, 0.08),
+            transparent 45%
+        );
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* SECTION BOTTOM BLUE LIGHT */
+
+.kts-why::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 20px rgba(0, 123, 255, 0.5);
+
+    animation: ktsWhyLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsWhyLight {
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.kts-why-container {
+    width: 100%;
+    max-width: 1500px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.kts-why-heading {
+    max-width: 850px;
+    text-align: center;
+    margin: 0 auto 55px;
+}
+
+/* GOLD SUBTITLE */
+
+.kts-why-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    color: #F5D76E;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 22px;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.35);
+}
+
+.kts-why-label span {
+    width: 35px;
+    height: 2px;
+
+    flex-shrink: 0;
+
+    background: var(--gold-gradient);
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+/* METALLIC SILVER HEADING */
+
+.kts-why-heading h2 {
+    position: relative;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #E8EBEF;
+
+    background: var(--silver-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-size: clamp(32px, 4vw, 55px);
+    font-weight: 700;
+
+    line-height: 1.2;
+    letter-spacing: -1px;
+
+    margin: 0 0 38px;
+
+    filter:
+        drop-shadow(0 1px 1px rgba(255, 255, 255, 0.3))
+        drop-shadow(0 4px 4px rgba(53, 8, 23, 0.7));
+}
+
+.kts-why-heading h2 span {
+    color: #FFFFFF;
+
+    background: linear-gradient(
+        180deg,
+        #FFFFFF,
+        #D9E4F2,
+        #A5ACB5,
+        #FFFFFF,
+        #C8D5E8
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(
+        0 2px 4px rgba(0, 123, 255, 0.5)
+    );
+}
+
+/* BLUE LIGHT UNDER HEADING */
+
+.kts-why-heading h2::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: -16px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 75%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 5px #00BFFF,
+        0 0 12px rgba(0, 123, 255, 0.6);
+
+    animation: ktsWhyLight 5s linear infinite;
+}
+
+.kts-why-heading p {
+    max-width: 680px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin: 0 auto;
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.kts-why-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.9fr)
+        minmax(0, 1.3fr);
+
+    align-items: stretch;
+    gap: 35px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+/* =========================================
+   LEFT SIDE IMAGE
+========================================= */
+
+.kts-why-image {
+    position: relative;
+
+    min-width: 0;
+    min-height: 580px;
+
+    border: 1px solid #67D6FF;
+    border-radius: 10px;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    background: var(--deep-burgundy);
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.35),
+        0 0 25px rgba(0, 123, 255, 0.15),
+        0 15px 40px rgba(53, 8, 23, 0.5);
+
+    transition: box-shadow 0.4s ease;
+}
+
+.kts-why-image img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+
+    transition: transform 1s ease;
+}
+
+.kts-why-image:hover img {
+    transform: scale(1.08);
+}
+
+.kts-why-image:hover {
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.7),
+        0 0 35px rgba(0, 123, 255, 0.35);
+}
+
+/* =========================================
+   BURGUNDY IMAGE OVERLAY
+========================================= */
+
+.kts-why-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(53, 8, 23, 0.08) 0%,
+        rgba(88, 28, 54, 0.15) 30%,
+        rgba(53, 8, 23, 0.65) 65%,
+        rgba(53, 8, 23, 0.98) 100%
+    );
+
+    pointer-events: none;
+}
+
+/* =========================================
+   IMAGE CONTENT
+========================================= */
+
+.kts-why-image-content {
+    position: absolute;
+
+    bottom: 45px;
+    left: 40px;
+    right: 40px;
+
+    z-index: 2;
+}
+
+.kts-why-image-content > span {
+    color: #F5D76E;
+
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+.kts-why-image-content h3 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #FFFFFF;
+
+    background: var(--silver-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-size: clamp(26px, 2.5vw, 40px);
+    line-height: 1.3;
+    font-weight: 700;
+
+    margin: 18px 0;
+
+    filter: drop-shadow(
+        0 3px 4px rgba(53, 8, 23, 0.8)
+    );
+}
+
+.kts-why-image-content p {
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+/* =========================================
+   GLOSSY BLUE IMAGE BORDER
+========================================= */
+
+.kts-why-image-border {
+    position: absolute;
+    inset: 18px;
+
+    border: 1px solid rgba(103, 214, 255, 0.65);
+    border-radius: 6px;
+
+    pointer-events: none;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.35),
+        inset 0 0 8px rgba(0, 123, 255, 0.12);
+
+    transition:
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* TOP LEFT CORNER LIGHT */
+
+.kts-why-image-border::before {
+    content: "";
+
+    position: absolute;
+    top: -1px;
+    left: -1px;
+
+    width: 70px;
+    height: 70px;
+
+    border-top: 2px solid #D5F8FF;
+    border-left: 2px solid #D5F8FF;
+
+    border-radius: 6px 0 0 0;
+
+    filter: drop-shadow(
+        0 0 6px #00BFFF
+    );
+}
+
+/* BOTTOM RIGHT CORNER LIGHT */
+
+.kts-why-image-border::after {
+    content: "";
+
+    position: absolute;
+    bottom: -1px;
+    right: -1px;
+
+    width: 70px;
+    height: 70px;
+
+    border-bottom: 2px solid #D5F8FF;
+    border-right: 2px solid #D5F8FF;
+
+    border-radius: 0 0 6px 0;
+
+    filter: drop-shadow(
+        0 0 6px #00BFFF
+    );
+}
+
+.kts-why-image:hover .kts-why-image-border {
+    border-color: #A5EEFF;
+
+    box-shadow:
+        0 0 12px #00BFFF,
+        inset 0 0 10px rgba(0, 123, 255, 0.3);
+}
+
+/* =========================================
+   RIGHT SIDE FEATURE GRID
+========================================= */
+
+.kts-why-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+
+    min-width: 0;
+}
+
+/* =========================================
+   PREMIUM BURGUNDY GLASS CARDS
+========================================= */
+
+.kts-why-card {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding: 25px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(147, 65, 92, 0.45),
+        rgba(88, 28, 54, 0.65),
+        rgba(53, 8, 23, 0.90)
+    );
+
+    border: 1px solid
+        rgba(192, 192, 192, 0.25);
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 25px rgba(53, 8, 23, 0.25),
+        inset 0 1px 1px rgba(255, 255, 255, 0.12);
+
+    transition:
+        background 0.4s ease,
+        border-color 0.4s ease,
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* GLASS TOP REFLECTION */
+
+.kts-why-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        140deg,
+        rgba(255, 255, 255, 0.06),
+        transparent 45%
+    );
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* MOVING CARD SHINE */
+
+.kts-why-card::after {
+    content: "";
+
+    position: absolute;
+
+    top: -30%;
+    left: -100%;
+
+    width: 40%;
+    height: 160%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.12),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    pointer-events: none;
+
+    transition: left 0.9s ease;
+}
+
+.kts-why-card:hover::after {
+    left: 150%;
+}
+
+/* CARD HOVER */
+
+.kts-why-card:hover {
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #581C36,
+        #350817
+    );
+
+    border-color: #67D6FF;
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.65),
+        0 0 25px rgba(0, 123, 255, 0.3),
+        0 15px 30px rgba(53, 8, 23, 0.4);
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.kts-why-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+/* =========================================
+   METALLIC GOLD ICON BOX
+========================================= */
+
+.kts-why-icon {
+    position: relative;
+
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--gold-gradient);
+
+    color: #350817;
+
+    border: 1px solid #FFF1A3;
+    border-radius: 9px;
+
+    box-shadow:
+        0 0 10px rgba(212, 175, 55, 0.3),
+        inset 0 1px 3px rgba(255, 255, 255, 0.7),
+        inset 0 -2px 4px rgba(166, 120, 18, 0.4);
+
+    transition:
+        background 0.4s ease,
+        color 0.4s ease,
+        border-color 0.4s ease,
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* GLOSSY BLUE ICON HOVER */
+
+.kts-why-card:hover .kts-why-icon {
+    background: var(--blue-gradient);
+
+    border-color: #67D6FF;
+    color: #FFFFFF;
+
+    transform: rotate(-6deg);
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 18px rgba(0, 123, 255, 0.65),
+        inset 0 1px 3px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 4px rgba(0, 191, 255, 0.6);
+}
+
+.kts-why-icon svg {
+    transition: transform 0.4s ease;
+}
+
+.kts-why-card:hover .kts-why-icon svg {
+    transform: scale(1.12);
+}
+
+/* =========================================
+   METALLIC CARD NUMBER
+========================================= */
+
+.kts-why-number {
+    color: #C0C0C0;
+
+    background: var(--silver-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+
+    transition: filter 0.4s ease;
+}
+
+.kts-why-card:hover .kts-why-number {
+    background: var(--gold-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    filter: drop-shadow(
+        0 0 6px rgba(212, 175, 55, 0.5)
+    );
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.kts-why-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #E8EBEF;
+
+    background: var(--silver-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    margin: 0 0 14px;
+
+    overflow-wrap: break-word;
+
+    filter: drop-shadow(
+        0 2px 2px rgba(53, 8, 23, 0.5)
+    );
+}
+
+.kts-why-card p {
+    color: #F0E5EB;
+
+    font-size: 13px;
+    font-weight: 400;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================================
+   ANIMATED BLUE CARD BOTTOM BORDER
+========================================= */
+
+.kts-why-card-line {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 15px #007BFF;
+
+    transition: width 0.5s ease;
+
+    animation: ktsWhyLight 4s linear infinite;
+}
+
+.kts-why-card:hover .kts-why-card-line {
+    width: 100%;
+}
+
+/* =========================================
+   BOTTOM HIGHLIGHTS
+========================================= */
+
+.kts-why-highlights {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    margin-top: 65px;
+    padding: 35px 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(147, 65, 92, 0.25),
+        rgba(53, 8, 23, 0.7)
+    );
+
+    border: 1px solid
+        rgba(103, 214, 255, 0.35);
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 12px rgba(0, 123, 255, 0.15),
+        inset 0 1px 1px rgba(255, 255, 255, 0.1);
+
+    overflow: hidden;
+}
+
+/* TOP LIGHT REFLECTION */
+
+.kts-why-highlights::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow: 0 0 8px #00BFFF;
+
+    animation: ktsWhyLight 5s linear infinite;
+}
+
+/* INDIVIDUAL HIGHLIGHT */
+
+.kts-why-highlight {
+    position: relative;
+
+    min-width: 0;
+
+    text-align: center;
+    padding: 10px 20px;
+
+    border-right: 1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+.kts-why-highlight:last-child {
+    border-right: none;
+}
+
+/* METALLIC GOLD NUMBERS */
+
+.kts-why-highlight h3 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #F5D76E;
+
+    background: var(--gold-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-size: clamp(35px, 4vw, 60px);
+    font-weight: 700;
+    line-height: 1.15;
+
+    margin: 0 0 15px;
+
+    filter: drop-shadow(
+        0 3px 4px rgba(212, 175, 55, 0.25)
+    );
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+.kts-why-highlight:hover h3 {
+    transform: translateY(-5px);
+
+    filter: drop-shadow(
+        0 0 10px rgba(212, 175, 55, 0.6)
+    );
+}
+
+.kts-why-highlight p {
+    color: #E8EBEF;
+
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+
+    margin: 0;
+
+    overflow-wrap: break-word;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .kts-why-layout {
+        gap: 25px;
+    }
+
+    .kts-why-grid {
+        gap: 15px;
+    }
+
+    .kts-why-card {
+        padding: 22px;
+    }
+
+    .kts-why-card h3 {
+        font-size: 20px;
+    }
+
+    .kts-why-image-content {
+        left: 30px;
+        right: 30px;
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .kts-why {
+        padding: 80px 5%;
+    }
+
+    .kts-why-layout {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 30px;
+    }
+
+    .kts-why-image {
+        min-height: 450px;
+    }
+
+    .kts-why-card {
+        padding: 25px;
+    }
+
+    .kts-why-highlights {
+        margin-top: 45px;
+    }
+
+    .kts-why-image-content h3 {
+        font-size: 35px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .kts-why {
+        padding: 60px 5%;
+    }
+
+    .kts-why-heading {
+        margin-bottom: 35px;
+    }
+
+    .kts-why-heading h2 {
+        font-size: 34px;
+        letter-spacing: -0.5px;
+    }
+
+    .kts-why-heading h2::after {
+        width: 90%;
+    }
+
+    .kts-why-heading p {
+        font-size: 14px;
+    }
+
+    .kts-why-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+
+        gap: 10px;
+    }
+
+    .kts-why-label span {
+        width: 25px;
+    }
+
+    .kts-why-image {
+        min-height: 380px;
+    }
+
+    .kts-why-image-content {
+        left: 28px;
+        right: 28px;
+        bottom: 35px;
+    }
+
+    .kts-why-image-content > span {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .kts-why-image-content h3 {
+        font-size: 28px;
+    }
+
+    .kts-why-image-content p {
+        font-size: 13px;
+    }
+
+    .kts-why-image-border {
+        inset: 12px;
+    }
+
+    .kts-why-grid {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 18px;
+    }
+
+    .kts-why-card {
+        padding: 24px;
+    }
+
+    .kts-why-card h3 {
+        font-size: 23px;
+    }
+
+    .kts-why-card p {
+        font-size: 14px;
+    }
+
+    .kts-why-icon {
+        width: 55px;
+        height: 55px;
+    }
+
+    .kts-why-number {
+        font-size: 30px;
+    }
+
+    .kts-why-highlights {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 25px 0;
+
+        padding: 25px 0;
+    }
+
+    .kts-why-highlight:nth-child(2) {
+        border-right: none;
+    }
+
+    .kts-why-highlight {
+        padding: 10px 12px;
+    }
+
+    .kts-why-highlight h3 {
+        font-size: 40px;
+    }
+
+    .kts-why-highlight p {
+        font-size: 12px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .kts-why-heading h2 {
+        font-size: 30px;
+    }
+
+    .kts-why-image {
+        min-height: 350px;
+    }
+
+    .kts-why-image-content h3 {
+        font-size: 25px;
+    }
+
+    .kts-why-card {
+        padding: 20px;
+    }
+
+    .kts-why-highlight h3 {
+        font-size: 35px;
+    }
+}
+
+/* TOUCHSCREEN SUPPORT */
+
+@media (hover: none) {
+
+    .kts-why-card-line {
+        width: 100%;
+        opacity: 0.65;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-why *,
+    .kts-why *::before,
+    .kts-why *::after,
+    .kts-why::before,
+    .kts-why::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .kts-why-card:hover,
+    .kts-why-image:hover img,
+    .kts-why-card:hover .kts-why-icon,
+    .kts-why-card:hover .kts-why-icon svg,
+    .kts-why-highlight:hover h3 {
+        transform: none;
+    }
+}
+
+/* TEXT GRADIENT FALLBACK */
+
+@supports not (background-clip: text) {
+
+    .kts-why-heading h2,
+    .kts-why-heading h2 span,
+    .kts-why-image-content h3,
+    .kts-why-card h3,
+    .kts-why-number,
+    .kts-why-highlight h3 {
+        background: none;
+        -webkit-text-fill-color: currentColor;
+    }
+}

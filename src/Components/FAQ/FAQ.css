@@ -1,0 +1,1298 @@
+/* =========================================
+   KTS CONSTRUCTION - FAQ & ENQUIRY
+   PREMIUM METALLIC THEME
+========================================= */
+
+.kts-faq {
+    --burgundy: #581C36;
+    --wine: #93415C;
+    --deep-burgundy: #350817;
+    --gold: #D4AF37;
+    --silver: #C0C0C0;
+    --blue: #007BFF;
+    --glow-blue: #00BFFF;
+    --white: #FFFFFF;
+
+    --gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2,
+        #D4AF37,
+        #FFF1A3,
+        #A67812
+    );
+
+    --silver-gradient: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #E8EBEF 22%,
+        #A5ACB5 45%,
+        #FFFFFF 52%,
+        #D9DDE3 72%,
+        #969DA7 90%,
+        #FFFFFF 100%
+    );
+
+    --blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    padding: 100px 5%;
+
+    background: linear-gradient(
+        135deg,
+        #350817 0%,
+        #581C36 30%,
+        #701C40 50%,
+        #581C36 75%,
+        #350817 100%
+    );
+
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.kts-faq *,
+.kts-faq *::before,
+.kts-faq *::after {
+    box-sizing: border-box;
+}
+
+/* BACKGROUND LIGHT */
+
+.kts-faq::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(147, 65, 92, 0.5),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 90% 85%,
+            rgba(0, 123, 255, 0.08),
+            transparent 45%
+        );
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* BOTTOM GLOWING LIGHT */
+
+.kts-faq::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 20px rgba(0, 123, 255, 0.5);
+
+    animation: ktsFaqLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsFaqLight {
+
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.kts-faq-container {
+    width: 100%;
+    max-width: 1450px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.kts-faq-heading {
+    max-width: 800px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+/* GOLD LABEL */
+
+.kts-faq-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 22px;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.35);
+}
+
+.kts-faq-label span {
+    width: 35px;
+    height: 2px;
+
+    flex-shrink: 0;
+
+    background: var(--gold-gradient);
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+/* METALLIC SILVER HEADING */
+
+.kts-faq-heading h2 {
+    position: relative;
+
+    color: #E8EBEF;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 4vw, 55px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1px;
+
+    margin: 0 0 40px;
+}
+
+.kts-faq-heading h2 span {
+    color: #E8EBEF;
+
+    filter: drop-shadow(
+        0 2px 4px rgba(0, 123, 255, 0.5)
+    );
+}
+
+/* METALLIC TEXT GRADIENT */
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kts-faq-heading h2,
+    .kts-faq-heading h2 span,
+    .kts-faq-section-header h3,
+    .kts-enquiry-header h3 {
+        background: var(--silver-gradient);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+}
+
+/* BLUE LIGHT UNDER HEADING */
+
+.kts-faq-heading h2::after {
+    content: "";
+
+    position: absolute;
+    bottom: -16px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 75%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 5px #00BFFF,
+        0 0 12px rgba(0, 123, 255, 0.6);
+
+    animation: ktsFaqLight 5s linear infinite;
+}
+
+.kts-faq-heading p {
+    max-width: 650px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin: 0 auto;
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.kts-faq-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.1fr)
+        minmax(0, 0.9fr);
+
+    align-items: start;
+
+    gap: 60px;
+}
+
+.kts-faq-content {
+    width: 100%;
+    min-width: 0;
+}
+
+.kts-faq-section-header {
+    margin-bottom: 30px;
+}
+
+.kts-faq-section-header > span {
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+.kts-faq-section-header h3 {
+    color: #E8EBEF;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(24px, 2.4vw, 34px);
+    font-weight: 700;
+    line-height: 1.3;
+
+    margin: 0 0 15px;
+}
+
+.kts-faq-section-header p {
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+/* =========================================
+   FAQ ACCORDION
+========================================= */
+
+.kts-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* BURGUNDY GLASS CARDS */
+
+.kts-faq-item {
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        rgba(147, 65, 92, 0.35),
+        rgba(53, 8, 23, 0.75)
+    );
+
+    border: 1px solid
+        rgba(192, 192, 192, 0.25);
+
+    border-radius: 9px;
+    overflow: hidden;
+
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.08);
+
+    transition:
+        background 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kts-faq-item:hover {
+    border-color: #67D6FF;
+}
+
+/* ACTIVE FAQ CARD */
+
+.kts-faq-item.active {
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #581C36,
+        #350817
+    );
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.45),
+        0 0 22px rgba(0, 123, 255, 0.15),
+        inset 0 1px 2px rgba(255, 255, 255, 0.15);
+}
+
+/* ACTIVE CARD TOP LIGHT */
+
+.kts-faq-item.active::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow: 0 0 8px #00BFFF;
+
+    animation: ktsFaqLight 5s linear infinite;
+
+    pointer-events: none;
+}
+
+/* =========================================
+   QUESTION BUTTON
+========================================= */
+
+.kts-faq-question {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    width: 100%;
+    padding: 20px;
+
+    background: transparent;
+    border: none;
+
+    color: #E8EBEF;
+
+    text-align: left;
+    font-family: inherit;
+
+    cursor: pointer;
+}
+
+/* GOLD QUESTION NUMBER */
+
+.kts-faq-number {
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    flex-shrink: 0;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.25);
+}
+
+.kts-faq-question-text {
+    flex: 1;
+    min-width: 0;
+
+    color: #E8EBEF;
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+
+    overflow-wrap: break-word;
+}
+
+.kts-faq-item.active .kts-faq-question-text {
+    color: #D5F8FF;
+}
+
+/* =========================================
+   GLOSSY BLUE TOGGLE ICON
+========================================= */
+
+.kts-faq-toggle {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #350817
+    );
+
+    color: #E8EBEF;
+
+    border: 1px solid
+        rgba(192, 192, 192, 0.45);
+
+    border-radius: 50%;
+
+    font-size: 22px;
+    font-weight: 400;
+
+    transition:
+        background 0.4s ease,
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kts-faq-item.active .kts-faq-toggle {
+    background: var(--blue-gradient);
+
+    color: #FFFFFF;
+
+    border-color: #67D6FF;
+
+    transform: rotate(180deg);
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 15px rgba(0, 123, 255, 0.5),
+        inset 0 1px 2px rgba(255, 255, 255, 0.7);
+}
+
+/* =========================================
+   SMOOTH ACCORDION ANIMATION
+========================================= */
+
+.kts-faq-answer {
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+        grid-template-rows 0.4s ease,
+        opacity 0.3s ease,
+        visibility 0.4s ease;
+}
+
+.kts-faq-item.active .kts-faq-answer {
+    grid-template-rows: 1fr;
+
+    opacity: 1;
+    visibility: visible;
+}
+
+.kts-faq-answer-inner {
+    min-height: 0;
+    overflow: hidden;
+}
+
+.kts-faq-answer p {
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0;
+
+    padding: 0 25px 22px 52px;
+}
+
+/* =========================================
+   FAQ CONTACT BOX
+========================================= */
+
+.kts-faq-contact {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 25px;
+    margin-top: 30px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(147, 65, 92, 0.45),
+        #350817
+    );
+
+    border: 1px solid
+        rgba(103, 214, 255, 0.35);
+
+    border-left: 3px solid #00BFFF;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 0 12px rgba(0, 123, 255, 0.15);
+}
+
+.kts-faq-contact-icon {
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--gold-gradient);
+
+    color: #350817;
+
+    border: 1px solid #FFF1A3;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.35),
+        inset 0 1px 3px rgba(255, 255, 255, 0.7);
+}
+
+.kts-faq-contact-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.kts-faq-contact > div {
+    min-width: 0;
+}
+
+.kts-faq-contact h4 {
+    color: #E8EBEF;
+
+    font-size: 16px;
+    margin: 0 0 6px;
+}
+
+.kts-faq-contact p {
+    color: #F0E5EB;
+
+    font-size: 12px;
+    margin: 0 0 8px;
+}
+
+.kts-faq-contact a {
+    color: #F5D76E;
+
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+
+    transition: color 0.3s ease;
+}
+
+.kts-faq-contact a:hover {
+    color: #A5EEFF;
+    text-decoration: underline;
+}
+
+/* =========================================
+   PREMIUM ENQUIRY FORM
+========================================= */
+
+.kts-enquiry {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    min-width: 0;
+
+    background: linear-gradient(
+        145deg,
+        #93415C 0%,
+        #701C40 20%,
+        #581C36 50%,
+        #350817 100%
+    );
+
+    color: #FFFFFF;
+
+    border: 1px solid
+        rgba(103, 214, 255, 0.65);
+
+    border-radius: 12px;
+
+    padding: 40px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 40px rgba(53, 8, 23, 0.5),
+        0 0 12px rgba(0, 191, 255, 0.3),
+        inset 0 1px 2px rgba(255, 255, 255, 0.15);
+}
+
+/* FORM GLASS REFLECTION */
+
+.kts-enquiry::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        140deg,
+        rgba(255, 255, 255, 0.08),
+        transparent 45%
+    );
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* FORM TOP BLUE LIGHT */
+
+.kts-enquiry::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 15px #007BFF;
+
+    animation: ktsFaqLight 5s linear infinite;
+
+    pointer-events: none;
+}
+
+/* DECORATIVE ELEMENT */
+
+.kts-enquiry-decoration {
+    position: absolute;
+
+    right: -20px;
+    top: -70px;
+
+    font-size: 260px;
+    line-height: 1;
+    font-weight: 300;
+
+    color: rgba(212, 175, 55, 0.07);
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* =========================================
+   ENQUIRY FORM HEADING
+========================================= */
+
+.kts-enquiry-header {
+    margin-bottom: 30px;
+}
+
+.kts-enquiry-header > span {
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 16px;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.35);
+}
+
+.kts-enquiry-header h3 {
+    color: #E8EBEF;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(26px, 2.6vw, 38px);
+    line-height: 1.3;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+
+    margin: 0 0 15px;
+}
+
+.kts-enquiry-header p {
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.kts-enquiry-fields {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px 15px;
+}
+
+.kts-enquiry-field {
+    min-width: 0;
+}
+
+.kts-enquiry-field.full {
+    grid-column: 1 / -1;
+}
+
+.kts-enquiry-field label {
+    display: block;
+
+    color: #E8EBEF;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    margin-bottom: 9px;
+}
+
+/* =========================================
+   PREMIUM FORM INPUTS
+========================================= */
+
+.kts-enquiry-field input,
+.kts-enquiry-field select,
+.kts-enquiry-field textarea {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    padding: 14px;
+    min-height: 50px;
+
+    background: rgba(53, 8, 23, 0.75);
+
+    color: #FFFFFF;
+
+    border: 1px solid
+        rgba(192, 192, 192, 0.35);
+
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+
+    transition:
+        border-color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.kts-enquiry-field input::placeholder,
+.kts-enquiry-field textarea::placeholder {
+    color: #C8B6C0;
+}
+
+.kts-enquiry-field select {
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+.kts-enquiry-field select option {
+    background: #350817;
+    color: #FFFFFF;
+}
+
+.kts-enquiry-field textarea {
+    min-height: 120px;
+    resize: vertical;
+    display: block;
+}
+
+/* GLOWING INPUT FOCUS */
+
+.kts-enquiry-field input:focus,
+.kts-enquiry-field select:focus,
+.kts-enquiry-field textarea:focus {
+    border-color: #67D6FF;
+
+    background: #451029;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 191, 255, 0.12),
+        0 0 10px rgba(0, 123, 255, 0.25);
+}
+
+/* =========================================
+   GLOSSY BLUE SUBMIT BUTTON
+========================================= */
+
+.kts-enquiry-submit {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    width: 100%;
+
+    padding: 18px 22px;
+    margin-top: 25px;
+
+    background: var(--blue-gradient);
+
+    color: #FFFFFF;
+
+    border: 1px solid #67D6FF;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    text-shadow: 0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 5px rgba(0, 191, 255, 0.9),
+        0 0 15px rgba(0, 123, 255, 0.5),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 4px rgba(0, 191, 255, 0.7);
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* BUTTON GLASS REFLECTION */
+
+.kts-enquiry-submit::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 45%;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.28),
+        transparent
+    );
+
+    border-radius: 8px 8px 50% 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* MOVING BUTTON SHINE */
+
+.kts-enquiry-submit::after {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 40%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.6),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation: ktsFaqButtonShine
+        4s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsFaqButtonShine {
+
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
+
+}
+
+.kts-enquiry-submit:hover {
+    border-color: #D5F8FF;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 10px #00BFFF,
+        0 0 25px rgba(0, 123, 255, 0.8),
+        0 0 40px rgba(0, 123, 255, 0.25),
+        inset 0 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+.kts-enquiry-submit > span {
+    font-size: 24px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.4s ease;
+}
+
+.kts-enquiry-submit:hover > span {
+    transform: translate(3px, -3px);
+}
+
+/* PRIVACY AND ERROR MESSAGE */
+
+.kts-enquiry-privacy {
+    color: #EADDE5;
+
+    font-size: 11px;
+    line-height: 1.7;
+    text-align: center;
+
+    margin: 15px 0 0;
+}
+
+.kts-enquiry-error {
+    color: #FFD0D5;
+
+    background: rgba(180, 35, 50, 0.18);
+
+    border: 1px solid
+        rgba(255, 150, 160, 0.35);
+
+    border-radius: 5px;
+
+    padding: 12px;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    margin-top: 15px;
+}
+
+/* ACCESSIBILITY */
+
+.kts-faq button:focus-visible,
+.kts-faq a:focus-visible {
+    outline: 3px solid #A5EEFF;
+    outline-offset: -3px;
+}
+
+.kts-enquiry button:focus-visible {
+    outline: 3px solid #A5EEFF;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .kts-faq-layout {
+        gap: 35px;
+    }
+
+    .kts-enquiry {
+        padding: 30px;
+    }
+
+    .kts-faq-question {
+        padding: 18px;
+        gap: 12px;
+    }
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .kts-faq {
+        padding: 80px 5%;
+    }
+
+    .kts-faq-layout {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 40px;
+    }
+
+    .kts-enquiry {
+        padding: 35px;
+    }
+
+    .kts-enquiry-header h3 {
+        font-size: 34px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .kts-faq {
+        padding: 60px 5%;
+    }
+
+    .kts-faq-heading {
+        margin-bottom: 35px;
+    }
+
+    .kts-faq-heading h2 {
+        font-size: 34px;
+        letter-spacing: -0.5px;
+    }
+
+    .kts-faq-heading h2::after {
+        width: 90%;
+    }
+
+    .kts-faq-heading p {
+        font-size: 14px;
+    }
+
+    .kts-faq-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        gap: 8px;
+    }
+
+    .kts-faq-label span {
+        width: 20px;
+    }
+
+    .kts-faq-section-header h3 {
+        font-size: 26px;
+    }
+
+    .kts-faq-question {
+        padding: 16px 12px;
+        gap: 10px;
+    }
+
+    .kts-faq-number {
+        font-size: 15px;
+    }
+
+    .kts-faq-question-text {
+        font-size: 13px;
+    }
+
+    .kts-faq-toggle {
+        width: 28px;
+        height: 28px;
+        font-size: 18px;
+    }
+
+    .kts-faq-answer p {
+        padding: 0 18px 18px 35px;
+        font-size: 13px;
+    }
+
+    .kts-faq-contact {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .kts-faq-contact-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .kts-faq-contact a {
+        font-size: 14px;
+    }
+
+    .kts-enquiry {
+        padding: 25px 20px;
+    }
+
+    .kts-enquiry-header h3 {
+        font-size: 30px;
+    }
+
+    .kts-enquiry-fields {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 18px;
+    }
+
+    .kts-enquiry-field input,
+    .kts-enquiry-field select,
+    .kts-enquiry-field textarea {
+        font-size: 16px;
+    }
+
+    .kts-enquiry-submit {
+        padding: 16px;
+        font-size: 13px;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .kts-faq-heading h2 {
+        font-size: 30px;
+    }
+
+    .kts-enquiry {
+        padding: 22px 16px;
+    }
+
+    .kts-enquiry-header h3 {
+        font-size: 27px;
+    }
+
+    .kts-faq-contact {
+        gap: 10px;
+        padding: 15px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-faq *,
+    .kts-faq *::before,
+    .kts-faq *::after,
+    .kts-faq::before,
+    .kts-faq::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .kts-enquiry-submit:hover,
+    .kts-enquiry-submit:hover > span,
+    .kts-faq-item.active .kts-faq-toggle {
+        transform: none;
+    }
+
+}

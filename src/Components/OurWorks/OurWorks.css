@@ -1,0 +1,1289 @@
+/* =====================================
+   KTS CONSTRUCTION - OUR WORKS
+   PREMIUM GLOSSY METALLIC THEME
+===================================== */
+
+.kts-works {
+    --burgundy: #581C36;
+    --wine: #93415C;
+    --deep-burgundy: #350817;
+    --gold: #D4AF37;
+    --silver: #C0C0C0;
+    --blue: #007BFF;
+    --glow-blue: #00BFFF;
+    --white: #FFFFFF;
+
+    --gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2,
+        #D4AF37,
+        #FFF1A3,
+        #A67812
+    );
+
+    --silver-gradient: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #E8EBEF 22%,
+        #A5ACB5 45%,
+        #FFFFFF 52%,
+        #D9DDE3 72%,
+        #969DA7 90%,
+        #FFFFFF 100%
+    );
+
+    --blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 100px 5%;
+
+    background: linear-gradient(
+        135deg,
+        #350817 0%,
+        #581C36 30%,
+        #701C40 50%,
+        #581C36 75%,
+        #350817 100%
+    );
+
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.kts-works *,
+.kts-works *::before,
+.kts-works *::after {
+    box-sizing: border-box;
+}
+
+/* BACKGROUND LIGHT EFFECT */
+
+.kts-works::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(147, 65, 92, 0.5),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 90% 85%,
+            rgba(0, 123, 255, 0.08),
+            transparent 45%
+        );
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* SECTION BOTTOM LIGHT */
+
+.kts-works::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 20px rgba(0, 123, 255, 0.5);
+
+    animation: ktsWorksLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsWorksLight {
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.kts-works-container {
+    width: 100%;
+    max-width: 1500px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.kts-works-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.kts-works-intro {
+    flex: 1;
+    min-width: 0;
+}
+
+/* GOLD LABEL */
+
+.kts-works-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #F5D76E;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.35);
+}
+
+.kts-works-label span {
+    width: 40px;
+    height: 2px;
+    flex-shrink: 0;
+
+    background: var(--gold-gradient);
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+/* METALLIC SILVER HEADING */
+
+.kts-works-heading h2 {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(34px, 4vw, 60px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1px;
+
+    color: #E8EBEF;
+    margin: 0 0 22px;
+
+    overflow-wrap: break-word;
+}
+
+.kts-works-heading h2 span {
+    color: #E8EBEF;
+
+    filter: drop-shadow(
+        0 2px 4px rgba(0, 123, 255, 0.5)
+    );
+}
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kts-works-heading h2,
+    .kts-works-heading h2 span {
+        background: var(--silver-gradient);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+}
+
+/* GLOWING BLUE HEADING LINE */
+
+.kts-works-heading h2::after {
+    content: "";
+
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+
+    width: 90%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 5px #00BFFF,
+        0 0 12px rgba(0, 123, 255, 0.6);
+
+    animation: ktsWorksLight 5s linear infinite;
+}
+
+.kts-works-heading > p {
+    width: 100%;
+    max-width: 400px;
+
+    color: #F0E5EB;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* =====================================
+   CATEGORY FILTER BUTTONS
+===================================== */
+
+.kts-works-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin: 35px 0;
+}
+
+.kts-filter-button {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        rgba(147, 65, 92, 0.35),
+        rgba(53, 8, 23, 0.75)
+    );
+
+    color: #E8EBEF;
+
+    border: 1px solid rgba(192, 192, 192, 0.4);
+    border-radius: 7px;
+    padding: 13px 24px;
+
+    font-size: 13px;
+    font-family: inherit;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.1);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* ACTIVE FILTER */
+
+.kts-filter-button.active {
+    background: var(--blue-gradient);
+    color: #FFFFFF;
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.7),
+        0 0 18px rgba(0, 123, 255, 0.35),
+        inset 0 1px 2px rgba(255, 255, 255, 0.7);
+
+    text-shadow: 0 2px 3px #06234F;
+}
+
+.kts-filter-button:hover:not(.active) {
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #581C36
+    );
+
+    border-color: #67D6FF;
+    color: #FFFFFF;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.3);
+}
+
+/* GLASS REFLECTION */
+
+.kts-filter-button.active::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 45%;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.25),
+        transparent
+    );
+
+    border-radius: 7px 7px 50% 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* =====================================
+   BENTO GRID PROJECT LAYOUT
+===================================== */
+
+.kts-works-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    grid-auto-rows: 270px;
+    gap: 18px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+/* RESIDENTIAL LARGE CARD */
+
+.kts-work-card.large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+/* REAL ESTATE WIDE CARD */
+
+.kts-work-card.wide {
+    grid-column: 1 / -1;
+}
+
+/* FILTERED CATEGORY LAYOUT */
+
+.kts-works-grid.filtered {
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    grid-auto-rows: 420px;
+}
+
+.kts-works-grid.filtered .kts-work-card {
+    grid-column: auto;
+    grid-row: auto;
+}
+
+/* SINGLE PROJECT FULL WIDTH */
+
+.kts-works-grid.filtered
+.kts-work-card:only-child {
+    grid-column: 1 / -1;
+}
+
+/* =====================================
+   PROJECT CARD
+===================================== */
+
+.kts-work-card {
+    position: relative;
+
+    display: block;
+
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    background: var(--deep-burgundy);
+
+    border: 1px solid
+        rgba(103, 214, 255, 0.55);
+
+    border-radius: 10px;
+    text-decoration: none;
+
+    box-shadow:
+        0 10px 30px rgba(53, 8, 23, 0.4),
+        0 0 10px rgba(0, 123, 255, 0.15);
+
+    animation: ktsWorkReveal 0.7s ease both;
+    animation-delay: var(--delay, 0ms);
+
+    transition:
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.kts-work-card:hover,
+.kts-work-card:focus-visible {
+    border-color: #A5EEFF;
+
+    box-shadow:
+        0 0 12px rgba(0, 191, 255, 0.7),
+        0 0 25px rgba(0, 123, 255, 0.4),
+        0 15px 35px rgba(53, 8, 23, 0.5);
+}
+
+@keyframes ktsWorkReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =====================================
+   PROJECT CARD LIGHT REFLECTION
+===================================== */
+
+.kts-work-card::before {
+    content: "";
+
+    position: absolute;
+    top: -25%;
+    left: -100%;
+
+    width: 40%;
+    height: 150%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.18),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    z-index: 4;
+    pointer-events: none;
+
+    transition: left 1s ease;
+}
+
+.kts-work-card:hover::before {
+    left: 150%;
+}
+
+/* TOP BLUE LIGHT */
+
+.kts-work-card::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    opacity: 0.65;
+
+    box-shadow: 0 0 7px #00BFFF;
+
+    pointer-events: none;
+    z-index: 3;
+
+    transition: opacity 0.4s ease;
+}
+
+.kts-work-card:hover::after {
+    opacity: 1;
+}
+
+/* =====================================
+   PROJECT IMAGE
+===================================== */
+
+.kts-work-card img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition:
+        transform 0.9s
+        cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.kts-work-card:hover img {
+    transform: scale(1.1);
+}
+
+/* COMMERCIAL PROJECT */
+
+.kts-work-card:nth-child(2):hover img {
+    transform: scale(1.15) translateX(-3%);
+}
+
+/* INTERIOR PROJECT */
+
+.kts-work-card:nth-child(3):hover img {
+    transform: scale(1.15) translateY(-3%);
+}
+
+/* REAL ESTATE PROJECT */
+
+.kts-work-card:nth-child(4):hover img {
+    transform: scale(1.08) translateX(2%);
+}
+
+/* =====================================
+   BURGUNDY IMAGE OVERLAY
+===================================== */
+
+.kts-work-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(53, 8, 23, 0.30) 0%,
+        rgba(88, 28, 54, 0.05) 25%,
+        rgba(53, 8, 23, 0.25) 45%,
+        rgba(53, 8, 23, 0.85) 75%,
+        rgba(53, 8, 23, 0.98) 100%
+    );
+
+    pointer-events: none;
+}
+
+.kts-work-card:hover .kts-work-overlay {
+    background: linear-gradient(
+        180deg,
+        rgba(53, 8, 23, 0.15) 0%,
+        rgba(88, 28, 54, 0.15) 30%,
+        rgba(53, 8, 23, 0.65) 65%,
+        rgba(53, 8, 23, 0.98) 100%
+    );
+}
+
+/* =====================================
+   GOLD PROJECT NUMBER
+===================================== */
+
+.kts-work-number {
+    position: absolute;
+    top: 20px;
+    left: 22px;
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    z-index: 2;
+
+    text-shadow:
+        0 2px 4px rgba(53, 8, 23, 0.9),
+        0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+/* =====================================
+   PROJECT CONTENT
+===================================== */
+
+.kts-work-content {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 15px;
+    padding: 25px;
+
+    z-index: 2;
+}
+
+.kts-work-details {
+    flex: 1;
+    min-width: 0;
+}
+
+/* PROJECT CATEGORY */
+
+.kts-work-category {
+    display: inline-block;
+
+    color: #F5D76E;
+
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.35);
+}
+
+/* METALLIC SILVER PROJECT TITLE */
+
+.kts-work-details h3 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #E8EBEF;
+
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    margin: 0;
+    overflow-wrap: break-word;
+
+    filter: drop-shadow(
+        0 2px 3px rgba(53, 8, 23, 0.8)
+    );
+}
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kts-work-details h3 {
+        background: var(--silver-gradient);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+}
+
+.kts-work-card.large h3 {
+    font-size: clamp(25px, 3vw, 40px);
+}
+
+.kts-work-card.wide h3 {
+    font-size: clamp(25px, 3vw, 35px);
+}
+
+/* =====================================
+   DESCRIPTION REVEAL
+===================================== */
+
+.kts-work-details p {
+    color: #F0E5EB;
+    font-size: 13px;
+    line-height: 1.7;
+
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+
+    margin: 0;
+
+    transform: translateY(10px);
+
+    transition:
+        max-height 0.5s ease,
+        opacity 0.4s ease,
+        margin 0.4s ease,
+        transform 0.4s ease;
+}
+
+.kts-work-card:hover .kts-work-details p,
+.kts-work-card:focus-visible .kts-work-details p {
+    max-height: 200px;
+    opacity: 1;
+    margin-top: 12px;
+    transform: translateY(0);
+}
+
+/* =====================================
+   GLOSSY BLUE PROJECT ARROW
+===================================== */
+
+.kts-work-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+    background: var(--blue-gradient);
+
+    border: 1px solid #67D6FF;
+    border-radius: 50%;
+
+    color: #FFFFFF;
+    font-size: 23px;
+
+    text-shadow: 0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.65),
+        0 0 15px rgba(0, 123, 255, 0.3),
+        inset 0 1px 2px rgba(255, 255, 255, 0.7),
+        inset 0 -2px 4px rgba(0, 191, 255, 0.5);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.kts-work-card:hover .kts-work-arrow,
+.kts-work-card:focus-visible .kts-work-arrow {
+    border-color: #D5F8FF;
+    transform: rotate(8deg);
+
+    box-shadow:
+        0 0 12px #00BFFF,
+        0 0 25px rgba(0, 123, 255, 0.7),
+        inset 0 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+/* =====================================
+   ANIMATED BLUE BOTTOM BORDER
+===================================== */
+
+.kts-work-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 18px #007BFF;
+
+    z-index: 5;
+    pointer-events: none;
+
+    transition: width 0.6s ease;
+}
+
+.kts-work-card:hover .kts-work-line,
+.kts-work-card:focus-visible .kts-work-line {
+    width: 100%;
+    animation: ktsWorksLight 4s linear infinite;
+}
+
+/* =====================================
+   BOTTOM CTA
+===================================== */
+
+.kts-works-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-top: 35px;
+    padding-top: 30px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.kts-works-footer p {
+    color: #F5D76E;
+
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+/* =====================================
+   GLOSSY BLUE VIEW ALL PROJECTS
+===================================== */
+
+.kts-works-button {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+
+    max-width: 100%;
+    padding: 17px 28px;
+
+    background: var(--blue-gradient);
+    color: #FFFFFF;
+
+    border: 1px solid #67D6FF;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    text-shadow: 0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 5px rgba(0, 191, 255, 0.9),
+        0 0 15px rgba(0, 123, 255, 0.5),
+        0 0 25px rgba(0, 123, 255, 0.2),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 4px rgba(0, 191, 255, 0.7);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* BUTTON GLASS REFLECTION */
+
+.kts-works-button::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 45%;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.28),
+        transparent
+    );
+
+    border-radius: 8px 8px 50% 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* MOVING SHINE EFFECT */
+
+.kts-works-button::after {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 40%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.6),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation: ktsWorksButtonShine
+        4s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsWorksButtonShine {
+
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
+
+}
+
+.kts-works-button:hover {
+    color: #FFFFFF;
+    border-color: #D5F8FF;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 10px #00BFFF,
+        0 0 25px rgba(0, 123, 255, 0.8),
+        0 0 40px rgba(0, 123, 255, 0.35),
+        inset 0 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+.kts-works-button span {
+    font-size: 22px;
+    flex-shrink: 0;
+
+    transition: transform 0.4s ease;
+}
+
+.kts-works-button:hover span {
+    transform: translate(3px, -3px);
+}
+
+/* =====================================
+   KEYBOARD ACCESSIBILITY
+===================================== */
+
+.kts-works a:focus-visible,
+.kts-works button:focus-visible {
+    outline: 3px solid #A5EEFF;
+    outline-offset: 4px;
+}
+
+/* =====================================
+   LAPTOP RESPONSIVE
+===================================== */
+
+@media (max-width: 1200px) {
+
+    .kts-works-grid {
+        gap: 16px;
+    }
+
+    .kts-work-content {
+        padding: 22px;
+    }
+
+    .kts-work-details h3 {
+        font-size: 22px;
+    }
+
+    .kts-work-arrow {
+        width: 42px;
+        height: 42px;
+        font-size: 21px;
+    }
+
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .kts-works {
+        padding: 80px 5%;
+    }
+
+    .kts-works-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .kts-works-heading > p {
+        max-width: 650px;
+    }
+
+    .kts-works-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        grid-auto-rows: 300px;
+        gap: 20px;
+    }
+
+    .kts-work-card.large {
+        grid-column: 1 / -1;
+        grid-row: span 1;
+    }
+
+    .kts-work-card.wide {
+        grid-column: 1 / -1;
+    }
+
+    .kts-work-details h3 {
+        font-size: 22px;
+    }
+
+    .kts-work-content {
+        padding: 22px;
+    }
+
+    .kts-works-grid.filtered {
+        grid-auto-rows: 380px;
+    }
+
+}
+
+/* =====================================
+   TOUCHSCREEN SUPPORT
+===================================== */
+
+@media (hover: none) {
+
+    .kts-work-details p {
+        max-height: none;
+        opacity: 1;
+        margin-top: 10px;
+        transform: none;
+    }
+
+    .kts-work-line {
+        width: 100%;
+        opacity: 0.7;
+    }
+
+    .kts-work-card::before {
+        display: none;
+    }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .kts-works {
+        padding: 60px 5%;
+    }
+
+    .kts-works-heading {
+        margin-bottom: 30px;
+    }
+
+    .kts-works-heading h2 {
+        font-size: 36px;
+        letter-spacing: -0.5px;
+    }
+
+    .kts-works-heading > p {
+        font-size: 14px;
+    }
+
+    .kts-works-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .kts-works-label span {
+        width: 25px;
+    }
+
+    .kts-works-filters {
+        gap: 8px;
+        margin: 25px 0;
+    }
+
+    .kts-filter-button {
+        padding: 11px 15px;
+        font-size: 11px;
+    }
+
+    .kts-works-grid,
+    .kts-works-grid.filtered {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        grid-auto-rows: 340px;
+        gap: 18px;
+    }
+
+    .kts-work-card,
+    .kts-work-card.large,
+    .kts-work-card.wide {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .kts-work-content {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .kts-work-details h3,
+    .kts-work-card.large h3,
+    .kts-work-card.wide h3 {
+        font-size: 25px;
+    }
+
+    .kts-work-details p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .kts-work-number {
+        top: 18px;
+        left: 18px;
+        font-size: 22px;
+    }
+
+    .kts-work-category {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .kts-work-arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .kts-works-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .kts-works-footer p {
+        font-size: 13px;
+    }
+
+    .kts-works-button {
+        width: 100%;
+        justify-content: space-between;
+        padding: 15px 22px;
+    }
+
+}
+
+/* =====================================
+   SMALL MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .kts-works-heading h2 {
+        font-size: 31px;
+    }
+
+    .kts-filter-button {
+        font-size: 10px;
+        padding: 10px 12px;
+    }
+
+    .kts-work-details h3,
+    .kts-work-card.large h3,
+    .kts-work-card.wide h3 {
+        font-size: 22px;
+    }
+
+    .kts-work-content {
+        padding: 17px;
+    }
+
+    .kts-work-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    .kts-works-button {
+        padding: 15px 18px;
+        gap: 15px;
+    }
+
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-works *,
+    .kts-works *::before,
+    .kts-works *::after,
+    .kts-works::before,
+    .kts-works::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .kts-work-card:hover img,
+    .kts-works-button:hover,
+    .kts-work-card:hover .kts-work-arrow,
+    .kts-work-card:focus-visible .kts-work-arrow,
+    .kts-filter-button:hover,
+    .kts-works-button:hover span {
+        transform: none;
+    }
+
+}

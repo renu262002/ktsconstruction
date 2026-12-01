@@ -1,0 +1,320 @@
+/* =====================================
+   KTS CONSTRUCTION - DEVELOPED BY
+   CONTINUOUS SCROLLING ANIMATION
+===================================== */
+
+.kts-developed-by {
+    position: relative;
+
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    padding: 16px 0;
+
+    background: linear-gradient(
+        90deg,
+        #350817 0%,
+        #581C36 25%,
+        #93415C 50%,
+        #581C36 75%,
+        #350817 100%
+    );
+
+    font-family: "Poppins", sans-serif;
+
+    border-top: 1px solid #67D6FF;
+    border-bottom: 1px solid #67D6FF;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.4),
+        inset 0 0 15px rgba(0, 123, 255, 0.12);
+}
+
+/* =====================================
+   CONTINUOUS MOVING TRACK
+===================================== */
+
+.kts-developed-track {
+    display: flex;
+
+    width: max-content;
+
+    animation:
+        ktsDevelopedScroll 35s linear infinite;
+
+    will-change: transform;
+}
+
+.kts-developed-group {
+    display: flex;
+    align-items: center;
+
+    flex-shrink: 0;
+}
+
+.kts-developed-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    gap: 12px;
+    padding: 0 35px;
+
+    white-space: nowrap;
+
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+/* CONTINUOUS SCROLL ANIMATION */
+
+@keyframes ktsDevelopedScroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+/* =====================================
+   DEVELOPED BY TEXT
+===================================== */
+
+.kts-developed-text {
+    color: #E8EBEF;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    letter-spacing: 2px;
+}
+
+/* =====================================
+   METALLIC GOLD BRAND NAME
+===================================== */
+
+.kts-developed-brand {
+    display: inline-block;
+
+    color: #F5D76E;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.5);
+
+    transition:
+        filter 0.3s ease,
+        color 0.3s ease;
+}
+
+/* GOLD METALLIC GRADIENT */
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kts-developed-brand {
+
+        background: linear-gradient(
+            180deg,
+            #FFFFFF 0%,
+            #FFF6C2 15%,
+            #D4AF37 40%,
+            #FFF1A3 55%,
+            #D4AF37 75%,
+            #FFF6C2 100%
+        );
+
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+}
+
+.kts-developed-brand:hover {
+
+    background: none;
+
+    color: #A5EEFF;
+    -webkit-text-fill-color: #A5EEFF;
+
+    filter: drop-shadow(
+        0 0 8px #00BFFF
+    );
+
+}
+
+/* =====================================
+   GLITTERING STAR EFFECT
+===================================== */
+
+.kts-developed-star {
+    display: inline-block;
+
+    color: #D5F8FF;
+    font-size: 19px;
+
+    text-shadow:
+        0 0 5px #00BFFF,
+        0 0 10px #007BFF,
+        0 0 18px #00BFFF;
+
+    animation:
+        ktsDevelopedSparkle 2s ease-in-out infinite;
+}
+
+@keyframes ktsDevelopedSparkle {
+
+    0%, 100% {
+        opacity: 0.6;
+        transform: scale(0.85);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+
+}
+
+/* =====================================
+   TOP AND BOTTOM GLOWING LIGHT
+===================================== */
+
+.kts-developed-by::before,
+.kts-developed-by::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 15px #007BFF;
+
+    animation:
+        ktsDevelopedLight 5s linear infinite;
+
+    pointer-events: none;
+}
+
+.kts-developed-by::before {
+    top: 0;
+}
+
+.kts-developed-by::after {
+    bottom: 0;
+}
+
+@keyframes ktsDevelopedLight {
+
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.kts-developed-by:focus-within
+.kts-developed-track {
+    animation-play-state: paused;
+}
+
+.kts-developed-brand:focus-visible {
+    outline: 2px solid #A5EEFF;
+    outline-offset: 4px;
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .kts-developed-by {
+        padding: 12px 0;
+    }
+
+    .kts-developed-item {
+        gap: 8px;
+        padding: 0 20px;
+    }
+
+    .kts-developed-text {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .kts-developed-brand {
+        font-size: 13px;
+        letter-spacing: 1.5px;
+    }
+
+    .kts-developed-star {
+        font-size: 15px;
+    }
+
+    .kts-developed-track {
+        animation-duration: 25s;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-developed-by *,
+    .kts-developed-by::before,
+    .kts-developed-by::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .kts-developed-track {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .kts-developed-group:not(:first-child),
+    .kts-developed-item:not(:first-child) {
+        display: none;
+    }
+
+}

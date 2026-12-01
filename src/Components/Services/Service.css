@@ -1,0 +1,1139 @@
+/* =========================================
+   KTS CONSTRUCTION - PREMIUM SERVICES
+   BURGUNDY | GOLD | SILVER | GLOSSY BLUE
+========================================= */
+
+.kts-services {
+    --burgundy: #581C36;
+    --wine: #93415C;
+    --deep-burgundy: #350817;
+    --gold: #D4AF37;
+    --silver: #C0C0C0;
+    --blue: #007BFF;
+    --glow-blue: #00BFFF;
+    --white: #FFFFFF;
+
+    --gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2 0%,
+        #F5D76E 25%,
+        #D4AF37 45%,
+        #FFF1A3 65%,
+        #A67812 100%
+    );
+
+    --silver-gradient: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #E8EBEF 22%,
+        #A5ACB5 45%,
+        #FFFFFF 52%,
+        #D9DDE3 72%,
+        #969DA7 90%,
+        #FFFFFF 100%
+    );
+
+    --blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    padding: 100px 5%;
+
+    background: linear-gradient(
+        135deg,
+        #350817 0%,
+        #581C36 30%,
+        #701C40 50%,
+        #581C36 75%,
+        #350817 100%
+    );
+
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.kts-services *,
+.kts-services *::before,
+.kts-services *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   BACKGROUND LIGHT REFLECTION
+========================================= */
+
+.kts-services::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(147, 65, 92, 0.45),
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 90% 85%,
+            rgba(147, 65, 92, 0.35),
+            transparent 45%
+        );
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* BOTTOM BLUE LIGHT */
+
+.kts-services::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 20px rgba(0, 123, 255, 0.5);
+
+    animation: ktsServiceLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsServiceLight {
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.kts-services-container {
+    width: 100%;
+    max-width: 1500px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.kts-services-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.kts-services-intro {
+    flex: 1;
+    min-width: 0;
+}
+
+/* METALLIC GOLD LABEL */
+
+.kts-services-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 22px;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.35);
+}
+
+.kts-services-label > span {
+    width: 40px;
+    height: 2px;
+
+    flex-shrink: 0;
+
+    background: var(--gold-gradient);
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+/* METALLIC SILVER HEADING */
+
+.kts-services-heading h2 {
+    position: relative;
+
+    width: fit-content;
+    max-width: 100%;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(34px, 4vw, 60px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1px;
+
+    color: #E8EBEF;
+
+    background: var(--silver-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter:
+        drop-shadow(0 1px 1px rgba(255, 255, 255, 0.3))
+        drop-shadow(0 4px 4px rgba(53, 8, 23, 0.7));
+
+    margin: 0 0 20px;
+}
+
+.kts-services-heading h2 > span {
+    color: #E8EBEF;
+
+    background: linear-gradient(
+        180deg,
+        #FFFFFF,
+        #D9E4F2,
+        #A5ACB5,
+        #FFFFFF,
+        #C8D5E8
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(
+        0 2px 4px rgba(0, 123, 255, 0.5)
+    );
+}
+
+/* BLUE LIGHT UNDER HEADING */
+
+.kts-services-heading h2::after {
+    content: "";
+
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+
+    width: 90%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 5px #00BFFF,
+        0 0 12px rgba(0, 123, 255, 0.6);
+
+    animation: ktsServiceLight 5s linear infinite;
+}
+
+.kts-services-heading > p {
+    width: 100%;
+    max-width: 390px;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    color: #F0E5EB;
+
+    margin: 0 0 5px;
+}
+
+/* =========================================
+   EXPANDING SERVICE CARDS
+========================================= */
+
+.kts-services-grid {
+    display: flex;
+
+    width: 100%;
+    min-width: 0;
+
+    gap: 18px;
+}
+
+.kts-service-card {
+    position: relative;
+
+    flex: 1 1 0;
+    min-width: 0;
+    height: 480px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    background: var(--deep-burgundy);
+    color: var(--white);
+
+    border: 1px solid rgba(103, 214, 255, 0.45);
+    border-radius: 10px;
+
+    text-decoration: none;
+    overflow: hidden;
+    isolation: isolate;
+
+    box-shadow:
+        0 10px 25px rgba(53, 8, 23, 0.4),
+        0 0 8px rgba(0, 123, 255, 0.12);
+
+    transition:
+        flex 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.5s ease,
+        border-color 0.5s ease;
+}
+
+/* REAL ESTATE FEATURED CARD */
+
+.kts-service-card:first-child {
+    flex: 1.3 1 0;
+
+    border-color: rgba(103, 214, 255, 0.75);
+
+    box-shadow:
+        0 0 12px rgba(0, 191, 255, 0.25),
+        0 10px 25px rgba(53, 8, 23, 0.4);
+}
+
+/* =========================================
+   FULL BACKGROUND IMAGE
+========================================= */
+
+.kts-service-bg {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: -2;
+
+    transition:
+        transform 1s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.6s ease;
+}
+
+/* =========================================
+   BURGUNDY GRADIENT OVERLAY
+========================================= */
+
+.kts-service-overlay {
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    background: linear-gradient(
+        180deg,
+        rgba(53, 8, 23, 0.55) 0%,
+        rgba(88, 28, 54, 0.10) 25%,
+        rgba(88, 28, 54, 0.25) 45%,
+        rgba(53, 8, 23, 0.85) 75%,
+        rgba(53, 8, 23, 0.98) 100%
+    );
+
+    pointer-events: none;
+}
+
+/* =========================================
+   GLASS LIGHT REFLECTION
+========================================= */
+
+.kts-service-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 45%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.15),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    z-index: 3;
+    pointer-events: none;
+
+    transition: left 0.9s ease;
+}
+
+.kts-service-card:hover::before {
+    left: 150%;
+}
+
+/* TOP BLUE EDGE LIGHT */
+
+.kts-service-card::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    opacity: 0.55;
+
+    box-shadow:
+        0 0 7px #00BFFF;
+
+    transition: opacity 0.4s ease;
+
+    pointer-events: none;
+}
+
+.kts-service-card:hover::after {
+    opacity: 1;
+}
+
+/* =========================================
+   TOP NUMBER AND ARROW
+========================================= */
+
+.kts-service-top {
+    position: absolute;
+
+    top: 22px;
+    left: 22px;
+    right: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+    z-index: 3;
+}
+
+/* METALLIC GOLD NUMBER */
+
+.kts-service-number {
+    color: #F5D76E;
+
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    text-shadow:
+        0 2px 3px rgba(53, 8, 23, 0.9),
+        0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+/* GLOSSY BLUE CIRCULAR ARROW */
+
+.kts-service-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    border: 1px solid #67D6FF;
+    border-radius: 50%;
+
+    background: var(--blue-gradient);
+
+    color: #FFFFFF;
+    font-size: 23px;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.5),
+        inset 0 1px 2px rgba(255, 255, 255, 0.6);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* =========================================
+   SERVICE CARD CONTENT
+========================================= */
+
+.kts-service-content {
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 25px 20px;
+
+    z-index: 2;
+}
+
+/* GOLD CATEGORY LABEL */
+
+.kts-service-category {
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+
+    margin-bottom: 14px;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+/* METALLIC SILVER TITLE */
+
+.kts-service-content h3 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #E8EBEF;
+
+    background: var(--silver-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-size: clamp(21px, 2vw, 30px);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.4px;
+
+    overflow-wrap: break-word;
+
+    margin: 0;
+
+    filter: drop-shadow(
+        0 2px 3px rgba(53, 8, 23, 0.8)
+    );
+}
+
+/* =========================================
+   DESCRIPTION REVEAL ON HOVER
+========================================= */
+
+.kts-service-details {
+    display: grid;
+    grid-template-rows: auto auto;
+
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+
+    transform: translateY(15px);
+
+    transition:
+        max-height 0.65s ease,
+        opacity 0.4s ease,
+        transform 0.5s ease;
+}
+
+.kts-service-details p {
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin: 16px 0 18px;
+}
+
+/* EXPLORE SERVICE TEXT */
+
+.kts-service-explore {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    color: #A5EEFF;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-shadow:
+        0 0 8px rgba(0, 191, 255, 0.5);
+}
+
+.kts-service-explore > span {
+    font-size: 20px;
+
+    transition: transform 0.4s ease;
+}
+
+.kts-service-card:hover .kts-service-explore > span {
+    transform: translateX(6px);
+}
+
+/* =========================================
+   ANIMATED BLUE BOTTOM BORDER
+========================================= */
+
+.kts-service-line {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #007BFF
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 15px #007BFF;
+
+    z-index: 5;
+
+    transition: width 0.6s ease;
+
+    animation: ktsServiceLight 4s linear infinite;
+}
+
+/* =========================================
+   DESKTOP EXPANDING ANIMATION
+========================================= */
+
+@media (min-width: 1025px) and (hover: hover) {
+
+    .kts-services-grid:hover .kts-service-card {
+        flex: 1 1 0;
+    }
+
+    .kts-services-grid .kts-service-card:hover,
+    .kts-services-grid .kts-service-card:focus-visible {
+        flex: 1.9 1 0;
+
+        border-color: #67D6FF;
+
+        box-shadow:
+            0 0 10px rgba(0, 191, 255, 0.8),
+            0 0 25px rgba(0, 123, 255, 0.4),
+            0 15px 35px rgba(53, 8, 23, 0.5);
+    }
+
+    .kts-service-card:hover .kts-service-details,
+    .kts-service-card:focus-visible .kts-service-details {
+        max-height: 240px;
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .kts-service-card:hover .kts-service-arrow {
+        border-color: #C0F5FF;
+
+        transform: rotate(8deg);
+
+        box-shadow:
+            0 0 10px #00BFFF,
+            0 0 20px rgba(0, 123, 255, 0.7);
+    }
+
+    .kts-service-card:hover .kts-service-line {
+        width: 100%;
+    }
+
+    /* REAL ESTATE - ZOOM EFFECT */
+
+    .kts-service-card:nth-child(1):hover .kts-service-bg {
+        transform: scale(1.12);
+    }
+
+    /* RESIDENTIAL - RIGHT MOVEMENT */
+
+    .kts-service-card:nth-child(2):hover .kts-service-bg {
+        transform: scale(1.12) translateX(3%);
+    }
+
+    /* COMMERCIAL - UPWARD MOVEMENT */
+
+    .kts-service-card:nth-child(3):hover .kts-service-bg {
+        transform: scale(1.12) translateY(-3%);
+    }
+
+    /* INTERIOR - LEFT MOVEMENT */
+
+    .kts-service-card:nth-child(4):hover .kts-service-bg {
+        transform: scale(1.12) translateX(-3%);
+    }
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.kts-service-card:focus-visible {
+    outline: 3px solid #A5EEFF;
+    outline-offset: 4px;
+}
+
+.kts-service-card:focus-visible .kts-service-details {
+    max-height: 240px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.kts-service-card:focus-visible .kts-service-line {
+    width: 100%;
+}
+
+/* =========================================
+   BOTTOM SECTION
+========================================= */
+
+.kts-services-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    padding-top: 30px;
+    margin-top: 35px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.kts-services-footer > span {
+    color: #F5D76E;
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* =========================================
+   GLOSSY BLUE VIEW ALL BUTTON
+========================================= */
+
+.kts-view-all-button {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+
+    max-width: 100%;
+    padding: 17px 28px;
+
+    background: var(--blue-gradient);
+    color: #FFFFFF;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    border: 1px solid #67D6FF;
+    border-radius: 8px;
+
+    text-shadow: 0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 5px rgba(0, 191, 255, 0.9),
+        0 0 15px rgba(0, 123, 255, 0.5),
+        0 0 25px rgba(0, 123, 255, 0.2),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 4px rgba(0, 191, 255, 0.7);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* BUTTON GLASS REFLECTION */
+
+.kts-view-all-button::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 45%;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.28),
+        transparent
+    );
+
+    border-radius: 8px 8px 50% 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* BUTTON SHINE ANIMATION */
+
+.kts-view-all-button::after {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 40%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.6),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation: ktsServiceButtonShine
+        4s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsServiceButtonShine {
+
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
+
+}
+
+.kts-view-all-button:hover {
+    color: #FFFFFF;
+
+    border-color: #C0F5FF;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 10px #00BFFF,
+        0 0 25px rgba(0, 123, 255, 0.8),
+        0 0 40px rgba(0, 123, 255, 0.35),
+        inset 0 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+.kts-view-all-button > span {
+    font-size: 22px;
+    flex-shrink: 0;
+
+    transition: transform 0.4s ease;
+}
+
+.kts-view-all-button:hover > span {
+    transform: translate(3px, -3px);
+}
+
+.kts-view-all-button:focus-visible {
+    outline: 3px solid #A5EEFF;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .kts-services {
+        padding: 80px 5%;
+    }
+
+    .kts-services-heading {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 25px;
+    }
+
+    .kts-services-heading > p {
+        max-width: 650px;
+    }
+
+    .kts-services-grid {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    .kts-service-card {
+        height: 430px;
+    }
+
+    .kts-service-content {
+        padding: 25px;
+    }
+
+    .kts-service-content h3 {
+        font-size: 26px;
+    }
+
+    .kts-service-details {
+        max-height: none;
+        opacity: 1;
+        transform: none;
+    }
+
+    .kts-service-line {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   TOUCHSCREEN SUPPORT
+========================================= */
+
+@media (hover: none) {
+
+    .kts-service-details {
+        max-height: none;
+        opacity: 1;
+        transform: none;
+    }
+
+    .kts-service-line {
+        width: 100%;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .kts-services {
+        padding: 60px 5%;
+    }
+
+    .kts-services-heading {
+        margin-bottom: 35px;
+    }
+
+    .kts-services-heading h2 {
+        font-size: 36px;
+        letter-spacing: -0.8px;
+    }
+
+    .kts-services-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .kts-services-label > span {
+        width: 25px;
+    }
+
+    .kts-services-heading > p {
+        font-size: 14px;
+    }
+
+    .kts-services-grid {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .kts-service-card {
+        height: 420px;
+    }
+
+    .kts-service-content {
+        padding: 24px;
+    }
+
+    .kts-service-content h3 {
+        font-size: 28px;
+    }
+
+    .kts-service-category {
+        font-size: 11px;
+    }
+
+    .kts-service-top {
+        top: 20px;
+        left: 20px;
+        right: 20px;
+    }
+
+    .kts-service-number {
+        font-size: 22px;
+    }
+
+    .kts-service-arrow {
+        width: 40px;
+        height: 40px;
+
+        font-size: 21px;
+    }
+
+    .kts-services-footer {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+    .kts-services-footer > span {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .kts-view-all-button {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .kts-services-heading h2 {
+        font-size: 31px;
+    }
+
+    .kts-service-content {
+        padding: 20px;
+    }
+
+    .kts-service-content h3 {
+        font-size: 25px;
+    }
+
+    .kts-service-card {
+        height: 400px;
+    }
+
+    .kts-view-all-button {
+        padding: 15px 20px;
+        gap: 15px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-services *,
+    .kts-services *::before,
+    .kts-services *::after,
+    .kts-services::before,
+    .kts-services::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .kts-services-grid .kts-service-card:hover,
+    .kts-services-grid .kts-service-card:focus-visible {
+        flex: 1.3 1 0;
+    }
+
+    .kts-service-card:hover .kts-service-bg,
+    .kts-service-card:hover .kts-service-arrow,
+    .kts-view-all-button:hover {
+        transform: none;
+    }
+}

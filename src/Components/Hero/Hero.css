@@ -1,0 +1,872 @@
+/* =========================================
+   KTS CONSTRUCTION - PREMIUM HERO CAROUSEL
+   BURGUNDY | GOLD | SILVER | GLOSSY BLUE
+========================================= */
+
+.kts-hero {
+    --burgundy: #581C36;
+    --wine: #93415C;
+    --deep-burgundy: #350817;
+    --gold: #D4AF37;
+    --silver: #C0C0C0;
+    --blue: #007BFF;
+    --light-blue: #00BFFF;
+    --dark-blue: #06234F;
+    --white: #FFFFFF;
+
+    --gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2 0%,
+        #F5D76E 25%,
+        #D4AF37 45%,
+        #FFF1A3 65%,
+        #A67812 100%
+    );
+
+    --silver-gradient: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #E8EBEF 22%,
+        #A5ACB5 45%,
+        #FFFFFF 52%,
+        #D9DDE3 72%,
+        #969DA7 90%,
+        #FFFFFF 100%
+    );
+
+    --blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    height: 85vh;
+    min-height: 600px;
+
+    box-sizing: border-box;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: var(--deep-burgundy);
+    font-family: "Poppins", sans-serif;
+}
+
+.kts-hero *,
+.kts-hero *::before,
+.kts-hero *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   CAROUSEL SLIDES
+========================================= */
+
+.kts-hero-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+        opacity 1s ease,
+        visibility 1s ease;
+}
+
+.kts-hero-slide.active {
+    opacity: 1;
+    visibility: visible;
+    z-index: 1;
+}
+
+/* =========================================
+   BURGUNDY GRADIENT OVERLAY
+========================================= */
+
+.kts-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(53, 8, 23, 0.97) 0%,
+        rgba(88, 28, 54, 0.90) 25%,
+        rgba(88, 28, 54, 0.75) 45%,
+        rgba(88, 28, 54, 0.35) 75%,
+        rgba(53, 8, 23, 0.15) 100%
+    );
+}
+
+/* ADDITIONAL ROYAL WINE LIGHT */
+
+.kts-hero-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: radial-gradient(
+        ellipse at 20% 50%,
+        rgba(147, 65, 92, 0.35),
+        transparent 65%
+    );
+
+    pointer-events: none;
+}
+
+/* DIAGONAL LIGHT REFLECTION */
+
+.kts-hero-overlay::after {
+    content: "";
+    position: absolute;
+
+    top: -70%;
+    left: -30%;
+
+    width: 150%;
+    height: 150%;
+
+    background: linear-gradient(
+        135deg,
+        transparent 45%,
+        rgba(255, 255, 255, 0.015) 48%,
+        rgba(255, 210, 230, 0.12) 50%,
+        rgba(255, 255, 255, 0.015) 52%,
+        transparent 55%
+    );
+
+    pointer-events: none;
+
+    animation: ktsHeroLightSweep 12s ease-in-out infinite;
+}
+
+@keyframes ktsHeroLightSweep {
+
+    0%, 100% {
+        transform: translateX(-15%);
+        opacity: 0.4;
+    }
+
+    50% {
+        transform: translateX(25%);
+        opacity: 1;
+    }
+
+}
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.kts-hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 850px;
+
+    top: 50%;
+    transform: translateY(-50%);
+
+    margin-left: 10%;
+    margin-right: 10%;
+
+    color: var(--white);
+}
+
+/* =========================================
+   METALLIC GOLD SUBTITLE
+========================================= */
+
+.kts-hero-subtitle {
+    position: relative;
+    display: inline-block;
+
+    color: #F5D76E;
+    background: var(--gold-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 5px;
+
+    margin-bottom: 25px;
+
+    filter: drop-shadow(
+        0 2px 3px rgba(212, 175, 55, 0.3)
+    );
+}
+
+/* =========================================
+   METALLIC SILVER MAIN HEADING
+========================================= */
+
+.kts-hero-content h1 {
+    position: relative;
+
+    width: fit-content;
+    max-width: 100%;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(42px, 5.5vw, 85px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+
+    color: var(--silver);
+    background: var(--silver-gradient);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    margin: 0 0 38px;
+
+    overflow-wrap: break-word;
+
+    filter:
+        drop-shadow(0 2px 1px rgba(255, 255, 255, 0.3))
+        drop-shadow(0 5px 5px rgba(53, 8, 23, 0.8));
+}
+
+/* =========================================
+   BLUE GLOWING LINE UNDER HEADING
+========================================= */
+
+.kts-hero-content h1::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: -14px;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #004B9E,
+        #00BFFF,
+        #D5F8FF,
+        #00BFFF,
+        #004B9E,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 5px #00BFFF,
+        0 0 12px #007BFF,
+        0 0 25px rgba(0, 123, 255, 0.6);
+
+    animation: ktsHeroBlueLight 4s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsHeroBlueLight {
+
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+
+}
+
+/* =========================================
+   HERO DESCRIPTION
+========================================= */
+
+.kts-hero-content p {
+    max-width: 650px;
+
+    color: #F0EDF2;
+
+    font-size: 17px;
+    line-height: 1.9;
+    font-weight: 400;
+
+    margin: 0 0 35px;
+
+    text-shadow:
+        0 2px 8px rgba(53, 8, 23, 0.5);
+}
+
+/* =========================================
+   HERO BUTTONS
+========================================= */
+
+.kts-hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.kts-hero-primary,
+.kts-hero-secondary {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+    padding: 18px 30px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    text-decoration: none;
+    overflow: hidden;
+
+    isolation: isolate;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        background 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* =========================================
+   PRIMARY GLOSSY BLUE BUTTON
+========================================= */
+
+.kts-hero-primary {
+    background: var(--blue-gradient);
+
+    border: 1px solid #67D6FF;
+    color: #FFFFFF;
+
+    text-shadow: 0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 5px rgba(0, 191, 255, 0.9),
+        0 0 15px rgba(0, 123, 255, 0.5),
+        0 0 30px rgba(0, 123, 255, 0.2),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 5px rgba(0, 191, 255, 0.7);
+}
+
+/* GLASS REFLECTION */
+
+.kts-hero-primary::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 45%;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.30),
+        rgba(255, 255, 255, 0.02)
+    );
+
+    border-radius: 8px 8px 50% 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* MOVING SHINING LIGHT */
+
+.kts-hero-primary::after {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 40%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.65),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation: ktsHeroButtonShine 4s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsHeroButtonShine {
+
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
+
+}
+
+.kts-hero-primary:hover {
+    color: #FFFFFF;
+
+    border-color: #C0F5FF;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 10px #00BFFF,
+        0 0 25px rgba(0, 123, 255, 0.8),
+        0 0 45px rgba(0, 123, 255, 0.35),
+        inset 0 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+/* =========================================
+   SECONDARY METALLIC SILVER BUTTON
+========================================= */
+
+.kts-hero-secondary {
+    background: linear-gradient(
+        145deg,
+        rgba(147, 65, 92, 0.30),
+        rgba(53, 8, 23, 0.60)
+    );
+
+    backdrop-filter: blur(10px);
+
+    color: #F0F2F5;
+    border: 1px solid #C0C0C0;
+
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.2),
+        0 0 10px rgba(192, 192, 192, 0.1);
+}
+
+.kts-hero-secondary:hover {
+    background: var(--silver-gradient);
+
+    color: var(--deep-burgundy);
+    border-color: #FFFFFF;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 15px rgba(255, 255, 255, 0.3),
+        0 5px 20px rgba(53, 8, 23, 0.4);
+}
+
+.kts-hero-buttons span {
+    font-size: 21px;
+    transition: transform 0.3s ease;
+}
+
+.kts-hero-buttons a:hover span {
+    transform: translate(3px, -3px);
+}
+
+/* =========================================
+   CAROUSEL ARROWS
+========================================= */
+
+.kts-hero-arrow {
+    position: absolute;
+
+    top: 50%;
+    transform: translateY(-50%);
+
+    z-index: 5;
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(53, 8, 23, 0.45);
+    backdrop-filter: blur(10px);
+
+    color: #FFFFFF;
+
+    border: 1px solid rgba(165, 238, 255, 0.6);
+    border-radius: 50%;
+
+    font-size: 19px;
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.2);
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.kts-hero-arrow:hover {
+    background: var(--blue-gradient);
+
+    color: #FFFFFF;
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 10px #00BFFF,
+        0 0 20px rgba(0, 123, 255, 0.6);
+}
+
+.kts-prev {
+    left: 25px;
+}
+
+.kts-next {
+    right: 25px;
+}
+
+/* =========================================
+   CAROUSEL DOTS
+========================================= */
+
+.kts-hero-dots {
+    position: absolute;
+
+    bottom: 35px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    z-index: 5;
+}
+
+.kts-hero-dot {
+    padding: 0;
+
+    width: 11px;
+    height: 11px;
+
+    border: 1px solid #C0C0C0;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.4);
+
+    cursor: pointer;
+
+    transition: all 0.4s ease;
+}
+
+.kts-hero-dot.active {
+    width: 38px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #A5EEFF,
+        #007BFF
+    );
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 7px #00BFFF,
+        0 0 15px rgba(0, 123, 255, 0.7);
+}
+
+/* =========================================
+   SLIDE COUNTER
+========================================= */
+
+.kts-hero-count {
+    position: absolute;
+
+    bottom: 35px;
+    right: 6%;
+
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: #E8EBEF;
+
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.kts-hero-count span:first-child {
+    color: #F5D76E;
+    font-size: 26px;
+
+    text-shadow:
+        0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.kts-count-line {
+    width: 65px;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #A5EEFF,
+        #007BFF
+    );
+
+    box-shadow: 0 0 8px #00BFFF;
+}
+
+/* =========================================
+   HERO BOTTOM GLOWING BORDER
+========================================= */
+
+.kts-hero::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #06234F,
+        #007BFF,
+        #C0F5FF,
+        #00BFFF,
+        #007BFF,
+        #06234F
+    );
+
+    background-size: 250% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 20px #007BFF;
+
+    animation: ktsHeroBlueLight 5s linear infinite;
+
+    z-index: 6;
+    pointer-events: none;
+}
+
+/* =========================================
+   CONTENT ANIMATIONS
+========================================= */
+
+.kts-hero-slide.active .kts-hero-subtitle {
+    animation: ktsFadeUp 0.8s ease both;
+}
+
+.kts-hero-slide.active h1 {
+    animation: ktsFadeUp 0.9s ease 0.2s both;
+}
+
+.kts-hero-slide.active p {
+    animation: ktsFadeUp 0.9s ease 0.4s both;
+}
+
+.kts-hero-slide.active .kts-hero-buttons {
+    animation: ktsFadeUp 0.9s ease 0.6s both;
+}
+
+@keyframes ktsFadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.kts-hero button:focus-visible,
+.kts-hero a:focus-visible {
+    outline: 3px solid #A5EEFF;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .kts-hero {
+        height: 75vh;
+        min-height: 600px;
+    }
+
+    .kts-hero-content {
+        max-width: 700px;
+    }
+
+    .kts-hero-content h1 {
+        font-size: clamp(38px, 6vw, 58px);
+    }
+
+    .kts-hero-arrow {
+        width: 40px;
+        height: 40px;
+    }
+
+    .kts-prev {
+        left: 15px;
+    }
+
+    .kts-next {
+        right: 15px;
+    }
+
+    .kts-hero-subtitle {
+        letter-spacing: 3px;
+        font-size: 13px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .kts-hero {
+        height: 75vh;
+        min-height: 620px;
+    }
+
+    .kts-hero-overlay {
+        background: linear-gradient(
+            135deg,
+            rgba(53, 8, 23, 0.92),
+            rgba(88, 28, 54, 0.82),
+            rgba(53, 8, 23, 0.80)
+        );
+    }
+
+    .kts-hero-content {
+        margin-left: 6%;
+        margin-right: 6%;
+
+        text-align: center;
+    }
+
+    .kts-hero-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+
+        margin-bottom: 20px;
+    }
+
+    .kts-hero-content h1 {
+        font-size: clamp(34px, 9vw, 44px);
+        line-height: 1.2;
+        letter-spacing: -0.8px;
+
+        margin: 0 auto 35px;
+    }
+
+    .kts-hero-content p {
+        font-size: 14px;
+        line-height: 1.8;
+
+        margin-bottom: 25px;
+    }
+
+    .kts-hero-buttons {
+        justify-content: center;
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .kts-hero-primary,
+    .kts-hero-secondary {
+        width: 100%;
+        max-width: 280px;
+
+        font-size: 13px;
+        padding: 14px 20px;
+    }
+
+    .kts-hero-arrow {
+        top: auto;
+        bottom: 15px;
+
+        transform: none;
+
+        width: 34px;
+        height: 34px;
+
+        font-size: 13px;
+    }
+
+    .kts-hero-count {
+        display: none;
+    }
+
+    .kts-hero-dots {
+        bottom: 27px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-hero *,
+    .kts-hero *::before,
+    .kts-hero *::after,
+    .kts-hero::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .kts-hero-buttons a:hover {
+        transform: none;
+    }
+
+}
