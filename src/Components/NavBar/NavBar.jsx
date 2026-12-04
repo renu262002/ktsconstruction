@@ -35,10 +35,6 @@ export const NavBar = () => {
       path: "/services/renovations"
     },
     {
-      name: "Construction Consulting",
-      path: "/services/consulting"
-    },
-    {
       name: "Real Estate",
       path: "/real-estate"
     }
@@ -92,21 +88,35 @@ export const NavBar = () => {
           className="kts-logo"
           onClick={closeMenu}
         >
-          <img src={ktslogo} alt="KTS Construction" />
+          <img
+            src={ktslogo}
+            alt="KTS Construction"
+          />
         </NavLink>
 
         {/* NAVIGATION LINKS */}
 
-        <ul className={`kts-nav-menu ${menuOpen ? "open" : ""}`}>
+        <ul
+          className={`kts-nav-menu ${
+            menuOpen ? "open" : ""
+          }`}
+        >
 
           <li>
-            <NavLink to="/" end onClick={closeMenu}>
+            <NavLink
+              to="/"
+              end
+              onClick={closeMenu}
+            >
               Home
             </NavLink>
           </li>
 
           <li>
-            <NavLink to="/about" onClick={closeMenu}>
+            <NavLink
+              to="/about"
+              onClick={closeMenu}
+            >
               About Us
             </NavLink>
           </li>
@@ -115,7 +125,9 @@ export const NavBar = () => {
 
           <li
             className="kts-dropdown"
-            onMouseLeave={() => setDropdownOpen(false)}
+            onMouseLeave={() =>
+              setDropdownOpen(false)
+            }
             onKeyDown={(e) => {
               if (e.key === "Escape") {
                 setDropdownOpen(false);
@@ -123,26 +135,47 @@ export const NavBar = () => {
             }}
           >
 
-            <button
-              type="button"
-              className={`kts-dropdown-button ${
-                dropdownOpen ? "selected" : ""
-              }`}
-              onClick={() => setDropdownOpen(!dropdownOpen)}
-              aria-expanded={dropdownOpen}
-              aria-controls="kts-services-dropdown"
-            >
-              Services
+            <div className="kts-services-nav">
 
-              <span
-                className={`kts-dropdown-arrow ${
-                  dropdownOpen ? "rotate" : ""
-                }`}
+              {/* MAIN SERVICES PAGE LINK */}
+
+              <NavLink
+                to="/services"
+                className="kts-services-main-link"
+                onClick={closeMenu}
               >
-                ▾
-              </span>
+                Services
+              </NavLink>
 
-            </button>
+              {/* SEPARATE DROPDOWN BUTTON */}
+
+              <button
+                type="button"
+                className={`kts-dropdown-button kts-services-toggle ${
+                  dropdownOpen ? "selected" : ""
+                }`}
+                onClick={() =>
+                  setDropdownOpen(!dropdownOpen)
+                }
+                aria-label="Toggle services dropdown"
+                aria-expanded={dropdownOpen}
+                aria-controls="kts-services-dropdown"
+              >
+
+                <span
+                  className={`kts-dropdown-arrow ${
+                    dropdownOpen ? "rotate" : ""
+                  }`}
+                  aria-hidden="true"
+                >
+                  ▾
+                </span>
+
+              </button>
+
+            </div>
+
+            {/* INDIVIDUAL SERVICE PAGES */}
 
             <ul
               id="kts-services-dropdown"
@@ -151,25 +184,19 @@ export const NavBar = () => {
               }`}
             >
 
-              <li>
-                <NavLink
-                  to="/services"
-                  end
-                  onClick={closeMenu}
-                >
-                  View All Services
-                </NavLink>
-              </li>
-
               {services.map((service) => (
+
                 <li key={service.path}>
+
                   <NavLink
                     to={service.path}
                     onClick={closeMenu}
                   >
                     {service.name}
                   </NavLink>
+
                 </li>
+
               ))}
 
             </ul>
@@ -177,18 +204,25 @@ export const NavBar = () => {
           </li>
 
           <li>
-            <NavLink to="/projects" onClick={closeMenu}>
+            <NavLink
+              to="/projects"
+              onClick={closeMenu}
+            >
               Projects
             </NavLink>
           </li>
 
           <li>
-            <NavLink to="/contact" onClick={closeMenu}>
+            <NavLink
+              to="/contact"
+              onClick={closeMenu}
+            >
               Contact Us
             </NavLink>
           </li>
 
           <li className="kts-mobile-quote">
+
             <NavLink
               to="/contact"
               className="kts-quote-btn"
@@ -196,6 +230,7 @@ export const NavBar = () => {
             >
               Get a Quote ↗
             </NavLink>
+
           </li>
 
         </ul>
@@ -218,7 +253,9 @@ export const NavBar = () => {
 
         <button
           type="button"
-          className={`kts-hamburger ${menuOpen ? "active" : ""}`}
+          className={`kts-hamburger ${
+            menuOpen ? "active" : ""
+          }`}
           onClick={() => {
             setMenuOpen(!menuOpen);
             setDropdownOpen(false);
@@ -226,9 +263,11 @@ export const NavBar = () => {
           aria-label="Toggle navigation menu"
           aria-expanded={menuOpen}
         >
+
           <span></span>
           <span></span>
           <span></span>
+
         </button>
 
       </nav>

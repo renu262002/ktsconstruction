@@ -1,0 +1,2194 @@
+/* =========================================
+   KTS CONSTRUCTION - CONTACT US PAGE
+========================================= */
+
+.kts-contact-page {
+    --kcp-deep: #350817;
+    --kcp-burgundy: #581C36;
+    --kcp-wine: #93415C;
+    --kcp-gold: #D4AF37;
+    --kcp-silver: #E8EBEF;
+    --kcp-blue: #007BFF;
+    --kcp-cyan: #00BFFF;
+
+    --kcp-gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2,
+        #D4AF37,
+        #FFF1A3,
+        #A67812
+    );
+
+    --kcp-blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    width: 100%;
+    max-width: 100%;
+
+    background: #350817;
+    color: #FFFFFF;
+
+    font-family: "Poppins", sans-serif;
+
+    overflow: hidden;
+}
+
+.kts-contact-page,
+.kts-contact-page *,
+.kts-contact-page *::before,
+.kts-contact-page *::after {
+    box-sizing: border-box;
+}
+
+.kts-contact-page img {
+    display: block;
+    max-width: 100%;
+}
+
+.kts-contact-page a {
+    text-decoration: none;
+}
+
+.kts-contact-page button,
+.kts-contact-page input,
+.kts-contact-page select,
+.kts-contact-page textarea {
+    font-family: inherit;
+}
+
+.kts-contact-page button {
+    cursor: pointer;
+}
+
+.kts-contact-page p {
+    overflow-wrap: break-word;
+}
+
+/* =========================================
+   COMMON CONTAINER
+========================================= */
+
+.kcp-container {
+    width: 100%;
+    max-width: 1450px;
+    min-width: 0;
+
+    margin: 0 auto;
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+.kts-contact-page h1,
+.kts-contact-page h2,
+.kts-contact-page h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #E8EBEF;
+    font-weight: 600;
+}
+
+.kts-contact-page h2 {
+    font-size: clamp(34px, 4vw, 60px);
+
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+
+    margin: 0 0 25px;
+}
+
+.kts-contact-page h1 > span,
+.kts-contact-page h2 > span {
+    color: #F5D76E;
+}
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kts-contact-page h1 > span,
+    .kts-contact-page h2 > span {
+
+        background: var(--kcp-gold-gradient);
+
+        background-clip: text;
+        -webkit-background-clip: text;
+
+        -webkit-text-fill-color: transparent;
+
+    }
+
+}
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.kcp-label {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.kcp-label > span {
+    width: 40px;
+    height: 1px;
+
+    flex-shrink: 0;
+
+    background: #D4AF37;
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+/* =========================================
+   GLOSSY BLUE BUTTON
+========================================= */
+
+.kcp-primary-button,
+.kcp-outline-button {
+    position: relative;
+
+    isolation: isolate;
+    overflow: hidden;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    max-width: 100%;
+
+    padding: 17px 25px;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 6px;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.kcp-primary-button {
+    background: var(--kcp-blue-gradient);
+
+    border: 1px solid #67D6FF;
+
+    text-shadow:
+        0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 6px rgba(0, 191, 255, 0.8),
+        0 0 15px rgba(0, 123, 255, 0.35),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* BUTTON SHINE */
+
+.kcp-primary-button::after {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 35%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.55),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation:
+        kcpButtonShine 5s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes kcpButtonShine {
+
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
+
+}
+
+.kcp-primary-button:hover,
+.kcp-outline-button:hover {
+    color: #FFFFFF;
+
+    transform: translateY(-4px);
+
+    border-color: #A5EEFF;
+
+    box-shadow:
+        0 0 12px rgba(0, 191, 255, 0.8),
+        0 0 25px rgba(0, 123, 255, 0.35);
+}
+
+.kcp-primary-button > span,
+.kcp-outline-button > span {
+    font-size: 22px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.kcp-primary-button:hover > span,
+.kcp-outline-button:hover > span {
+    transform: translate(3px, -3px);
+}
+
+.kcp-outline-button {
+    background: rgba(53, 8, 23, 0.4);
+
+    border: 1px solid #D4AF37;
+}
+
+/* =========================================
+   CONTACT HERO
+========================================= */
+
+.kcp-hero {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 560px;
+
+    padding: 65px 7% 105px;
+
+    background: #350817;
+
+    overflow: hidden;
+}
+
+.kcp-hero-image {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -3;
+}
+
+.kcp-hero-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    animation:
+        kcpHeroZoom 22s ease-in-out
+        infinite alternate;
+}
+
+@keyframes kcpHeroZoom {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+
+}
+
+.kcp-hero-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(53, 8, 23, 0.98),
+        rgba(88, 28, 54, 0.9) 35%,
+        rgba(53, 8, 23, 0.5) 75%,
+        rgba(53, 8, 23, 0.3)
+    );
+
+    z-index: -2;
+}
+
+/* DECORATIVE GOLD FRAME */
+
+.kcp-hero::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 25px 3%;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.35);
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+/* BLUE LIGHT BORDER */
+
+.kcp-hero::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF;
+
+    animation:
+        kcpMovingLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes kcpMovingLight {
+
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+
+}
+
+.kcp-hero-container {
+    width: 100%;
+    max-width: 1450px;
+
+    margin: 0 auto;
+
+    animation:
+        kcpHeroEntrance 1s ease both;
+}
+
+@keyframes kcpHeroEntrance {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* BREADCRUMB */
+
+.kcp-breadcrumb {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #FFFFFF;
+
+    font-size: 12px;
+
+    margin-bottom: 40px;
+}
+
+.kcp-breadcrumb a {
+    color: #F5D76E;
+}
+
+.kcp-breadcrumb a:hover {
+    color: #A5EEFF;
+}
+
+/* HERO GRID */
+
+.kcp-hero-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.4fr)
+        minmax(0, 0.6fr);
+
+    align-items: center;
+
+    gap: 45px;
+}
+
+.kcp-hero-content {
+    min-width: 0;
+}
+
+.kcp-hero h1 {
+    font-size: clamp(45px, 6vw, 90px);
+
+    letter-spacing: -2px;
+    line-height: 1.05;
+
+    margin: 0 0 25px;
+}
+
+.kcp-hero h1 > span {
+    display: inline-block;
+
+    font-style: italic;
+}
+
+.kcp-hero-content > p {
+    max-width: 550px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin: 0 0 30px;
+}
+
+/* HERO RIGHT DECORATION */
+
+.kcp-hero-decoration {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+}
+
+.kcp-decoration-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 220px;
+    height: 220px;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.7);
+
+    border-radius: 50%;
+
+    background: rgba(53, 8, 23, 0.25);
+
+    backdrop-filter: blur(5px);
+
+    box-shadow:
+        0 0 0 15px rgba(212, 175, 55, 0.06),
+        0 0 0 30px rgba(212, 175, 55, 0.04);
+}
+
+.kcp-decoration-circle > span {
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 110px;
+
+    animation:
+        kcpArrowFloat 3s ease-in-out infinite;
+}
+
+@keyframes kcpArrowFloat {
+
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(8px, -8px);
+    }
+
+}
+
+.kcp-hero-decoration > p {
+    color: #FFFFFF;
+
+    font-size: 12px;
+
+    letter-spacing: 5px;
+    line-height: 2;
+
+    text-align: center;
+
+    margin: 0;
+}
+
+.kcp-hero-bottom {
+    position: absolute;
+
+    bottom: 40px;
+    left: 7%;
+    right: 7%;
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   QUICK CONTACT STRIP
+========================================= */
+
+.kcp-contact-strip {
+    position: relative;
+
+    padding: 0 6%;
+
+    background: linear-gradient(
+        120deg,
+        #581C36,
+        #350817
+    );
+
+    border-bottom: 1px solid
+        rgba(212, 175, 55, 0.35);
+}
+
+.kcp-strip-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    width: 100%;
+    max-width: 1450px;
+
+    margin: 0 auto;
+}
+
+.kcp-strip-item {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    min-width: 0;
+
+    padding: 35px 25px;
+
+    border-right: 1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+.kcp-strip-item:last-child {
+    border-right: none;
+}
+
+.kcp-strip-item > div:last-child {
+    min-width: 0;
+}
+
+.kcp-strip-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    color: #F5D76E;
+
+    border: 1px solid #D4AF37;
+    border-radius: 50%;
+
+    transition:
+        background 0.4s ease,
+        color 0.4s ease,
+        transform 0.4s ease;
+}
+
+.kcp-strip-icon svg {
+    width: 27px;
+    height: 27px;
+}
+
+.kcp-strip-item:hover .kcp-strip-icon {
+    background: var(--kcp-gold-gradient);
+
+    color: #350817;
+
+    transform: translateY(-4px);
+}
+
+.kcp-strip-label {
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.kcp-strip-item a,
+.kcp-strip-item h3 {
+    display: block;
+
+    color: #E8EBEF;
+
+    font-family: inherit;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    line-height: 1.6;
+
+    margin: 0 0 4px;
+
+    overflow-wrap: anywhere;
+}
+
+.kcp-strip-item a:hover {
+    color: #A5EEFF;
+}
+
+.kcp-strip-item p {
+    color: #D9C8D2;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    margin: 5px 0 0;
+}
+
+/* =========================================
+   MAIN ENQUIRY SECTION
+========================================= */
+
+.kcp-enquiry-section {
+    position: relative;
+
+    padding: 100px 7%;
+
+    background: radial-gradient(
+        ellipse at 10% 20%,
+        #581C36,
+        #350817 75%
+    );
+
+    scroll-margin-top: 220px;
+}
+
+.kcp-enquiry-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.85fr)
+        minmax(0, 1.15fr);
+
+    align-items: start;
+
+    gap: 75px;
+}
+
+.kcp-enquiry-left {
+    min-width: 0;
+}
+
+.kcp-enquiry-left > p {
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.95;
+
+    margin: 0 0 20px;
+}
+
+/* LEFT SIDE IMAGE */
+
+.kcp-enquiry-image {
+    position: relative;
+
+    isolation: isolate;
+
+    height: 370px;
+
+    margin-top: 35px;
+
+    overflow: hidden;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.5);
+
+    border-radius: 80px 0 0 0;
+}
+
+.kcp-enquiry-image img {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -2;
+
+    transition: transform 0.9s ease;
+}
+
+.kcp-enquiry-image:hover img {
+    transform: scale(1.08);
+}
+
+.kcp-enquiry-image-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        transparent 20%,
+        rgba(53, 8, 23, 0.65) 60%,
+        rgba(53, 8, 23, 0.98)
+    );
+
+    z-index: -1;
+}
+
+.kcp-enquiry-image-content {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 30px;
+}
+
+.kcp-enquiry-image-content > span {
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.kcp-enquiry-image-content h3 {
+    font-size: 30px;
+
+    line-height: 1.3;
+
+    margin: 12px 0 0;
+}
+
+/* DIRECT CONTACT */
+
+.kcp-direct-contact {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 30px;
+
+    padding: 22px 0;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-bottom: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.kcp-direct-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    background: var(--kcp-blue-gradient);
+
+    border: 1px solid #67D6FF;
+    border-radius: 50%;
+
+    color: #FFFFFF;
+
+    font-size: 23px;
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.5);
+}
+
+.kcp-direct-contact h3 {
+    font-family: inherit;
+
+    font-size: 14px;
+
+    margin: 0 0 8px;
+}
+
+.kcp-direct-contact a {
+    color: #F5D76E;
+
+    font-size: 13px;
+}
+
+.kcp-direct-contact a:hover {
+    color: #A5EEFF;
+}
+
+/* =========================================
+   ENQUIRY FORM PANEL
+========================================= */
+
+.kcp-form-panel {
+    position: relative;
+
+    isolation: isolate;
+
+    min-width: 0;
+
+    padding: 45px;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #581C36 45%,
+        #350817
+    );
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.5);
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.2),
+        inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+.kcp-form-panel::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 10px #00BFFF;
+
+    animation:
+        kcpMovingLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+.kcp-form-watermark {
+    position: absolute;
+
+    top: 0;
+    right: -10px;
+
+    color: rgba(255, 255, 255, 0.035);
+
+    font-family: Georgia, serif;
+    font-size: 160px;
+
+    z-index: -1;
+
+    pointer-events: none;
+}
+
+.kcp-form-heading {
+    padding-bottom: 30px;
+
+    margin-bottom: 30px;
+
+    border-bottom: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.kcp-form-heading > span {
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+.kcp-form-heading h3 {
+    font-size: clamp(30px, 3vw, 44px);
+
+    margin: 0 0 15px;
+}
+
+.kcp-form-heading p {
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.kcp-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 24px 18px;
+}
+
+.kcp-field {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    gap: 10px;
+}
+
+.kcp-field.full {
+    grid-column: 1 / -1;
+}
+
+.kcp-field label {
+    color: #E8EBEF;
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.kcp-field label > span {
+    color: #F5D76E;
+}
+
+/* INPUT FIELDS */
+
+.kcp-field input,
+.kcp-field select,
+.kcp-field textarea {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    background: rgba(53, 8, 23, 0.65);
+
+    color: #FFFFFF;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.25);
+
+    border-radius: 6px;
+
+    padding: 15px 14px;
+
+    font-size: 13px;
+
+    outline: none;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+.kcp-field input,
+.kcp-field select {
+    min-height: 52px;
+}
+
+.kcp-field textarea {
+    min-height: 135px;
+
+    line-height: 1.8;
+
+    resize: vertical;
+}
+
+.kcp-field input::placeholder,
+.kcp-field textarea::placeholder {
+    color: #C9AFBE;
+    opacity: 1;
+}
+
+.kcp-field select {
+    cursor: pointer;
+
+    color-scheme: dark;
+}
+
+.kcp-field select option {
+    color: #FFFFFF;
+    background: #350817;
+}
+
+.kcp-field input:focus,
+.kcp-field select:focus,
+.kcp-field textarea:focus {
+    background: rgba(53, 8, 23, 0.9);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 123, 255, 0.15),
+        0 0 10px rgba(0, 191, 255, 0.2);
+}
+
+/* =========================================
+   FORM BUTTONS
+========================================= */
+
+.kcp-submit {
+    width: 100%;
+
+    justify-content: space-between;
+
+    min-height: 58px;
+
+    margin-top: 30px;
+
+    text-align: left;
+}
+
+.kcp-reset {
+    display: block;
+
+    background: transparent;
+
+    border: none;
+
+    color: #F5D76E;
+
+    font-size: 12px;
+
+    margin: 18px auto 0;
+
+    padding: 5px 12px;
+
+    transition: color 0.3s ease;
+}
+
+.kcp-reset:hover {
+    color: #A5EEFF;
+}
+
+.kcp-form-privacy {
+    color: #D9C8D2;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    margin: 20px 0 0;
+}
+
+/* ERROR MESSAGE */
+
+.kcp-form-error {
+    margin-top: 20px;
+
+    padding: 13px 15px;
+
+    color: #FFD5D5;
+
+    background: rgba(220, 38, 38, 0.15);
+
+    border: 1px solid
+        rgba(255, 120, 120, 0.45);
+
+    border-radius: 6px;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+/* SUBMISSION STATUS */
+
+.kcp-form-status {
+    margin-top: 20px;
+
+    padding: 13px 15px;
+
+    color: #C7F9DF;
+
+    background: rgba(22, 163, 74, 0.15);
+
+    border: 1px solid
+        rgba(134, 239, 172, 0.4);
+
+    border-radius: 6px;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+/* =========================================
+   SERVICE LOCATIONS
+========================================= */
+
+.kcp-locations {
+    padding: 95px 7%;
+
+    background: linear-gradient(
+        135deg,
+        #581C36,
+        #350817
+    );
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.kcp-location-heading {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(0, 0.8fr);
+
+    align-items: end;
+
+    gap: 50px;
+
+    margin-bottom: 50px;
+}
+
+.kcp-location-heading h2 {
+    margin: 0;
+}
+
+.kcp-location-heading > p {
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+.kcp-location-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+/* LOCATION CARD */
+
+.kcp-location-card {
+    position: relative;
+
+    isolation: isolate;
+
+    min-width: 0;
+
+    padding: 40px;
+
+    overflow: hidden;
+
+    background: rgba(53, 8, 23, 0.45);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.35);
+
+    transition:
+        background 0.4s ease,
+        border-color 0.4s ease,
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kcp-location-card:hover {
+    background: rgba(88, 28, 54, 0.9);
+
+    border-color: #67D6FF;
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 15px rgba(0, 123, 255, 0.25);
+}
+
+.kcp-location-number {
+    position: absolute;
+
+    right: 10px;
+    bottom: -25px;
+
+    color: rgba(212, 175, 55, 0.07);
+
+    font-family: Georgia, serif;
+
+    font-size: 200px;
+
+    line-height: 1;
+
+    z-index: -1;
+}
+
+.kcp-location-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    color: #F5D76E;
+
+    border: 1px solid #D4AF37;
+    border-radius: 50%;
+
+    margin-bottom: 25px;
+
+    transition:
+        background 0.4s ease,
+        color 0.4s ease;
+}
+
+.kcp-location-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+.kcp-location-card:hover .kcp-location-icon {
+    color: #350817;
+
+    background: var(--kcp-gold-gradient);
+}
+
+.kcp-location-label {
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+}
+
+.kcp-location-card h3 {
+    font-size: clamp(35px, 4vw, 55px);
+
+    margin: 15px 0 12px;
+}
+
+.kcp-location-card > p {
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    margin: 0;
+}
+
+.kcp-location-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    padding-top: 25px;
+
+    margin-top: 25px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+.kcp-location-actions a {
+    color: #F5D76E;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+.kcp-location-actions a:hover {
+    color: #A5EEFF;
+}
+
+/* =========================================
+   ESTIMATE CTA
+========================================= */
+
+.kcp-estimate {
+    position: relative;
+
+    padding: 85px 7%;
+
+    background: radial-gradient(
+        ellipse at 80% 30%,
+        #93415C,
+        #581C36 35%,
+        #350817 80%
+    );
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.35);
+}
+
+.kcp-estimate-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.3fr)
+        minmax(0, 0.7fr);
+
+    align-items: center;
+
+    gap: 60px;
+}
+
+.kcp-estimate-grid p {
+    max-width: 650px;
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+.kcp-estimate-action {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    gap: 18px;
+}
+
+.kcp-estimate-action .kcp-primary-button,
+.kcp-estimate-action .kcp-outline-button {
+    width: 100%;
+
+    justify-content: space-between;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.kts-contact-page a:focus-visible,
+.kts-contact-page button:focus-visible {
+    outline: 3px solid #A5EEFF;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .kcp-enquiry-grid {
+        gap: 45px;
+    }
+
+    .kcp-form-panel {
+        padding: 35px;
+    }
+
+    .kcp-strip-item {
+        gap: 15px;
+
+        padding: 30px 18px;
+    }
+
+    .kcp-strip-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .kcp-strip-icon svg {
+        width: 23px;
+        height: 23px;
+    }
+
+    .kcp-strip-item a,
+    .kcp-strip-item h3 {
+        font-size: 13px;
+    }
+
+    .kcp-enquiry-section,
+    .kcp-locations {
+        padding: 80px 6%;
+    }
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .kcp-hero {
+        min-height: 500px;
+
+        padding: 55px 5% 90px;
+    }
+
+    .kcp-hero-grid {
+        gap: 30px;
+    }
+
+    .kcp-decoration-circle {
+        width: 150px;
+        height: 150px;
+    }
+
+    .kcp-decoration-circle > span {
+        font-size: 75px;
+    }
+
+    .kcp-contact-strip {
+        padding: 0 4%;
+    }
+
+    .kcp-strip-item {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 18px;
+    }
+
+    .kcp-enquiry-section,
+    .kcp-locations {
+        padding: 75px 5%;
+    }
+
+    .kcp-enquiry-grid {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 45px;
+    }
+
+    .kcp-enquiry-image {
+        height: 400px;
+    }
+
+    .kcp-form-panel {
+        padding: 40px;
+    }
+
+    .kcp-location-heading {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 25px;
+
+        margin-bottom: 35px;
+    }
+
+    .kcp-location-heading > p {
+        max-width: 650px;
+    }
+
+    .kcp-location-card {
+        padding: 30px;
+    }
+
+    .kcp-estimate {
+        padding: 70px 5%;
+    }
+
+    .kcp-estimate-grid {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 30px;
+    }
+
+    .kcp-estimate-action {
+        max-width: 500px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .kcp-hero {
+        min-height: 480px;
+
+        padding: 45px 6% 95px;
+    }
+
+    .kcp-hero::before {
+        inset: 15px;
+    }
+
+    .kcp-hero-overlay {
+        background: linear-gradient(
+            135deg,
+            rgba(53, 8, 23, 0.96),
+            rgba(88, 28, 54, 0.85),
+            rgba(53, 8, 23, 0.6)
+        );
+    }
+
+    .kcp-hero-grid {
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    .kcp-hero-decoration {
+        display: none;
+    }
+
+    .kcp-breadcrumb {
+        margin-bottom: 30px;
+    }
+
+    .kcp-label {
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+
+        gap: 8px;
+
+        margin-bottom: 20px;
+    }
+
+    .kcp-label > span {
+        width: 25px;
+    }
+
+    .kcp-hero h1 {
+        font-size: clamp(40px, 10vw, 52px);
+
+        letter-spacing: -1px;
+    }
+
+    .kcp-hero-content > p {
+        font-size: 14px;
+    }
+
+    .kcp-hero-bottom {
+        bottom: 30px;
+
+        left: 6%;
+        right: 6%;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 8px;
+
+        font-size: 9px;
+
+        letter-spacing: 1.5px;
+    }
+
+    /* CONTACT STRIP */
+
+    .kcp-strip-container {
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    .kcp-strip-item {
+        flex-direction: row;
+
+        align-items: center;
+
+        gap: 18px;
+
+        padding: 25px 10px;
+
+        border-right: none;
+
+        border-bottom: 1px solid
+            rgba(212, 175, 55, 0.25);
+    }
+
+    .kcp-strip-item:last-child {
+        border-bottom: none;
+    }
+
+    .kcp-strip-item a,
+    .kcp-strip-item h3 {
+        font-size: 14px;
+    }
+
+    /* MAIN ENQUIRY */
+
+    .kcp-enquiry-section,
+    .kcp-locations {
+        padding: 60px 5%;
+    }
+
+    .kts-contact-page h2 {
+        font-size: 35px;
+
+        letter-spacing: -0.5px;
+    }
+
+    .kcp-enquiry-grid {
+        gap: 35px;
+    }
+
+    .kcp-enquiry-image {
+        height: 320px;
+
+        border-radius: 60px 0 0 0;
+    }
+
+    .kcp-enquiry-image-content {
+        padding: 25px 20px;
+    }
+
+    .kcp-enquiry-image-content h3 {
+        font-size: 25px;
+    }
+
+    /* FORM PANEL */
+
+    .kcp-form-panel {
+        padding: 28px 20px;
+    }
+
+    .kcp-form-heading {
+        padding-bottom: 25px;
+
+        margin-bottom: 25px;
+    }
+
+    .kcp-form-heading h3 {
+        font-size: 32px;
+    }
+
+    .kcp-form-grid {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .kcp-field input,
+    .kcp-field select,
+    .kcp-field textarea {
+        font-size: 16px;
+
+        padding: 14px 12px;
+    }
+
+    .kcp-field label {
+        font-size: 12px;
+    }
+
+    .kcp-primary-button,
+    .kcp-outline-button {
+        padding: 15px 20px;
+
+        font-size: 13px;
+
+        gap: 15px;
+    }
+
+    .kcp-submit {
+        width: 100%;
+
+        min-height: 55px;
+
+        margin-top: 25px;
+    }
+
+    /* LOCATIONS */
+
+    .kcp-location-grid {
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .kcp-location-card {
+        padding: 28px 22px;
+    }
+
+    .kcp-location-card h3 {
+        font-size: 38px;
+    }
+
+    .kcp-location-number {
+        font-size: 160px;
+    }
+
+    .kcp-location-actions {
+        gap: 20px;
+    }
+
+    .kcp-location-actions a {
+        font-size: 12px;
+    }
+
+    /* ESTIMATE */
+
+    .kcp-estimate {
+        padding: 60px 5%;
+    }
+
+    .kcp-estimate-action {
+        max-width: 100%;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .kcp-hero h1 {
+        font-size: 38px;
+    }
+
+    .kts-contact-page h2 {
+        font-size: 30px;
+    }
+
+    .kcp-form-panel {
+        padding: 25px 15px;
+    }
+
+    .kcp-form-heading h3 {
+        font-size: 28px;
+    }
+
+    .kcp-enquiry-image {
+        height: 280px;
+    }
+
+    .kcp-enquiry-image-content h3 {
+        font-size: 23px;
+    }
+
+    .kcp-submit {
+        font-size: 12px;
+    }
+
+    .kcp-location-card {
+        padding: 25px 18px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-contact-page *,
+    .kts-contact-page *::before,
+    .kts-contact-page *::after {
+
+        animation: none !important;
+        transition: none !important;
+
+    }
+
+    .kcp-primary-button:hover,
+    .kcp-outline-button:hover,
+    .kcp-location-card:hover,
+    .kcp-strip-item:hover .kcp-strip-icon,
+    .kcp-enquiry-image:hover img,
+    .kcp-primary-button:hover > span,
+    .kcp-outline-button:hover > span {
+        transform: none;
+    }
+
+}
+/* =========================================
+   GOOGLE MAP LOCATION SECTION
+========================================= */
+
+.kcp-map-section {
+    position: relative;
+    width: 100%;
+    padding: 90px 7%;
+
+    background: linear-gradient(
+        135deg,
+        #350817,
+        #581C36,
+        #350817
+    );
+
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+/* MAP HEADING */
+
+.kcp-map-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.kcp-map-heading .kcp-label {
+    justify-content: center;
+}
+
+.kcp-map-heading h2 {
+    margin-bottom: 20px;
+}
+
+.kcp-map-heading p {
+    color: #F0E5EB;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* MAP GRID */
+
+.kcp-map-wrapper {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.8fr)
+        minmax(0, 1.2fr);
+
+    min-height: 450px;
+
+    border: 1px solid #D4AF37;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 0 15px rgba(0, 123, 255, 0.2),
+        0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* OFFICE ADDRESS PANEL */
+
+.kcp-map-address {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    min-width: 0;
+    padding: 45px;
+
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #581C36 45%,
+        #350817
+    );
+}
+
+/* LOCATION ICON */
+
+.kcp-map-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    background: var(--kcp-blue-gradient);
+
+    border: 1px solid #67D6FF;
+    border-radius: 50%;
+
+    font-size: 30px;
+
+    box-shadow:
+        0 0 10px #00BFFF,
+        0 0 25px rgba(0, 123, 255, 0.4);
+
+    margin-bottom: 25px;
+
+    animation: kcpMapIconFloat 3s ease-in-out infinite;
+}
+
+@keyframes kcpMapIconFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+/* OFFICE LABEL */
+
+.kcp-map-label {
+    color: #F5D76E;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+/* COMPANY NAME */
+
+.kcp-map-address h3 {
+    color: #E8EBEF;
+
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 3vw, 40px);
+
+    margin: 0 0 20px;
+}
+
+/* ADDRESS */
+
+.kcp-map-address > p {
+    color: #FFFFFF;
+
+    font-size: 15px;
+    line-height: 2;
+
+    margin: 0 0 25px;
+}
+
+/* CONTACT NUMBERS */
+
+.kcp-map-contact {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    gap: 12px;
+
+    padding: 20px 0;
+    margin-bottom: 25px;
+
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.kcp-map-contact a {
+    color: #F5D76E;
+
+    font-size: 14px;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.kcp-map-contact a:hover {
+    color: #A5EEFF;
+}
+
+/* DIRECTIONS BUTTON */
+
+.kcp-map-address .kcp-primary-button {
+    width: 100%;
+
+    justify-content: space-between;
+}
+
+/* GOOGLE MAP FRAME */
+
+.kcp-map-frame {
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 450px;
+
+    overflow: hidden;
+
+    background: #E8EBEF;
+}
+
+.kcp-map-frame iframe {
+    position: absolute;
+
+    inset: 0;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    border: none;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1024px) {
+
+    .kcp-map-section {
+        padding: 75px 5%;
+    }
+
+    .kcp-map-address {
+        padding: 30px;
+    }
+
+    .kcp-map-wrapper {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .kcp-map-section {
+        padding: 60px 5%;
+    }
+
+    .kcp-map-heading {
+        margin-bottom: 30px;
+    }
+
+    .kcp-map-wrapper {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .kcp-map-address {
+        padding: 30px 22px;
+    }
+
+    .kcp-map-address h3 {
+        font-size: 30px;
+    }
+
+    .kcp-map-address > p {
+        font-size: 14px;
+    }
+
+    .kcp-map-frame {
+        min-height: 350px;
+    }
+
+    .kcp-map-icon {
+        width: 55px;
+        height: 55px;
+
+        font-size: 25px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kcp-map-icon {
+        animation: none;
+    }
+}

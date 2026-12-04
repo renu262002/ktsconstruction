@@ -219,6 +219,9 @@
 /* ======================================
    LOGO
 ====================================== */
+/* ======================================
+   LOGO - WHITE BACKGROUND
+====================================== */
 
 .kts-logo {
     display: flex;
@@ -226,6 +229,10 @@
     justify-content: center;
     flex-shrink: 0;
     text-decoration: none;
+
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 .kts-logo img {
@@ -233,6 +240,8 @@
     height: 100px;
     max-width: 100%;
     object-fit: contain;
+
+    background-color: #FFFFFF;
 
     filter: drop-shadow(
         0 2px 6px rgba(255, 255, 255, 0.15)
@@ -250,7 +259,6 @@
         0 0 8px rgba(212, 175, 55, 0.4)
     );
 }
-
 /* ======================================
    NAVIGATION MENU
 ====================================== */
@@ -926,6 +934,182 @@
     .kts-header .kts-moving-brand {
         animation: none !important;
         margin: 0 auto;
+    }
+
+}
+/* =========================================
+   SERVICES LINK AND DROPDOWN BUTTON
+========================================= */
+
+.kts-header .kts-services-nav {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* MAIN SERVICES PAGE LINK */
+
+.kts-header .kts-services-main-link {
+    position: relative;
+
+    display: inline-block;
+
+    color: #E8EBEF;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    padding: 12px 0;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+/* GLOWING BLUE UNDERLINE */
+
+.kts-header .kts-services-main-link::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 4px;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #C0F5FF,
+        #00BFFF
+    );
+
+    box-shadow:
+        0 0 7px #00BFFF,
+        0 0 14px #007BFF;
+
+    transition: width 0.4s ease;
+}
+
+.kts-header .kts-services-main-link:hover,
+.kts-header .kts-services-main-link.active {
+    color: #A5EEFF;
+
+    text-shadow:
+        0 0 8px rgba(0, 191, 255, 0.8),
+        0 0 16px rgba(0, 123, 255, 0.5);
+}
+
+.kts-header .kts-services-main-link:hover::after,
+.kts-header .kts-services-main-link.active::after {
+    width: 100%;
+}
+
+/* SEPARATE DROPDOWN ARROW BUTTON */
+
+.kts-header .kts-services-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    padding: 0;
+
+    background: transparent;
+    border: none;
+
+    cursor: pointer;
+}
+
+.kts-header .kts-services-toggle .kts-dropdown-arrow {
+    display: inline-block;
+
+    color: #67D6FF;
+
+    font-size: 18px;
+
+    transition:
+        transform 0.3s ease;
+}
+
+.kts-header .kts-services-toggle:hover
+.kts-dropdown-arrow {
+    color: #FFFFFF;
+
+    text-shadow:
+        0 0 10px #00BFFF;
+}
+
+.kts-header .kts-services-toggle
+.kts-dropdown-arrow.rotate {
+    transform: rotate(180deg);
+}
+
+/* LAPTOP RESPONSIVE */
+
+@media (max-width: 1200px) {
+
+    .kts-header .kts-services-main-link {
+        font-size: 14px;
+    }
+
+}
+
+/* TABLET AND MOBILE RESPONSIVE */
+
+@media (max-width: 1024px) {
+
+    .kts-header .kts-services-nav {
+        width: 100%;
+
+        justify-content: space-between;
+    }
+
+    .kts-header .kts-services-main-link {
+        flex: 1;
+        min-width: 0;
+
+        font-size: 16px;
+
+        padding: 15px 0;
+    }
+
+    .kts-header .kts-services-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .kts-header .kts-services-main-link {
+        font-size: 14px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-header .kts-services-main-link,
+    .kts-header .kts-services-main-link::after,
+    .kts-header .kts-dropdown-arrow {
+        transition: none !important;
     }
 
 }

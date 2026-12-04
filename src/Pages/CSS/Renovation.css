@@ -1,0 +1,3414 @@
+/* =========================================
+   KTS CONSTRUCTION
+   RENOVATION & REMODELING PAGE
+========================================= */
+
+.kts-renovation-page {
+
+    --krv-deep: #350817;
+    --krv-burgundy: #581C36;
+    --krv-wine: #93415C;
+    --krv-gold: #D4AF37;
+    --krv-silver: #E8EBEF;
+    --krv-blue: #007BFF;
+    --krv-cyan: #00BFFF;
+
+    --krv-gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2 0%,
+        #F5D76E 25%,
+        #D4AF37 45%,
+        #FFF1A3 65%,
+        #A67812 100%
+    );
+
+    --krv-blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    width: 100%;
+    max-width: 100%;
+
+    background: #350817;
+    color: #FFFFFF;
+
+    font-family: "Poppins", sans-serif;
+
+    overflow: clip;
+}
+
+.kts-renovation-page,
+.kts-renovation-page *,
+.kts-renovation-page *::before,
+.kts-renovation-page *::after {
+
+    box-sizing: border-box;
+}
+
+.kts-renovation-page img {
+
+    display: block;
+    max-width: 100%;
+}
+
+.kts-renovation-page a {
+
+    text-decoration: none;
+}
+
+.kts-renovation-page button,
+.kts-renovation-page input,
+.kts-renovation-page select,
+.kts-renovation-page textarea {
+
+    font-family: inherit;
+}
+
+.kts-renovation-page button {
+
+    cursor: pointer;
+}
+
+.kts-renovation-page p {
+
+    overflow-wrap: break-word;
+}
+
+/* =========================================
+   COMMON CONTAINER
+========================================= */
+
+.krv-container {
+
+    width: 100%;
+    max-width: 1450px;
+    min-width: 0;
+
+    margin: 0 auto;
+}
+
+.krv-section {
+
+    padding: 95px 7%;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.2);
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+.kts-renovation-page h1,
+.kts-renovation-page h2,
+.kts-renovation-page h3 {
+
+    color: #E8EBEF;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-weight: 600;
+}
+
+.kts-renovation-page h2 {
+
+    font-size: clamp(34px, 4vw, 62px);
+
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+
+    margin: 0 0 25px;
+}
+
+.kts-renovation-page h1 > span,
+.kts-renovation-page h2 > span {
+
+    color: #F5D76E;
+}
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kts-renovation-page h1 > span,
+    .kts-renovation-page h2 > span {
+
+        background: var(--krv-gold-gradient);
+
+        background-clip: text;
+        -webkit-background-clip: text;
+
+        -webkit-text-fill-color: transparent;
+    }
+
+}
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.krv-label {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.krv-label > span {
+
+    width: 40px;
+    height: 1px;
+
+    flex-shrink: 0;
+
+    background: #D4AF37;
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+.krv-small-label {
+
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.krv-buttons {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 18px;
+}
+
+.krv-primary-button,
+.krv-outline-button {
+
+    position: relative;
+    isolation: isolate;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 22px;
+
+    max-width: 100%;
+
+    padding: 16px 24px;
+
+    color: #FFFFFF;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.krv-primary-button {
+
+    background: var(--krv-blue-gradient);
+
+    border: 1px solid #67D6FF;
+
+    text-shadow:
+        0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 6px rgba(0, 191, 255, 0.8),
+        0 0 15px rgba(0, 123, 255, 0.35),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* GLOSSY BUTTON SHINE */
+
+.krv-primary-button::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 35%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.55),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation:
+        krvButtonShine 5s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes krvButtonShine {
+
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
+}
+
+.krv-outline-button {
+
+    background: rgba(53, 8, 23, 0.65);
+
+    border: 1px solid #D4AF37;
+}
+
+.krv-primary-button:hover,
+.krv-outline-button:hover {
+
+    color: #FFFFFF;
+
+    transform: translateY(-4px);
+
+    border-color: #A5EEFF;
+
+    box-shadow:
+        0 0 12px rgba(0, 191, 255, 0.8),
+        0 0 25px rgba(0, 123, 255, 0.35);
+}
+
+.krv-primary-button > span,
+.krv-outline-button > span {
+
+    font-size: 21px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.krv-primary-button:hover > span,
+.krv-outline-button:hover > span {
+
+    transform: translate(3px, -3px);
+}
+
+.krv-text-link {
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    line-height: 1.7;
+
+    transition: color 0.3s ease;
+}
+
+.krv-text-link:hover {
+
+    color: #A5EEFF;
+}
+
+.krv-text-link > span {
+
+    font-size: 20px;
+
+    transition: transform 0.3s ease;
+}
+
+.krv-text-link:hover > span {
+
+    transform: translate(3px, -3px);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.krv-hero {
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 700px;
+
+    padding: 65px 7% 115px;
+
+    background: #350817;
+
+    overflow: hidden;
+}
+
+.krv-hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -3;
+
+    overflow: hidden;
+}
+
+.krv-hero-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    animation:
+        krvHeroZoom 24s ease-in-out
+        infinite alternate;
+}
+
+@keyframes krvHeroZoom {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.09);
+    }
+}
+
+.krv-hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(53, 8, 23, 0.98) 0%,
+        rgba(88, 28, 54, 0.90) 30%,
+        rgba(53, 8, 23, 0.60) 65%,
+        rgba(53, 8, 23, 0.15) 100%
+    );
+
+    z-index: -2;
+}
+
+.krv-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 25px 3%;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.4);
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+/* MOVING BLUE LIGHT */
+
+.krv-hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 15px #007BFF;
+
+    animation:
+        krvMovingLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes krvMovingLight {
+
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+/* BREADCRUMB */
+
+.krv-breadcrumb {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    color: #FFFFFF;
+
+    font-size: 12px;
+
+    margin-bottom: 45px;
+}
+
+.krv-breadcrumb a {
+
+    color: #F5D76E;
+}
+
+.krv-breadcrumb a:hover {
+
+    color: #A5EEFF;
+}
+
+.krv-hero-content {
+
+    position: relative;
+
+    max-width: 1100px;
+
+    z-index: 1;
+
+    animation: krvEntrance 1s ease both;
+}
+
+@keyframes krvEntrance {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(25px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+.krv-hero h1 {
+
+    font-size: clamp(45px, 6vw, 90px);
+
+    line-height: 1.08;
+    letter-spacing: -2px;
+
+    margin: 0 0 30px;
+
+    text-shadow:
+        0 4px 20px rgba(53, 8, 23, 0.5);
+}
+
+.krv-hero h1 > span {
+
+    display: inline-block;
+
+    font-style: italic;
+}
+
+.krv-hero-content > p {
+
+    max-width: 600px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+    line-height: 1.95;
+
+    margin: 0 0 35px;
+}
+
+.krv-hero-number {
+
+    position: absolute;
+
+    right: 5%;
+    bottom: 65px;
+
+    color: rgba(255, 255, 255, 0.12);
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(120px, 20vw, 300px);
+
+    line-height: 1;
+
+    pointer-events: none;
+}
+
+.krv-hero-bottom {
+
+    position: absolute;
+
+    bottom: 45px;
+    left: 7%;
+    right: 7%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.krv-introduction {
+
+    background: radial-gradient(
+        ellipse at 15% 20%,
+        #581C36,
+        #350817 80%
+    );
+}
+
+.krv-intro-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 75px;
+}
+
+.krv-intro-images {
+
+    position: relative;
+
+    min-width: 0;
+    min-height: 550px;
+}
+
+.krv-intro-main-image {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 85%;
+    height: 470px;
+
+    overflow: hidden;
+
+    border: 1px solid #D4AF37;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.krv-intro-small-image {
+
+    position: absolute;
+
+    right: 0;
+    bottom: 0;
+
+    width: 55%;
+    height: 250px;
+
+    border: 7px solid #350817;
+
+    border-radius: 5px;
+
+    box-shadow:
+        0 0 0 1px #D4AF37,
+        0 0 15px rgba(0, 191, 255, 0.2);
+
+    overflow: hidden;
+}
+
+.krv-intro-main-image img,
+.krv-intro-small-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.8s ease;
+}
+
+.krv-intro-main-image:hover img,
+.krv-intro-small-image:hover img {
+
+    transform: scale(1.08);
+}
+
+.krv-intro-badge {
+
+    position: absolute;
+
+    top: 30px;
+    right: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 140px;
+    height: 140px;
+
+    background: var(--krv-blue-gradient);
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.7);
+
+    animation:
+        krvBadgeFloat 4s ease-in-out infinite;
+}
+
+.krv-intro-badge strong {
+
+    color: #FFFFFF;
+
+    font-family: Georgia, serif;
+
+    font-size: 38px;
+
+    line-height: 1;
+}
+
+.krv-intro-badge > span {
+
+    color: #E8EBEF;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    margin-top: 12px;
+}
+
+@keyframes krvBadgeFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.krv-intro-content {
+
+    min-width: 0;
+}
+
+.krv-intro-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.95;
+
+    margin: 0 0 20px;
+}
+
+.krv-intro-content .krv-intro-highlight {
+
+    color: #FFFFFF;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(24px, 2.7vw, 34px);
+
+    line-height: 1.4;
+}
+
+/* COMMON FEATURE LIST */
+
+.krv-feature-list {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin: 25px 0 30px;
+}
+
+.krv-feature-list > div {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    color: #E8EBEF;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.krv-feature-list > div > span {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 22px;
+    height: 22px;
+
+    flex-shrink: 0;
+
+    color: #350817;
+
+    background: var(--krv-gold-gradient);
+
+    border-radius: 50%;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.krv-center-heading {
+
+    max-width: 950px;
+
+    text-align: center;
+
+    margin: 0 auto 50px;
+}
+
+.krv-center-heading .krv-label {
+
+    justify-content: center;
+}
+
+.krv-center-heading > p {
+
+    max-width: 680px;
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0 auto;
+}
+
+.krv-section-heading {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.3fr)
+        minmax(0, 0.7fr);
+
+    align-items: end;
+
+    gap: 45px;
+
+    margin-bottom: 40px;
+}
+
+.krv-section-heading h2 {
+
+    margin: 0;
+}
+
+.krv-section-heading > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================================
+   BEFORE & AFTER TRANSFORMATION
+========================================= */
+
+.krv-transformation {
+
+    background: linear-gradient(
+        135deg,
+        #350817,
+        #581C36,
+        #350817
+    );
+
+    scroll-margin-top: 200px;
+}
+
+.krv-comparison-wrapper {
+
+    max-width: 1150px;
+
+    margin: 0 auto;
+
+    border: 1px solid #D4AF37;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.2),
+        0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.krv-comparison {
+
+    position: relative;
+
+    width: 100%;
+
+    height: clamp(320px, 45vw, 600px);
+
+    background: #350817;
+
+    overflow: hidden;
+
+    isolation: isolate;
+}
+
+.krv-comparison-before,
+.krv-comparison-after {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    pointer-events: none;
+
+    user-select: none;
+}
+
+.krv-comparison-before {
+
+    z-index: 1;
+}
+
+.krv-comparison-after {
+
+    z-index: 2;
+}
+
+/* BEFORE & AFTER LABELS */
+
+.krv-before-label,
+.krv-after-label {
+
+    position: absolute;
+
+    top: 25px;
+
+    padding: 12px 18px;
+
+    color: #F5D76E;
+
+    background: rgba(53, 8, 23, 0.85);
+
+    border: 1px solid #D4AF37;
+
+    border-radius: 4px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    z-index: 3;
+
+    pointer-events: none;
+}
+
+.krv-before-label {
+
+    left: 25px;
+}
+
+.krv-after-label {
+
+    right: 25px;
+}
+
+/* SLIDER DIVIDER */
+
+.krv-comparison-divider {
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    width: 3px;
+
+    background: #A5EEFF;
+
+    box-shadow:
+        0 0 10px #00BFFF,
+        0 0 20px #007BFF;
+
+    transform: translateX(-50%);
+
+    z-index: 4;
+
+    pointer-events: none;
+}
+
+.krv-comparison-handle {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    width: 65px;
+    height: 65px;
+
+    color: #FFFFFF;
+
+    background: var(--krv-blue-gradient);
+
+    border: 2px solid #A5EEFF;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 15px #00BFFF;
+
+    font-size: 22px;
+
+    transform: translate(-50%, -50%);
+}
+
+/* TRANSPARENT INTERACTIVE RANGE */
+
+.krv-comparison-input {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+
+    opacity: 0;
+
+    cursor: ew-resize;
+
+    z-index: 5;
+}
+
+.krv-comparison:focus-within {
+
+    outline: 3px solid #A5EEFF;
+
+    outline-offset: -4px;
+}
+
+.krv-comparison-bottom {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    padding: 18px 25px;
+
+    background: #350817;
+
+    border-top: 1px solid #D4AF37;
+}
+
+.krv-comparison-bottom > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+.krv-comparison-bottom > p {
+
+    color: #E8EBEF;
+
+    font-size: 12px;
+
+    margin: 0;
+}
+
+.krv-note {
+
+    max-width: 850px;
+
+    color: #D9C8D2;
+
+    font-size: 12px;
+    line-height: 1.8;
+
+    text-align: center;
+
+    margin: 25px auto 0;
+}
+
+/* =========================================
+   RENOVATION SERVICES
+========================================= */
+
+.krv-services {
+
+    background: #350817;
+}
+
+/* FILTER BUTTONS */
+
+.krv-filters {
+
+    display: flex;
+
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 35px;
+}
+
+.krv-filter-button {
+
+    padding: 12px 22px;
+
+    color: #E8EBEF;
+
+    background: #581C36;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.4);
+
+    border-radius: 5px;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.krv-filter-button:hover {
+
+    background: #93415C;
+
+    border-color: #D4AF37;
+}
+
+.krv-filter-button.active {
+
+    color: #FFFFFF;
+
+    background: var(--krv-blue-gradient);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.5);
+}
+
+/* SERVICE CARDS */
+
+.krv-service-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    animation: krvEntrance 0.5s ease both;
+}
+
+.krv-service-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    height: auto;
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.35);
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.krv-service-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.3);
+}
+
+.krv-service-image {
+
+    position: relative;
+
+    height: 270px;
+
+    overflow: hidden;
+}
+
+.krv-service-image > img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.9s ease;
+}
+
+.krv-service-card:hover
+.krv-service-image > img {
+
+    transform: scale(1.08);
+}
+
+.krv-service-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(53, 8, 23, 0.25),
+        transparent 40%,
+        rgba(53, 8, 23, 0.45)
+    );
+
+    pointer-events: none;
+}
+
+.krv-service-number {
+
+    position: absolute;
+
+    top: 18px;
+    right: 22px;
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 50px;
+
+    line-height: 1;
+
+    text-shadow:
+        0 3px 10px #350817;
+}
+
+.krv-service-content {
+
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding: 28px;
+
+    /* NO INTERNAL SCROLLBAR */
+
+    max-height: none;
+
+    overflow: visible;
+}
+
+.krv-service-content h3 {
+
+    font-size: 28px;
+
+    line-height: 1.25;
+
+    margin: 0 0 15px;
+}
+
+.krv-service-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.9;
+
+    margin: 0 0 20px;
+}
+
+.krv-service-features {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.krv-service-features > div {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    color: #E8EBEF;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+.krv-service-features > div > span {
+
+    color: #F5D76E;
+
+    flex-shrink: 0;
+
+    font-size: 15px;
+}
+
+.krv-service-content .krv-text-link {
+
+    margin-top: auto;
+
+    padding-top: 20px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+.krv-card-line {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF
+    );
+
+    box-shadow:
+        0 0 8px #00BFFF;
+
+    transition: width 0.5s ease;
+}
+
+.krv-service-card:hover .krv-card-line {
+
+    width: 100%;
+}
+
+/* =========================================
+   RENOVATION BENEFITS
+========================================= */
+
+.krv-benefits {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.95fr)
+        minmax(0, 1.05fr);
+
+    background: #350817;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.krv-benefits-image {
+
+    position: relative;
+    isolation: isolate;
+
+    min-height: 650px;
+
+    overflow: hidden;
+}
+
+.krv-benefits-image > img {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -2;
+
+    transition: transform 0.9s ease;
+}
+
+.krv-benefits-image:hover img {
+
+    transform: scale(1.07);
+}
+
+.krv-benefits-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        transparent 20%,
+        rgba(53, 8, 23, 0.65) 65%,
+        #350817
+    );
+
+    z-index: -1;
+}
+
+.krv-benefits-caption {
+
+    position: absolute;
+
+    bottom: 45px;
+    left: 40px;
+    right: 40px;
+}
+
+.krv-benefits-caption > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+}
+
+.krv-benefits-caption h3 {
+
+    font-size: clamp(30px, 3.5vw, 50px);
+
+    line-height: 1.25;
+
+    margin: 15px 0 0;
+}
+
+.krv-benefits-content {
+
+    min-width: 0;
+
+    padding: 65px 8%;
+
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #581C36 40%,
+        #350817
+    );
+}
+
+.krv-benefits-content h2 {
+
+    font-size: clamp(32px, 3.7vw, 55px);
+}
+
+.krv-benefits-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+}
+
+.krv-benefits-list {
+
+    margin-top: 30px;
+}
+
+.krv-benefit {
+
+    display: grid;
+
+    grid-template-columns:
+        50px minmax(0, 1fr);
+
+    gap: 18px;
+
+    padding: 25px 0;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.krv-benefit:last-child {
+
+    padding-bottom: 0;
+}
+
+.krv-benefit-icon {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+
+    color: #350817;
+
+    background: var(--krv-gold-gradient);
+
+    border-radius: 6px;
+
+    font-size: 28px;
+
+    transition:
+        background 0.4s ease,
+        color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.krv-benefit:hover .krv-benefit-icon {
+
+    color: #FFFFFF;
+
+    background: var(--krv-blue-gradient);
+
+    box-shadow: 0 0 12px #007BFF;
+}
+
+.krv-benefit h3 {
+
+    font-size: 23px;
+
+    line-height: 1.3;
+
+    margin: 0 0 10px;
+}
+
+.krv-benefit p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.85;
+
+    margin: 0;
+}
+
+/* =========================================
+   RENOVATION WORKING PROCESS
+========================================= */
+
+.krv-process {
+
+    background:
+        linear-gradient(
+            rgba(212, 175, 55, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(212, 175, 55, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            135deg,
+            #350817,
+            #581C36,
+            #350817
+        );
+
+    background-size:
+        45px 45px,
+        45px 45px,
+        cover;
+}
+
+.krv-process-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+.krv-process-card {
+
+    min-width: 0;
+
+    padding: 30px;
+
+    background: rgba(53, 8, 23, 0.8);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.35);
+
+    border-radius: 6px;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.krv-process-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.25);
+}
+
+.krv-process-top {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.krv-process-number {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 65px;
+
+    line-height: 1;
+}
+
+.krv-process-arrow {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    color: #F5D76E;
+
+    border: 1px solid #D4AF37;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease;
+}
+
+.krv-process-card:hover .krv-process-arrow {
+
+    color: #FFFFFF;
+
+    background: var(--krv-blue-gradient);
+
+    border-color: #67D6FF;
+}
+
+.krv-process-card h3 {
+
+    font-size: 26px;
+
+    line-height: 1.3;
+
+    margin: 0 0 15px;
+}
+
+.krv-process-card > p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================================
+   RENOVATION ESTIMATE
+========================================= */
+
+.krv-estimate {
+
+    background: radial-gradient(
+        ellipse at 75% 25%,
+        #93415C,
+        #581C36 40%,
+        #350817 85%
+    );
+}
+
+.krv-estimate-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 0.9fr);
+
+    align-items: center;
+
+    gap: 65px;
+}
+
+.krv-estimate-grid > div:first-child > p {
+
+    max-width: 600px;
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0 0 30px;
+}
+
+.krv-estimate-panel {
+
+    min-width: 0;
+
+    padding: 40px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #350817,
+        #581C36
+    );
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.3),
+        0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.krv-estimate-symbol {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 90px;
+    height: 90px;
+
+    color: #350817;
+
+    background: var(--krv-gold-gradient);
+
+    border-radius: 50%;
+
+    font-family: Georgia, serif;
+
+    font-size: 55px;
+
+    margin: 0 auto 25px;
+
+    box-shadow:
+        0 0 0 8px rgba(212, 175, 55, 0.1),
+        0 0 15px rgba(212, 175, 55, 0.4);
+
+    animation:
+        krvBadgeFloat 4s ease-in-out infinite;
+}
+
+.krv-estimate-panel h3 {
+
+    font-size: clamp(27px, 3vw, 40px);
+
+    line-height: 1.2;
+
+    margin: 0;
+}
+
+.krv-estimate-line {
+
+    width: 85%;
+    height: 2px;
+
+    margin: 30px auto;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    box-shadow:
+        0 0 8px #00BFFF;
+}
+
+.krv-estimate-panel .krv-feature-list {
+
+    margin-bottom: 0;
+
+    text-align: left;
+}
+
+/* =========================================
+   RENOVATION ENQUIRY
+========================================= */
+
+.krv-enquiry {
+
+    background: radial-gradient(
+        ellipse at 15% 20%,
+        #581C36,
+        #350817 80%
+    );
+
+    scroll-margin-top: 200px;
+}
+
+.krv-enquiry-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.85fr)
+        minmax(0, 1.15fr);
+
+    align-items: start;
+
+    gap: 65px;
+}
+
+.krv-enquiry-content {
+
+    min-width: 0;
+}
+
+.krv-enquiry-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.95;
+
+    margin: 0 0 30px;
+}
+
+.krv-enquiry-image {
+
+    position: relative;
+
+    height: 380px;
+
+    overflow: hidden;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.5);
+
+    border-radius: 80px 0 0 0;
+}
+
+.krv-enquiry-image > img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.9s ease;
+}
+
+.krv-enquiry-image:hover img {
+
+    transform: scale(1.08);
+}
+
+.krv-enquiry-image > div {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 45px 25px 25px;
+
+    background: linear-gradient(
+        0deg,
+        #350817,
+        rgba(53, 8, 23, 0.7),
+        transparent
+    );
+}
+
+.krv-enquiry-image > div > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.krv-enquiry-image h3 {
+
+    font-size: 30px;
+
+    line-height: 1.3;
+
+    margin: 15px 0 0;
+}
+
+.krv-direct-contact {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 25px 0;
+
+    margin-top: 30px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-bottom: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.krv-direct-contact > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.krv-direct-contact a {
+
+    color: #E8EBEF;
+
+    font-size: 17px;
+}
+
+.krv-direct-contact a:hover {
+
+    color: #A5EEFF;
+}
+
+.krv-direct-contact p {
+
+    color: #F5D76E;
+
+    font-size: 12px;
+
+    margin: 5px 0 0;
+}
+
+/* =========================================
+   FORM PANEL
+========================================= */
+
+.krv-form-panel {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #581C36 40%,
+        #350817
+    );
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.4);
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.25);
+
+    overflow: hidden;
+}
+
+.krv-form-panel::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 10px #00BFFF;
+
+    animation:
+        krvMovingLight 6s linear infinite;
+}
+
+.krv-form-panel > h3 {
+
+    font-size: clamp(28px, 3vw, 40px);
+
+    line-height: 1.25;
+
+    margin: 0 0 15px;
+}
+
+.krv-form-intro {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin: 0 0 28px;
+}
+
+/* FORM FIELDS */
+
+.krv-form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 22px 15px;
+}
+
+.krv-form-grid > .full {
+
+    grid-column: 1 / -1;
+}
+
+.krv-field {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    min-width: 0;
+}
+
+.krv-field label {
+
+    color: #E8EBEF;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+.krv-field input,
+.krv-field select,
+.krv-field textarea {
+
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    min-height: 50px;
+
+    padding: 14px 12px;
+
+    color: #FFFFFF;
+
+    background: rgba(53, 8, 23, 0.75);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-radius: 5px;
+
+    font-size: 13px;
+
+    outline: none;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.krv-field input::placeholder,
+.krv-field textarea::placeholder {
+
+    color: #C9AFBE;
+
+    opacity: 1;
+}
+
+.krv-field input:focus,
+.krv-field select:focus,
+.krv-field textarea:focus {
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 123, 255, 0.15),
+        0 0 10px rgba(0, 191, 255, 0.2);
+}
+
+.krv-field select {
+
+    color-scheme: dark;
+
+    cursor: pointer;
+}
+
+.krv-field select option {
+
+    color: #FFFFFF;
+
+    background: #350817;
+}
+
+.krv-field textarea {
+
+    min-height: 130px;
+
+    line-height: 1.8;
+
+    resize: vertical;
+}
+
+/* FORM BUTTON */
+
+.krv-submit {
+
+    width: 100%;
+
+    justify-content: space-between;
+
+    min-height: 55px;
+
+    margin-top: 28px;
+
+    text-align: left;
+}
+
+.krv-reset {
+
+    display: block;
+
+    margin: 18px auto 0;
+
+    padding: 8px 12px;
+
+    color: #F5D76E;
+
+    background: transparent;
+
+    border: none;
+
+    font-size: 12px;
+}
+
+.krv-reset:hover {
+
+    color: #A5EEFF;
+}
+
+.krv-form-note {
+
+    color: #D9C8D2;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    margin: 18px 0 0;
+}
+
+.krv-form-error {
+
+    color: #FFD5D5;
+
+    background: rgba(220, 38, 38, 0.15);
+
+    border: 1px solid
+        rgba(255, 120, 120, 0.45);
+
+    border-radius: 5px;
+
+    padding: 14px;
+
+    margin-top: 20px;
+
+    font-size: 13px;
+}
+
+/* =========================================
+   FAQ SECTION
+========================================= */
+
+.krv-faq {
+
+    background: linear-gradient(
+        135deg,
+        #581C36,
+        #350817
+    );
+}
+
+.krv-faq-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.8fr)
+        minmax(0, 1.2fr);
+
+    align-items: start;
+
+    gap: 60px;
+}
+
+.krv-faq-heading > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+.krv-faq-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+.krv-faq-item {
+
+    min-width: 0;
+
+    background: rgba(53, 8, 23, 0.55);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+.krv-faq-item.active {
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 10px rgba(0, 123, 255, 0.15);
+}
+
+.krv-faq-question {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    width: 100%;
+
+    padding: 20px;
+
+    color: #E8EBEF;
+
+    background: transparent;
+
+    border: none;
+
+    text-align: left;
+}
+
+.krv-faq-number {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 21px;
+}
+
+.krv-question-text {
+
+    flex: 1;
+
+    min-width: 0;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    line-height: 1.7;
+}
+
+.krv-faq-toggle {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    color: #F5D76E;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.5);
+
+    border-radius: 50%;
+
+    font-size: 21px;
+}
+
+.krv-faq-item.active .krv-faq-toggle {
+
+    color: #FFFFFF;
+
+    background: var(--krv-blue-gradient);
+
+    border-color: #67D6FF;
+}
+
+/* SMOOTH ANSWER EXPANSION */
+
+.krv-faq-answer {
+
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition:
+        grid-template-rows 0.35s ease,
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+}
+
+.krv-faq-answer > div {
+
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+.krv-faq-item.active .krv-faq-answer {
+
+    grid-template-rows: 1fr;
+
+    opacity: 1;
+
+    visibility: visible;
+}
+
+.krv-faq-answer p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.9;
+
+    padding: 0 25px 22px 55px;
+
+    margin: 0;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.krv-final-cta {
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 500px;
+
+    padding: 90px 7%;
+
+    overflow: hidden;
+}
+
+.krv-final-cta > img {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -3;
+}
+
+.krv-final-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(53, 8, 23, 0.96),
+        rgba(88, 28, 54, 0.85),
+        rgba(53, 8, 23, 0.96)
+    );
+
+    z-index: -2;
+}
+
+.krv-final-content {
+
+    width: 100%;
+    max-width: 1050px;
+
+    text-align: center;
+}
+
+.krv-final-content .krv-label {
+
+    justify-content: center;
+}
+
+.krv-final-content h2 {
+
+    font-size: clamp(40px, 5.5vw, 80px);
+}
+
+.krv-final-content > p {
+
+    max-width: 650px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin: 0 auto 30px;
+}
+
+.krv-final-content .krv-buttons {
+
+    justify-content: center;
+}
+
+.krv-final-contact {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    color: #F5D76E;
+
+    font-size: 14px;
+
+    margin: 30px 0 20px;
+}
+
+.krv-final-contact a {
+
+    color: #F5D76E;
+}
+
+.krv-final-contact a:hover {
+
+    color: #A5EEFF;
+}
+
+.krv-final-location {
+
+    color: #E8EBEF;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.kts-renovation-page a:focus-visible,
+.kts-renovation-page button:focus-visible {
+
+    outline: 3px solid #A5EEFF;
+
+    outline-offset: 3px;
+}
+
+.krv-faq-question:focus-visible {
+
+    outline-offset: -4px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .krv-intro-grid {
+
+        gap: 45px;
+    }
+
+    .krv-intro-images {
+
+        min-height: 500px;
+    }
+
+    .krv-intro-main-image {
+
+        height: 420px;
+    }
+
+    .krv-intro-small-image {
+
+        height: 220px;
+    }
+
+    .krv-service-grid {
+
+        gap: 18px;
+    }
+
+    .krv-service-content {
+
+        padding: 23px;
+    }
+
+    .krv-service-content h3 {
+
+        font-size: 25px;
+    }
+
+    .krv-service-image {
+
+        height: 240px;
+    }
+
+    .krv-benefits-content {
+
+        padding: 55px 6%;
+    }
+
+    .krv-process-card {
+
+        padding: 25px;
+    }
+
+    .krv-estimate-grid,
+
+    .krv-enquiry-grid {
+
+        gap: 35px;
+    }
+
+    .krv-form-panel {
+
+        padding: 28px;
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .krv-hero {
+
+        min-height: 600px;
+
+        padding: 55px 5% 100px;
+    }
+
+    .krv-hero-number {
+
+        display: none;
+    }
+
+    .krv-section {
+
+        padding: 75px 5%;
+    }
+
+    .krv-intro-grid,
+    .krv-section-heading,
+    .krv-estimate-grid,
+    .krv-enquiry-grid,
+    .krv-faq-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 35px;
+    }
+
+    .krv-intro-images {
+
+        width: 100%;
+        max-width: 750px;
+
+        min-height: 550px;
+
+        margin: 0 auto;
+    }
+
+    .krv-intro-main-image {
+
+        height: 470px;
+    }
+
+    .krv-intro-small-image {
+
+        height: 260px;
+    }
+
+    .krv-service-grid,
+    .krv-process-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 22px;
+    }
+
+    .krv-benefits {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    .krv-benefits-image {
+
+        min-height: 450px;
+    }
+
+    .krv-benefits-content {
+
+        padding: 70px 5%;
+    }
+
+    .krv-estimate-panel {
+
+        max-width: 750px;
+    }
+
+    .krv-enquiry-image {
+
+        height: 400px;
+    }
+
+    .krv-form-panel {
+
+        padding: 35px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .krv-hero {
+
+        min-height: 580px;
+
+        padding: 40px 6% 105px;
+    }
+
+    .krv-hero::before {
+
+        inset: 15px;
+    }
+
+    .krv-hero-overlay {
+
+        background: linear-gradient(
+            135deg,
+            rgba(53, 8, 23, 0.96),
+            rgba(88, 28, 54, 0.85),
+            rgba(53, 8, 23, 0.65)
+        );
+    }
+
+    .krv-breadcrumb {
+
+        font-size: 10px;
+
+        gap: 8px;
+
+        margin-bottom: 30px;
+    }
+
+    .krv-label {
+
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+
+        gap: 8px;
+
+        margin-bottom: 20px;
+    }
+
+    .krv-label > span {
+
+        width: 22px;
+    }
+
+    .krv-hero h1 {
+
+        font-size: clamp(36px, 9vw, 50px);
+
+        letter-spacing: -1px;
+
+        margin-bottom: 25px;
+    }
+
+    .krv-hero-content > p {
+
+        font-size: 14px;
+
+        margin-bottom: 25px;
+    }
+
+    .krv-buttons {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 14px;
+    }
+
+    .krv-primary-button,
+    .krv-outline-button {
+
+        font-size: 13px;
+
+        padding: 15px 18px;
+
+        gap: 15px;
+    }
+
+    .krv-buttons .krv-primary-button,
+    .krv-buttons .krv-outline-button {
+
+        width: 100%;
+
+        justify-content: space-between;
+    }
+
+    .krv-hero-bottom {
+
+        left: 6%;
+        right: 6%;
+        bottom: 30px;
+
+        flex-direction: column;
+
+        gap: 8px;
+
+        font-size: 9px;
+
+        letter-spacing: 1px;
+    }
+
+    /* COMMON SECTIONS */
+
+    .krv-section {
+
+        padding: 60px 5%;
+    }
+
+    .kts-renovation-page h2 {
+
+        font-size: 34px;
+
+        letter-spacing: -0.5px;
+    }
+
+    .krv-center-heading {
+
+        margin-bottom: 30px;
+    }
+
+    .krv-section-heading {
+
+        gap: 20px;
+
+        margin-bottom: 30px;
+    }
+
+    /* INTRODUCTION */
+
+    .krv-intro-images {
+
+        min-height: 400px;
+    }
+
+    .krv-intro-main-image {
+
+        height: 330px;
+    }
+
+    .krv-intro-small-image {
+
+        height: 180px;
+
+        border-width: 4px;
+    }
+
+    .krv-intro-badge {
+
+        width: 105px;
+        height: 105px;
+    }
+
+    .krv-intro-badge strong {
+
+        font-size: 29px;
+    }
+
+    .krv-intro-badge > span {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+    }
+
+    .krv-feature-list {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    /* COMPARISON SLIDER */
+
+    .krv-comparison {
+
+        height: 330px;
+    }
+
+    .krv-before-label,
+    .krv-after-label {
+
+        top: 15px;
+
+        padding: 9px 10px;
+
+        font-size: 9px;
+
+        letter-spacing: 1px;
+    }
+
+    .krv-before-label {
+
+        left: 12px;
+    }
+
+    .krv-after-label {
+
+        right: 12px;
+    }
+
+    .krv-comparison-handle {
+
+        width: 48px;
+        height: 48px;
+
+        font-size: 17px;
+
+        gap: 3px;
+    }
+
+    .krv-comparison-bottom {
+
+        justify-content: center;
+
+        gap: 10px;
+
+        padding: 15px;
+    }
+
+    .krv-comparison-bottom > span {
+
+        font-size: 9px;
+
+        letter-spacing: 0.5px;
+    }
+
+    .krv-comparison-bottom > p {
+
+        width: 100%;
+
+        order: -1;
+
+        text-align: center;
+    }
+
+    /* SERVICE FILTERS */
+
+    .krv-filters {
+
+        gap: 8px;
+    }
+
+    .krv-filter-button {
+
+        padding: 10px 15px;
+
+        font-size: 11px;
+    }
+
+    /* SERVICE CARDS */
+
+    .krv-service-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 22px;
+    }
+
+    .krv-service-image {
+
+        height: 270px;
+    }
+
+    .krv-service-content {
+
+        padding: 25px 20px;
+    }
+
+    .krv-service-content h3 {
+
+        font-size: 27px;
+    }
+
+    .krv-service-number {
+
+        font-size: 45px;
+    }
+
+    /* BENEFITS */
+
+    .krv-benefits-image {
+
+        min-height: 350px;
+    }
+
+    .krv-benefits-caption {
+
+        left: 22px;
+        right: 22px;
+        bottom: 30px;
+    }
+
+    .krv-benefits-caption h3 {
+
+        font-size: 30px;
+    }
+
+    .krv-benefits-content {
+
+        padding: 60px 5%;
+    }
+
+    .krv-benefit {
+
+        grid-template-columns:
+            43px minmax(0, 1fr);
+
+        gap: 14px;
+    }
+
+    .krv-benefit-icon {
+
+        width: 43px;
+        height: 43px;
+
+        font-size: 24px;
+    }
+
+    .krv-benefit h3 {
+
+        font-size: 22px;
+    }
+
+    /* WORKING PROCESS */
+
+    .krv-process-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 18px;
+    }
+
+    .krv-process-card {
+
+        padding: 25px;
+    }
+
+    .krv-process-number {
+
+        font-size: 50px;
+    }
+
+    .krv-process-card h3 {
+
+        font-size: 25px;
+    }
+
+    /* ESTIMATION */
+
+    .krv-estimate-panel {
+
+        padding: 30px 22px;
+    }
+
+    .krv-estimate-panel h3 {
+
+        font-size: 30px;
+    }
+
+    .krv-estimate-symbol {
+
+        width: 75px;
+        height: 75px;
+
+        font-size: 45px;
+    }
+
+    /* ENQUIRY FORM */
+
+    .krv-enquiry-image {
+
+        height: 300px;
+
+        border-radius: 60px 0 0 0;
+    }
+
+    .krv-enquiry-image h3 {
+
+        font-size: 26px;
+    }
+
+    .krv-form-panel {
+
+        padding: 25px 18px;
+    }
+
+    .krv-form-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .krv-field input,
+    .krv-field select,
+    .krv-field textarea {
+
+        font-size: 16px;
+    }
+
+    /* FAQ */
+
+    .krv-faq-question {
+
+        gap: 12px;
+
+        padding: 16px 13px;
+    }
+
+    .krv-question-text {
+
+        font-size: 13px;
+    }
+
+    .krv-faq-number {
+
+        font-size: 18px;
+    }
+
+    .krv-faq-toggle {
+
+        width: 28px;
+        height: 28px;
+    }
+
+    .krv-faq-answer p {
+
+        padding: 0 18px 20px 42px;
+
+        font-size: 12px;
+    }
+
+    /* FINAL CTA */
+
+    .krv-final-cta {
+
+        min-height: 420px;
+
+        padding: 65px 5%;
+    }
+
+    .krv-final-content h2 {
+
+        font-size: 38px;
+    }
+
+    .krv-final-content > p {
+
+        font-size: 14px;
+    }
+
+    .krv-final-contact {
+
+        font-size: 12px;
+    }
+
+    .krv-final-location {
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .krv-hero h1 {
+
+        font-size: 33px;
+    }
+
+    .kts-renovation-page h2 {
+
+        font-size: 30px;
+    }
+
+    .krv-intro-images {
+
+        min-height: 340px;
+    }
+
+    .krv-intro-main-image {
+
+        height: 280px;
+    }
+
+    .krv-intro-small-image {
+
+        height: 150px;
+    }
+
+    .krv-comparison {
+
+        height: 280px;
+    }
+
+    .krv-service-image {
+
+        height: 230px;
+    }
+
+    .krv-service-content {
+
+        padding: 22px 17px;
+    }
+
+    .krv-form-panel {
+
+        padding: 22px 15px;
+    }
+
+    .krv-primary-button,
+    .krv-outline-button {
+
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-renovation-page *,
+    .kts-renovation-page *::before,
+    .kts-renovation-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+    .krv-primary-button:hover,
+    .krv-outline-button:hover,
+    .krv-service-card:hover,
+    .krv-process-card:hover,
+    .krv-service-card:hover img,
+    .krv-intro-main-image:hover img,
+    .krv-intro-small-image:hover img,
+    .krv-benefits-image:hover img,
+    .krv-enquiry-image:hover img {
+
+        transform: none;
+    }
+}

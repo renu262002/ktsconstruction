@@ -1,0 +1,3265 @@
+/* =========================================
+   KTS CONSTRUCTION - COMMERCIAL PAGE
+========================================= */
+
+.kts-commercial-page {
+
+    --kcc-deep: #350817;
+    --kcc-burgundy: #581C36;
+    --kcc-wine: #93415C;
+    --kcc-gold: #D4AF37;
+    --kcc-silver: #E8EBEF;
+    --kcc-blue: #007BFF;
+    --kcc-cyan: #00BFFF;
+
+    --kcc-gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2 0%,
+        #F5D76E 25%,
+        #D4AF37 45%,
+        #FFF1A3 65%,
+        #A67812 100%
+    );
+
+    --kcc-silver-gradient: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #E8EBEF 22%,
+        #A5ACB5 45%,
+        #FFFFFF 52%,
+        #D9DDE3 72%,
+        #969DA7 90%,
+        #FFFFFF 100%
+    );
+
+    --kcc-blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    width: 100%;
+    max-width: 100%;
+
+    overflow: hidden;
+
+    background: #350817;
+
+    color: #FFFFFF;
+
+    font-family: "Poppins", sans-serif;
+}
+
+.kts-commercial-page,
+.kts-commercial-page *,
+.kts-commercial-page *::before,
+.kts-commercial-page *::after {
+    box-sizing: border-box;
+}
+
+.kts-commercial-page img {
+    display: block;
+    max-width: 100%;
+}
+
+.kts-commercial-page a {
+    text-decoration: none;
+}
+
+.kts-commercial-page button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.kts-commercial-page p {
+    overflow-wrap: break-word;
+}
+
+.kcc-container {
+    width: 100%;
+    max-width: 1450px;
+    min-width: 0;
+
+    margin: 0 auto;
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+.kts-commercial-page h1,
+.kts-commercial-page h2,
+.kts-commercial-page h3 {
+
+    color: #E8EBEF;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-weight: 600;
+}
+
+.kts-commercial-page h2 {
+
+    font-size: clamp(35px, 4vw, 62px);
+
+    line-height: 1.15;
+
+    letter-spacing: -1.5px;
+
+    margin: 0 0 25px;
+}
+
+.kts-commercial-page h1 > span,
+.kts-commercial-page h2 > span {
+
+    color: #F5D76E;
+}
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kts-commercial-page h1 > span,
+    .kts-commercial-page h2 > span {
+
+        background: var(--kcc-gold-gradient);
+
+        background-clip: text;
+        -webkit-background-clip: text;
+
+        -webkit-text-fill-color: transparent;
+    }
+
+}
+
+/* =========================================
+   COMMON SECTION LABEL
+========================================= */
+
+.kcc-label {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.kcc-label > span {
+
+    display: block;
+
+    width: 40px;
+    height: 1px;
+
+    flex-shrink: 0;
+
+    background: #D4AF37;
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+/* =========================================
+   COMMON BUTTONS
+========================================= */
+
+.kcc-primary-button,
+.kcc-outline-button {
+
+    position: relative;
+    isolation: isolate;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 22px;
+
+    max-width: 100%;
+
+    padding: 17px 25px;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kcc-primary-button {
+
+    background: var(--kcc-blue-gradient);
+
+    border: 1px solid #67D6FF;
+
+    text-shadow:
+        0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 6px rgba(0, 191, 255, 0.8),
+        0 0 15px rgba(0, 123, 255, 0.35),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* BUTTON SHINE */
+
+.kcc-primary-button::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 35%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.55),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation:
+        kccButtonShine 5s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes kccButtonShine {
+
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
+
+}
+
+.kcc-outline-button {
+
+    background: rgba(53, 8, 23, 0.5);
+
+    border: 1px solid #D4AF37;
+}
+
+.kcc-primary-button:hover,
+.kcc-outline-button:hover {
+
+    color: #FFFFFF;
+
+    transform: translateY(-4px);
+
+    border-color: #A5EEFF;
+
+    box-shadow:
+        0 0 12px rgba(0, 191, 255, 0.8),
+        0 0 25px rgba(0, 123, 255, 0.35);
+}
+
+.kcc-primary-button > span,
+.kcc-outline-button > span {
+
+    font-size: 22px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.kcc-primary-button:hover > span,
+.kcc-outline-button:hover > span {
+
+    transform: translate(3px, -3px);
+}
+
+/* TEXT LINK */
+
+.kcc-text-link {
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: color 0.3s ease;
+}
+
+.kcc-text-link > span {
+
+    font-size: 19px;
+
+    transition: transform 0.3s ease;
+}
+
+.kcc-text-link:hover {
+
+    color: #A5EEFF;
+}
+
+.kcc-text-link:hover > span {
+
+    transform: translate(3px, -3px);
+}
+
+/* =========================================
+   COMMERCIAL HERO
+========================================= */
+
+.kcc-hero {
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 680px;
+
+    padding: 70px 7% 120px;
+
+    overflow: hidden;
+
+    background: #350817;
+}
+
+.kcc-hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -4;
+
+    overflow: hidden;
+}
+
+.kcc-hero-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center 45%;
+
+    animation:
+        kccHeroZoom 24s ease-in-out
+        infinite alternate;
+}
+
+@keyframes kccHeroZoom {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.09);
+    }
+
+}
+
+.kcc-hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(53, 8, 23, 0.98) 0%,
+        rgba(88, 28, 54, 0.92) 28%,
+        rgba(53, 8, 23, 0.65) 55%,
+        rgba(53, 8, 23, 0.25) 100%
+    );
+
+    z-index: -3;
+}
+
+/* ARCHITECTURAL GRID PATTERN */
+
+.kcc-hero-grid-pattern {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(212, 175, 55, 0.05) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(212, 175, 55, 0.05) 1px,
+            transparent 1px
+        );
+
+    background-size: 65px 65px;
+
+    z-index: -2;
+
+    pointer-events: none;
+}
+
+.kcc-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 30px 3%;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.35);
+
+    z-index: -1;
+
+    pointer-events: none;
+}
+
+/* ANIMATED BLUE LIGHT */
+
+.kcc-hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 15px #007BFF;
+
+    animation:
+        kccMovingLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes kccMovingLight {
+
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+
+}
+
+.kcc-hero-container {
+
+    position: relative;
+
+    width: 100%;
+    max-width: 1450px;
+
+    margin: 0 auto;
+
+    z-index: 2;
+
+    animation:
+        kccFadeUp 1s ease both;
+}
+
+@keyframes kccFadeUp {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+/* BREADCRUMB */
+
+.kcc-breadcrumb {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    color: #FFFFFF;
+
+    font-size: 12px;
+
+    margin-bottom: 45px;
+}
+
+.kcc-breadcrumb a {
+
+    color: #F5D76E;
+}
+
+.kcc-breadcrumb a:hover {
+
+    color: #A5EEFF;
+}
+
+.kcc-hero-content {
+
+    width: 100%;
+    max-width: 950px;
+}
+
+.kcc-hero h1 {
+
+    font-size: clamp(45px, 6vw, 90px);
+
+    line-height: 1.08;
+
+    letter-spacing: -2.5px;
+
+    margin: 0 0 30px;
+
+    text-shadow:
+        0 4px 20px rgba(53, 8, 23, 0.5);
+}
+
+.kcc-hero h1 > span {
+
+    display: inline-block;
+
+    font-style: italic;
+}
+
+.kcc-hero-content > p {
+
+    max-width: 600px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+
+    line-height: 1.95;
+
+    margin: 0 0 35px;
+}
+
+.kcc-hero-buttons {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+}
+
+/* LARGE COMMERCIAL DIVISION NUMBER */
+
+.kcc-hero-number {
+
+    position: absolute;
+
+    right: 6%;
+    bottom: 95px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    gap: 12px;
+
+    pointer-events: none;
+}
+
+.kcc-hero-number strong {
+
+    color: rgba(255, 255, 255, 0.22);
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(120px, 18vw, 260px);
+
+    font-weight: 500;
+
+    line-height: 0.8;
+}
+
+.kcc-hero-number > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+}
+
+.kcc-hero-bottom {
+
+    position: absolute;
+
+    bottom: 48px;
+    left: 7%;
+    right: 7%;
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   COMMERCIAL INTRODUCTION
+========================================= */
+
+.kcc-introduction {
+
+    padding: 100px 7%;
+
+    background: radial-gradient(
+        ellipse at 15% 20%,
+        #581C36,
+        #350817 75%
+    );
+}
+
+.kcc-intro-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.95fr)
+        minmax(0, 1.05fr);
+
+    align-items: center;
+
+    gap: 75px;
+}
+
+.kcc-intro-image {
+
+    position: relative;
+
+    min-width: 0;
+
+    height: 580px;
+
+    overflow: hidden;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.5);
+
+    border-radius: 5px;
+
+    box-shadow:
+        14px 14px 0 -1px #350817,
+        14px 14px 0 0 #D4AF37;
+}
+
+.kcc-intro-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.9s ease;
+}
+
+.kcc-intro-image:hover img {
+
+    transform: scale(1.08);
+}
+
+.kcc-intro-image-label {
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: 35px 25px;
+
+    background: linear-gradient(
+        0deg,
+        #350817,
+        transparent
+    );
+
+    color: #F5D76E;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+}
+
+.kcc-intro-content {
+
+    min-width: 0;
+}
+
+.kcc-intro-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.95;
+
+    margin: 0 0 20px;
+}
+
+.kcc-intro-content .kcc-intro-highlight {
+
+    color: #FFFFFF;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.kcc-intro-features {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin: 30px 0 35px;
+}
+
+.kcc-intro-features > div {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #E8EBEF;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+.kcc-intro-features > div > span {
+
+    color: #F5D76E;
+
+    font-size: 18px;
+
+    flex-shrink: 0;
+}
+
+/* =========================================
+   COMMON SECTION HEADINGS
+========================================= */
+
+.kcc-section-heading {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.3fr)
+        minmax(0, 0.7fr);
+
+    align-items: end;
+
+    gap: 50px;
+
+    margin-bottom: 50px;
+}
+
+.kcc-section-heading h2 {
+
+    margin: 0;
+}
+
+.kcc-section-heading > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+.kcc-center-heading {
+
+    max-width: 900px;
+
+    margin: 0 auto 50px;
+
+    text-align: center;
+}
+
+.kcc-center-heading .kcc-label {
+
+    justify-content: center;
+}
+
+.kcc-center-heading > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================================
+   COMMERCIAL BUILDING TYPES
+========================================= */
+
+.kcc-building-types {
+
+    padding: 100px 7%;
+
+    background: linear-gradient(
+        135deg,
+        #581C36,
+        #350817 75%
+    );
+
+    scroll-margin-top: 200px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+/* TWO COLUMN CORPORATE CARDS */
+
+.kcc-building-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 28px;
+}
+
+.kcc-building-card {
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: #350817;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.35);
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kcc-building-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.25);
+}
+
+.kcc-building-image {
+
+    position: relative;
+
+    height: 330px;
+
+    overflow: hidden;
+}
+
+.kcc-building-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.9s ease;
+}
+
+.kcc-building-card:hover
+.kcc-building-image img {
+
+    transform: scale(1.08);
+}
+
+.kcc-building-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(53, 8, 23, 0.25),
+        transparent 45%,
+        rgba(53, 8, 23, 0.5)
+    );
+
+    pointer-events: none;
+}
+
+.kcc-building-number {
+
+    position: absolute;
+
+    top: 20px;
+    right: 25px;
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 55px;
+
+    line-height: 1;
+
+    text-shadow:
+        0 3px 10px #350817;
+}
+
+.kcc-building-content {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 30px;
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+}
+
+.kcc-building-category {
+
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 14px;
+}
+
+.kcc-building-content h3 {
+
+    font-size: clamp(26px, 3vw, 38px);
+
+    line-height: 1.2;
+
+    margin: 0 0 16px;
+}
+
+.kcc-building-content p {
+
+    flex: 1;
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+.kcc-building-content .kcc-text-link {
+
+    padding-top: 20px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+/* =========================================
+   COMMERCIAL SOLUTIONS
+========================================= */
+
+.kcc-solutions {
+
+    padding: 100px 7%;
+
+    background: #350817;
+}
+
+.kcc-solutions-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+.kcc-solution-card {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 32px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(147, 65, 92, 0.35),
+        rgba(53, 8, 23, 0.9)
+    );
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kcc-solution-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 15px rgba(0, 123, 255, 0.25);
+}
+
+.kcc-solution-top {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+.kcc-solution-icon {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    flex-shrink: 0;
+
+    color: #350817;
+
+    background: var(--kcc-gold-gradient);
+
+    border: 1px solid #FFF1A3;
+
+    border-radius: 5px;
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.25);
+
+    transition:
+        background 0.4s ease,
+        color 0.4s ease;
+}
+
+.kcc-solution-icon svg {
+
+    width: 32px;
+    height: 32px;
+}
+
+.kcc-solution-card:hover
+.kcc-solution-icon {
+
+    background: var(--kcc-blue-gradient);
+
+    border-color: #67D6FF;
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0 0 10px #007BFF;
+}
+
+.kcc-solution-number {
+
+    color: rgba(212, 175, 55, 0.65);
+
+    font-family: Georgia, serif;
+
+    font-size: 45px;
+}
+
+.kcc-solution-card h3 {
+
+    font-size: 27px;
+
+    line-height: 1.3;
+
+    margin: 0 0 15px;
+}
+
+.kcc-solution-card p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+.kcc-solution-line {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF
+    );
+
+    box-shadow:
+        0 0 8px #00BFFF;
+
+    transition: width 0.5s ease;
+}
+
+.kcc-solution-card:hover
+.kcc-solution-line {
+
+    width: 100%;
+}
+
+.kcc-solution-note {
+
+    color: #D9C8D2;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    margin: 25px 0 0;
+}
+
+/* =========================================
+   COMMERCIAL PROCESS
+========================================= */
+
+.kcc-process {
+
+    padding: 100px 7%;
+
+    background: linear-gradient(
+        135deg,
+        #350817,
+        #581C36,
+        #350817
+    );
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.25);
+}
+
+/* VERTICAL PROCESS LAYOUT */
+
+.kcc-process-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.65fr)
+        minmax(0, 1.35fr);
+
+    align-items: start;
+
+    gap: 28px;
+}
+
+.kcc-process-tabs {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.kcc-process-tab {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        40px
+        minmax(0, 1fr)
+        25px;
+
+    align-items: center;
+
+    gap: 15px;
+
+    width: 100%;
+
+    min-height: 80px;
+
+    padding: 20px;
+
+    color: #E8EBEF;
+
+    background: rgba(53, 8, 23, 0.65);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-radius: 5px;
+
+    text-align: left;
+
+    transition:
+        background 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kcc-tab-number {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 27px;
+}
+
+.kcc-tab-title {
+
+    font-size: 14px;
+    font-weight: 500;
+
+    line-height: 1.6;
+}
+
+.kcc-tab-arrow {
+
+    color: #F5D76E;
+
+    font-size: 23px;
+
+    transition: transform 0.3s ease;
+}
+
+.kcc-process-tab:hover {
+
+    background: rgba(147, 65, 92, 0.45);
+
+    border-color: #D4AF37;
+}
+
+.kcc-process-tab.active {
+
+    background: var(--kcc-blue-gradient);
+
+    border-color: #67D6FF;
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.45),
+        inset 0 1px 2px rgba(255, 255, 255, 0.7);
+}
+
+.kcc-process-tab.active .kcc-tab-number,
+.kcc-process-tab.active .kcc-tab-arrow {
+
+    color: #FFFFFF;
+}
+
+.kcc-process-tab.active .kcc-tab-arrow {
+
+    transform: translateX(4px);
+}
+
+/* ACTIVE PROCESS PANEL */
+
+.kcc-process-panel {
+
+    min-width: 0;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.45);
+
+    border-radius: 7px;
+
+    overflow: hidden;
+
+    background: #350817;
+
+    animation:
+        kccProcessEntrance 0.5s ease both;
+}
+
+@keyframes kccProcessEntrance {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+.kcc-process-image {
+
+    position: relative;
+
+    height: 320px;
+
+    overflow: hidden;
+}
+
+.kcc-process-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.kcc-process-image-label {
+
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+
+    padding: 12px 18px;
+
+    color: #F5D76E;
+
+    background: rgba(53, 8, 23, 0.9);
+
+    border: 1px solid #D4AF37;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.kcc-process-content {
+
+    padding: 35px;
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+}
+
+.kcc-process-content .kcc-label {
+
+    text-transform: uppercase;
+}
+
+.kcc-process-content h3 {
+
+    font-size: clamp(30px, 3.5vw, 45px);
+
+    line-height: 1.2;
+
+    margin: 0 0 20px;
+}
+
+.kcc-process-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+.kcc-process-points {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.kcc-process-points > div {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #E8EBEF;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+.kcc-process-points > div > span {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 23px;
+    height: 23px;
+
+    flex-shrink: 0;
+
+    background: var(--kcc-gold-gradient);
+
+    color: #350817;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    border-radius: 50%;
+}
+
+/* PROCESS NAVIGATION */
+
+.kcc-process-navigation {
+
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    padding-top: 22px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.kcc-process-navigation button {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    background: var(--kcc-blue-gradient);
+
+    color: #FFFFFF;
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 50%;
+
+    font-size: 23px;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.4);
+}
+
+.kcc-process-navigation button:disabled {
+
+    opacity: 0.35;
+
+    box-shadow: none;
+
+    cursor: not-allowed;
+}
+
+.kcc-process-navigation > span {
+
+    color: #F5D76E;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   BUSINESS ADVANTAGES
+========================================= */
+
+.kcc-advantages {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.9fr)
+        minmax(0, 1.1fr);
+
+    background: #350817;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.kcc-advantages-image {
+
+    position: relative;
+    isolation: isolate;
+
+    min-height: 680px;
+
+    overflow: hidden;
+}
+
+.kcc-advantages-image img {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -2;
+
+    transition: transform 0.9s ease;
+}
+
+.kcc-advantages-image:hover img {
+
+    transform: scale(1.07);
+}
+
+.kcc-advantages-image-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        transparent 20%,
+        rgba(53, 8, 23, 0.5) 55%,
+        #350817
+    );
+
+    z-index: -1;
+}
+
+.kcc-advantages-image-content {
+
+    position: absolute;
+
+    bottom: 45px;
+    left: 40px;
+    right: 40px;
+}
+
+.kcc-advantages-image-content > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+}
+
+.kcc-advantages-image-content h3 {
+
+    font-size: clamp(30px, 3.5vw, 50px);
+
+    line-height: 1.2;
+
+    margin: 18px 0 0;
+}
+
+.kcc-advantages-content {
+
+    min-width: 0;
+
+    padding: 70px 9%;
+
+    background: linear-gradient(
+        135deg,
+        #93415C,
+        #581C36 45%,
+        #350817
+    );
+}
+
+.kcc-advantages-content h2 {
+
+    font-size: clamp(32px, 3.7vw, 55px);
+}
+
+.kcc-advantages-list {
+
+    margin-top: 35px;
+}
+
+.kcc-advantage {
+
+    display: grid;
+
+    grid-template-columns:
+        48px minmax(0, 1fr);
+
+    gap: 20px;
+
+    padding: 25px 0;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.35);
+}
+
+.kcc-advantage:last-child {
+
+    padding-bottom: 0;
+}
+
+.kcc-advantage-number {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 30px;
+
+    line-height: 1;
+}
+
+.kcc-advantage h3 {
+
+    font-size: 24px;
+
+    line-height: 1.3;
+
+    margin: 0 0 12px;
+}
+
+.kcc-advantage p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================================
+   COMMERCIAL DESIGN GALLERY
+========================================= */
+
+.kcc-gallery-section {
+
+    padding: 100px 7%;
+
+    background: #350817;
+}
+
+.kcc-gallery-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    grid-auto-rows: 320px;
+
+    gap: 18px;
+}
+
+.kcc-gallery-card {
+
+    position: relative;
+    isolation: isolate;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: #581C36;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.4);
+
+    border-radius: 6px;
+
+    transition:
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kcc-gallery-card.large {
+
+    grid-column: 1 / -1;
+
+    min-height: 0;
+}
+
+.kcc-gallery-card img {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -2;
+
+    transition: transform 0.9s ease;
+}
+
+.kcc-gallery-card:hover img {
+
+    transform: scale(1.08);
+}
+
+.kcc-gallery-card:hover {
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 12px rgba(0, 191, 255, 0.35);
+}
+
+.kcc-gallery-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(53, 8, 23, 0.3),
+        transparent 35%,
+        rgba(53, 8, 23, 0.7) 70%,
+        #350817
+    );
+
+    z-index: -1;
+}
+
+.kcc-gallery-top {
+
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+    right: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+}
+
+.kcc-gallery-top > span {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 30px;
+
+    text-shadow:
+        0 2px 5px #350817;
+}
+
+.kcc-gallery-top > a {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    background: var(--kcc-blue-gradient);
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 50%;
+
+    color: #FFFFFF;
+
+    font-size: 23px;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.5);
+}
+
+.kcc-gallery-content {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 25px;
+
+    overflow-wrap: anywhere;
+}
+
+.kcc-gallery-content > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.kcc-gallery-content h3 {
+
+    font-size: 27px;
+
+    line-height: 1.25;
+
+    margin: 12px 0 0;
+}
+
+.kcc-gallery-card.large
+.kcc-gallery-content h3 {
+
+    font-size: clamp(35px, 4vw, 55px);
+}
+
+.kcc-gallery-footer {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    margin-top: 30px;
+}
+
+.kcc-gallery-footer > p {
+
+    color: #D9C8D2;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+/* =========================================
+   COMMERCIAL ESTIMATION
+========================================= */
+
+.kcc-estimate {
+
+    padding: 90px 7%;
+
+    background:
+        linear-gradient(
+            rgba(212, 175, 55, 0.05) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(212, 175, 55, 0.05) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            135deg,
+            #350817,
+            #93415C,
+            #581C36
+        );
+
+    background-size:
+        45px 45px,
+        45px 45px,
+        cover;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.4);
+
+    border-bottom: 1px solid
+        rgba(212, 175, 55, 0.4);
+}
+
+.kcc-estimate-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 0.8fr);
+
+    align-items: center;
+
+    gap: 65px;
+}
+
+.kcc-estimate-content > p {
+
+    max-width: 600px;
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0 0 30px;
+}
+
+.kcc-estimate-panel {
+
+    min-width: 0;
+
+    padding: 40px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #350817,
+        #581C36
+    );
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.35),
+        0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.kcc-estimate-label {
+
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+.kcc-estimate-symbol {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100px;
+    height: 100px;
+
+    margin: 0 auto 25px;
+
+    color: #350817;
+
+    background: var(--kcc-gold-gradient);
+
+    border: 1px solid #FFF6C2;
+
+    border-radius: 50%;
+
+    font-family: Georgia, serif;
+
+    font-size: 65px;
+
+    box-shadow:
+        0 0 0 8px rgba(212, 175, 55, 0.1),
+        0 0 15px rgba(212, 175, 55, 0.3);
+
+    animation:
+        kccEstimateFloat 4s ease-in-out infinite;
+}
+
+@keyframes kccEstimateFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+.kcc-estimate-panel h3 {
+
+    font-size: clamp(28px, 3vw, 42px);
+
+    margin: 0;
+}
+
+.kcc-estimate-line {
+
+    width: 85%;
+    height: 2px;
+
+    margin: 25px auto;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    box-shadow:
+        0 0 8px #00BFFF;
+}
+
+.kcc-estimate-panel p {
+
+    color: #F0E5EB;
+
+    font-size: 12px;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================================
+   FAQ SECTION
+========================================= */
+
+.kcc-faq {
+
+    padding: 100px 7%;
+
+    background: radial-gradient(
+        ellipse at 15% 15%,
+        #581C36,
+        #350817 75%
+    );
+}
+
+.kcc-faq-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.8fr)
+        minmax(0, 1.2fr);
+
+    align-items: start;
+
+    gap: 60px;
+}
+
+.kcc-faq-heading > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0 0 30px;
+}
+
+.kcc-faq-list {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+.kcc-faq-item {
+
+    min-width: 0;
+
+    background: rgba(88, 28, 54, 0.5);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.kcc-faq-item.active {
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 10px rgba(0, 123, 255, 0.15);
+}
+
+.kcc-faq-question {
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    width: 100%;
+
+    padding: 20px;
+
+    background: transparent;
+
+    border: none;
+
+    color: #E8EBEF;
+
+    text-align: left;
+}
+
+.kcc-faq-number {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 21px;
+}
+
+.kcc-question-text {
+
+    flex: 1;
+
+    min-width: 0;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    line-height: 1.7;
+}
+
+.kcc-faq-toggle {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    color: #F5D76E;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.5);
+
+    border-radius: 50%;
+
+    font-size: 21px;
+}
+
+.kcc-faq-item.active
+.kcc-faq-toggle {
+
+    background: var(--kcc-blue-gradient);
+
+    color: #FFFFFF;
+
+    border-color: #67D6FF;
+}
+
+/* FAQ ANSWER EXPANSION */
+
+.kcc-faq-answer {
+
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition:
+        grid-template-rows 0.35s ease,
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+}
+
+.kcc-faq-answer > div {
+
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+.kcc-faq-item.active
+.kcc-faq-answer {
+
+    grid-template-rows: 1fr;
+
+    opacity: 1;
+
+    visibility: visible;
+}
+
+.kcc-faq-answer p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    padding: 0 25px 22px 55px;
+
+    margin: 0;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.kcc-final-cta {
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 500px;
+
+    padding: 90px 7%;
+
+    overflow: hidden;
+}
+
+.kcc-final-cta > img {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -3;
+}
+
+.kcc-final-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(53, 8, 23, 0.96),
+        rgba(88, 28, 54, 0.85),
+        rgba(53, 8, 23, 0.96)
+    );
+
+    z-index: -2;
+}
+
+.kcc-final-content {
+
+    width: 100%;
+    max-width: 1050px;
+
+    text-align: center;
+}
+
+.kcc-final-content .kcc-label {
+
+    justify-content: center;
+}
+
+.kcc-final-content h2 {
+
+    font-size: clamp(40px, 5.5vw, 80px);
+}
+
+.kcc-final-content > p {
+
+    max-width: 650px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    margin: 0 auto 30px;
+}
+
+.kcc-final-buttons {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+}
+
+.kcc-final-contact {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    color: #F5D76E;
+
+    font-size: 14px;
+
+    margin: 30px 0 20px;
+}
+
+.kcc-final-contact a {
+
+    color: #F5D76E;
+}
+
+.kcc-final-contact a:hover {
+
+    color: #A5EEFF;
+}
+
+.kcc-final-location {
+
+    color: #E8EBEF;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.kts-commercial-page a:focus-visible,
+.kts-commercial-page button:focus-visible {
+
+    outline: 3px solid #A5EEFF;
+
+    outline-offset: 3px;
+}
+
+.kcc-faq-question:focus-visible {
+
+    outline-offset: -4px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .kcc-intro-grid {
+
+        gap: 45px;
+    }
+
+    .kcc-intro-image {
+
+        height: 550px;
+    }
+
+    .kcc-building-grid {
+
+        gap: 22px;
+    }
+
+    .kcc-building-image {
+
+        height: 290px;
+    }
+
+    .kcc-solutions-grid {
+
+        gap: 18px;
+    }
+
+    .kcc-solution-card {
+
+        padding: 25px;
+    }
+
+    .kcc-solution-card h3 {
+
+        font-size: 24px;
+    }
+
+    .kcc-process-layout {
+
+        gap: 22px;
+    }
+
+    .kcc-process-tab {
+
+        padding: 18px 15px;
+
+        gap: 12px;
+    }
+
+    .kcc-advantages-content {
+
+        padding: 60px 7%;
+    }
+
+    .kcc-estimate-grid {
+
+        gap: 40px;
+    }
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .kcc-hero {
+
+        min-height: 600px;
+
+        padding: 60px 5% 105px;
+    }
+
+    .kcc-hero-number {
+
+        display: none;
+    }
+
+    .kcc-introduction,
+    .kcc-building-types,
+    .kcc-solutions,
+    .kcc-process,
+    .kcc-gallery-section,
+    .kcc-estimate,
+    .kcc-faq {
+
+        padding: 75px 5%;
+    }
+
+    .kcc-intro-grid,
+    .kcc-section-heading,
+    .kcc-estimate-grid,
+    .kcc-faq-layout {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 35px;
+    }
+
+    .kcc-intro-image {
+
+        height: 450px;
+
+        margin-right: 14px;
+        margin-bottom: 14px;
+    }
+
+    .kcc-solutions-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .kcc-process-layout {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    .kcc-process-tabs {
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .kcc-process-tab {
+
+        min-height: 75px;
+    }
+
+    .kcc-process-image {
+
+        height: 380px;
+    }
+
+    .kcc-advantages {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    .kcc-advantages-image {
+
+        min-height: 450px;
+    }
+
+    .kcc-advantages-content {
+
+        padding: 70px 5%;
+    }
+
+    .kcc-gallery-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        grid-auto-rows: 320px;
+    }
+
+    .kcc-gallery-card:last-child {
+
+        grid-column: 1 / -1;
+    }
+
+    .kcc-estimate-panel {
+
+        max-width: 650px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .kcc-hero {
+
+        min-height: 590px;
+
+        padding: 40px 6% 105px;
+    }
+
+    .kcc-hero::before {
+
+        inset: 15px;
+    }
+
+    .kcc-hero-overlay {
+
+        background: linear-gradient(
+            135deg,
+            rgba(53, 8, 23, 0.97),
+            rgba(88, 28, 54, 0.85),
+            rgba(53, 8, 23, 0.65)
+        );
+    }
+
+    .kcc-breadcrumb {
+
+        font-size: 10px;
+
+        gap: 8px;
+
+        margin-bottom: 30px;
+    }
+
+    .kcc-label {
+
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+
+        gap: 8px;
+
+        margin-bottom: 20px;
+    }
+
+    .kcc-label > span {
+
+        width: 22px;
+    }
+
+    .kcc-hero h1 {
+
+        font-size: clamp(38px, 9.5vw, 52px);
+
+        letter-spacing: -1px;
+
+        margin-bottom: 25px;
+    }
+
+    .kcc-hero-content > p {
+
+        font-size: 14px;
+
+        margin-bottom: 25px;
+    }
+
+    .kcc-hero-buttons {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 15px;
+    }
+
+    .kcc-primary-button,
+    .kcc-outline-button {
+
+        font-size: 13px;
+
+        padding: 15px 18px;
+
+        gap: 15px;
+    }
+
+    .kcc-hero-buttons .kcc-primary-button,
+    .kcc-hero-buttons .kcc-outline-button {
+
+        width: 100%;
+
+        justify-content: space-between;
+    }
+
+    .kcc-hero-bottom {
+
+        bottom: 35px;
+        left: 6%;
+        right: 6%;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 8px;
+
+        font-size: 9px;
+
+        letter-spacing: 1px;
+    }
+
+    /* COMMON SECTIONS */
+
+    .kcc-introduction,
+    .kcc-building-types,
+    .kcc-solutions,
+    .kcc-process,
+    .kcc-gallery-section,
+    .kcc-estimate,
+    .kcc-faq {
+
+        padding: 60px 5%;
+    }
+
+    .kts-commercial-page h2 {
+
+        font-size: 35px;
+
+        letter-spacing: -0.5px;
+    }
+
+    .kcc-section-heading {
+
+        gap: 20px;
+
+        margin-bottom: 30px;
+    }
+
+    .kcc-center-heading {
+
+        margin-bottom: 30px;
+    }
+
+    /* INTRODUCTION */
+
+    .kcc-intro-image {
+
+        height: 350px;
+
+        margin-right: 10px;
+        margin-bottom: 10px;
+
+        box-shadow:
+            10px 10px 0 -1px #350817,
+            10px 10px 0 0 #D4AF37;
+    }
+
+    .kcc-intro-grid {
+
+        gap: 35px;
+    }
+
+    .kcc-intro-content
+    .kcc-intro-highlight {
+
+        font-size: 17px;
+    }
+
+    .kcc-intro-features {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 12px;
+    }
+
+    /* BUILDING TYPES */
+
+    .kcc-building-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 22px;
+    }
+
+    .kcc-building-image {
+
+        height: 270px;
+    }
+
+    .kcc-building-content {
+
+        padding: 25px 20px;
+    }
+
+    .kcc-building-content h3 {
+
+        font-size: 29px;
+    }
+
+    .kcc-building-number {
+
+        font-size: 45px;
+    }
+
+    /* SOLUTIONS */
+
+    .kcc-solutions-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 18px;
+    }
+
+    .kcc-solution-card {
+
+        padding: 25px;
+    }
+
+    .kcc-solution-icon {
+
+        width: 55px;
+        height: 55px;
+    }
+
+    .kcc-solution-icon svg {
+
+        width: 28px;
+        height: 28px;
+    }
+
+    .kcc-solution-top {
+
+        margin-bottom: 22px;
+    }
+
+    .kcc-solution-number {
+
+        font-size: 38px;
+    }
+
+    .kcc-solution-card h3 {
+
+        font-size: 25px;
+    }
+
+    /* PROCESS */
+
+    .kcc-process-tabs {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 10px;
+    }
+
+    .kcc-process-tab {
+
+        min-height: 65px;
+
+        padding: 15px;
+    }
+
+    .kcc-tab-title {
+
+        font-size: 13px;
+    }
+
+    .kcc-tab-number {
+
+        font-size: 24px;
+    }
+
+    .kcc-process-image {
+
+        height: 260px;
+    }
+
+    .kcc-process-content {
+
+        padding: 25px 20px;
+    }
+
+    .kcc-process-content h3 {
+
+        font-size: 30px;
+    }
+
+    .kcc-process-content > p {
+
+        font-size: 13px;
+    }
+
+    .kcc-process-points {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 14px;
+    }
+
+    /* BUSINESS ADVANTAGES */
+
+    .kcc-advantages-image {
+
+        min-height: 350px;
+    }
+
+    .kcc-advantages-image-content {
+
+        left: 22px;
+        right: 22px;
+        bottom: 30px;
+    }
+
+    .kcc-advantages-image-content h3 {
+
+        font-size: 32px;
+    }
+
+    .kcc-advantages-content {
+
+        padding: 60px 5%;
+    }
+
+    .kcc-advantage {
+
+        grid-template-columns:
+            35px minmax(0, 1fr);
+
+        gap: 15px;
+
+        padding: 22px 0;
+    }
+
+    .kcc-advantage-number {
+
+        font-size: 25px;
+    }
+
+    .kcc-advantage h3 {
+
+        font-size: 23px;
+    }
+
+    /* GALLERY */
+
+    .kcc-gallery-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        grid-auto-rows: 320px;
+
+        gap: 15px;
+    }
+
+    .kcc-gallery-card.large,
+    .kcc-gallery-card:last-child {
+
+        grid-column: auto;
+    }
+
+    .kcc-gallery-content h3,
+    .kcc-gallery-card.large
+    .kcc-gallery-content h3 {
+
+        font-size: 28px;
+    }
+
+    .kcc-gallery-content {
+
+        padding: 22px;
+    }
+
+    .kcc-gallery-footer {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    /* ESTIMATION */
+
+    .kcc-estimate-panel {
+
+        padding: 35px 22px;
+    }
+
+    .kcc-estimate-symbol {
+
+        width: 85px;
+        height: 85px;
+
+        font-size: 55px;
+    }
+
+    /* FAQ */
+
+    .kcc-faq-layout {
+
+        gap: 30px;
+    }
+
+    .kcc-faq-question {
+
+        padding: 16px 13px;
+
+        gap: 12px;
+    }
+
+    .kcc-question-text {
+
+        font-size: 13px;
+    }
+
+    .kcc-faq-number {
+
+        font-size: 18px;
+    }
+
+    .kcc-faq-toggle {
+
+        width: 28px;
+        height: 28px;
+    }
+
+    .kcc-faq-answer p {
+
+        font-size: 12px;
+
+        padding: 0 18px 20px 42px;
+    }
+
+    /* FINAL CTA */
+
+    .kcc-final-cta {
+
+        min-height: 450px;
+
+        padding: 65px 5%;
+    }
+
+    .kcc-final-content h2 {
+
+        font-size: 38px;
+    }
+
+    .kcc-final-content > p {
+
+        font-size: 14px;
+    }
+
+    .kcc-final-buttons {
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .kcc-final-buttons .kcc-primary-button,
+    .kcc-final-buttons .kcc-outline-button {
+
+        width: 100%;
+
+        justify-content: space-between;
+    }
+
+    .kcc-final-contact {
+
+        font-size: 12px;
+    }
+
+    .kcc-final-location {
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .kcc-hero h1 {
+
+        font-size: 35px;
+    }
+
+    .kts-commercial-page h2 {
+
+        font-size: 30px;
+    }
+
+    .kcc-intro-image {
+
+        height: 290px;
+    }
+
+    .kcc-building-image {
+
+        height: 230px;
+    }
+
+    .kcc-building-content {
+
+        padding: 22px 17px;
+    }
+
+    .kcc-process-image {
+
+        height: 230px;
+    }
+
+    .kcc-process-content {
+
+        padding: 22px 17px;
+    }
+
+    .kcc-gallery-grid {
+
+        grid-auto-rows: 280px;
+    }
+
+    .kcc-advantages-image {
+
+        min-height: 300px;
+    }
+
+    .kcc-primary-button,
+    .kcc-outline-button {
+
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-commercial-page *,
+    .kts-commercial-page *::before,
+    .kts-commercial-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+    .kcc-primary-button:hover,
+    .kcc-outline-button:hover,
+    .kcc-building-card:hover,
+    .kcc-solution-card:hover,
+    .kcc-building-card:hover img,
+    .kcc-intro-image:hover img,
+    .kcc-gallery-card:hover img,
+    .kcc-advantages-image:hover img {
+
+        transform: none;
+    }
+
+}

@@ -1,0 +1,3634 @@
+/* =========================================
+   KTS CONSTRUCTION
+   2D PLAN & 3D ELEVATION PAGE
+========================================= */
+
+.kde-page {
+
+    --kde-deep: #350817;
+    --kde-burgundy: #581C36;
+    --kde-wine: #93415C;
+    --kde-gold: #D4AF37;
+    --kde-silver: #E8EBEF;
+    --kde-blue: #007BFF;
+    --kde-cyan: #00BFFF;
+    --kde-navy: #06234F;
+
+    --kde-gold-gradient: linear-gradient(
+        180deg,
+        #FFF6C2 0%,
+        #F5D76E 25%,
+        #D4AF37 45%,
+        #FFF1A3 65%,
+        #A67812 100%
+    );
+
+    --kde-silver-gradient: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #E8EBEF 22%,
+        #A5ACB5 45%,
+        #FFFFFF 52%,
+        #D9DDE3 72%,
+        #969DA7 90%,
+        #FFFFFF 100%
+    );
+
+    --kde-blue-gradient: linear-gradient(
+        180deg,
+        #50CFFF 0%,
+        #008CFF 12%,
+        #004B9E 35%,
+        #06234F 65%,
+        #06234F 85%,
+        #007BFF 100%
+    );
+
+    width: 100%;
+    max-width: 100%;
+
+    overflow: clip;
+
+    color: #FFFFFF;
+
+    background: #350817;
+
+    font-family: "Poppins", sans-serif;
+}
+
+.kde-page,
+.kde-page *,
+.kde-page *::before,
+.kde-page *::after {
+
+    box-sizing: border-box;
+}
+
+.kde-page img {
+
+    display: block;
+
+    max-width: 100%;
+}
+
+.kde-page a {
+
+    text-decoration: none;
+}
+
+.kde-page button,
+.kde-page input,
+.kde-page select,
+.kde-page textarea {
+
+    font-family: inherit;
+}
+
+.kde-page button {
+
+    cursor: pointer;
+}
+
+.kde-page p {
+
+    overflow-wrap: break-word;
+}
+
+.kde-container {
+
+    width: 100%;
+    max-width: 1450px;
+    min-width: 0;
+
+    margin: 0 auto;
+}
+
+.kde-section {
+
+    padding: 95px 7%;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.2);
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+.kde-page h1,
+.kde-page h2,
+.kde-page h3 {
+
+    color: #E8EBEF;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-weight: 600;
+}
+
+.kde-page h2 {
+
+    font-size: clamp(34px, 4vw, 62px);
+
+    line-height: 1.15;
+
+    letter-spacing: -1.5px;
+
+    margin: 0 0 25px;
+}
+
+.kde-page h1 > span,
+.kde-page h2 > span {
+
+    color: #F5D76E;
+}
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kde-page h1 > span,
+    .kde-page h2 > span {
+
+        background: var(--kde-gold-gradient);
+
+        background-clip: text;
+        -webkit-background-clip: text;
+
+        -webkit-text-fill-color: transparent;
+    }
+
+}
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.kde-label {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.kde-label > span {
+
+    display: block;
+
+    width: 40px;
+    height: 1px;
+
+    flex-shrink: 0;
+
+    background: #D4AF37;
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+.kde-small-label {
+
+    display: block;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   COMMON BUTTONS
+========================================= */
+
+.kde-buttons {
+
+    display: flex;
+
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 18px;
+}
+
+.kde-primary-button,
+.kde-outline-button {
+
+    position: relative;
+    isolation: isolate;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 22px;
+
+    max-width: 100%;
+
+    padding: 16px 24px;
+
+    color: #FFFFFF;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.kde-primary-button {
+
+    background: var(--kde-blue-gradient);
+
+    border: 1px solid #67D6FF;
+
+    text-shadow:
+        0 2px 3px #06234F;
+
+    box-shadow:
+        0 0 6px rgba(0, 191, 255, 0.8),
+        0 0 15px rgba(0, 123, 255, 0.35),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* MOVING SHINE */
+
+.kde-primary-button::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 35%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.55),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation:
+        kdeButtonShine 5s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes kdeButtonShine {
+
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
+
+}
+
+.kde-outline-button {
+
+    background: rgba(53, 8, 23, 0.55);
+
+    border: 1px solid #D4AF37;
+}
+
+.kde-primary-button:hover,
+.kde-outline-button:hover {
+
+    color: #FFFFFF;
+
+    transform: translateY(-4px);
+
+    border-color: #A5EEFF;
+
+    box-shadow:
+        0 0 12px rgba(0, 191, 255, 0.8),
+        0 0 25px rgba(0, 123, 255, 0.35);
+}
+
+.kde-primary-button > span,
+.kde-outline-button > span {
+
+    font-size: 21px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.kde-primary-button:hover > span,
+.kde-outline-button:hover > span {
+
+    transform: translate(3px, -3px);
+}
+
+.kde-text-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: #F5D76E;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    line-height: 1.7;
+
+    transition: color 0.3s ease;
+}
+
+.kde-text-link:hover {
+
+    color: #A5EEFF;
+}
+
+.kde-text-link > span {
+
+    font-size: 20px;
+}
+
+/* =========================================
+   ARCHITECTURAL HERO SECTION
+========================================= */
+
+.kde-hero {
+
+    position: relative;
+    isolation: isolate;
+
+    min-height: 680px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 65px 7% 110px;
+
+    overflow: hidden;
+
+    background: #350817;
+}
+
+.kde-hero-background {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: radial-gradient(
+        ellipse at 75% 35%,
+        #93415C 0%,
+        #581C36 35%,
+        #350817 80%
+    );
+
+    z-index: -3;
+}
+
+/* ARCHITECTURAL BLUEPRINT GRID */
+
+.kde-blueprint-grid,
+.kde-final-grid {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 191, 255, 0.08) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 191, 255, 0.08) 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+
+    z-index: -2;
+
+    pointer-events: none;
+}
+
+.kde-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 25px 3%;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+.kde-hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow:
+        0 0 8px #00BFFF,
+        0 0 15px #007BFF;
+
+    animation:
+        kdeMovingLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes kdeMovingLight {
+
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+
+}
+
+/* BREADCRUMB */
+
+.kde-breadcrumb {
+
+    display: flex;
+
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    color: #FFFFFF;
+
+    font-size: 12px;
+
+    margin-bottom: 50px;
+}
+
+.kde-breadcrumb a {
+
+    color: #F5D76E;
+}
+
+.kde-breadcrumb a:hover {
+
+    color: #A5EEFF;
+}
+
+/* HERO TWO COLUMN LAYOUT */
+
+.kde-hero-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 55px;
+}
+
+.kde-hero-content {
+
+    min-width: 0;
+
+    animation: kdeEntrance 1s ease both;
+}
+
+@keyframes kdeEntrance {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(25px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+.kde-hero h1 {
+
+    font-size: clamp(45px, 5.7vw, 85px);
+
+    line-height: 1.08;
+
+    letter-spacing: -2px;
+
+    margin: 0 0 30px;
+}
+
+.kde-hero h1 > span {
+
+    display: inline-block;
+
+    font-style: italic;
+}
+
+.kde-hero-content > p {
+
+    max-width: 550px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+    line-height: 1.95;
+
+    margin: 0 0 30px;
+}
+
+.kde-hero-tags {
+
+    display: flex;
+
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 35px;
+}
+
+.kde-hero-tags > span {
+
+    padding: 9px 12px;
+
+    color: #F5D76E;
+
+    background: rgba(53, 8, 23, 0.4);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   HERO ARCHITECTURAL VISUAL
+========================================= */
+
+.kde-hero-visual {
+
+    position: relative;
+
+    min-width: 0;
+
+    min-height: 480px;
+
+    animation: kdeEntrance 1s ease 0.2s both;
+}
+
+.kde-hero-image {
+
+    position: absolute;
+
+    inset: 0 0 45px 35px;
+
+    overflow: hidden;
+
+    border: 1px solid #D4AF37;
+
+    border-radius: 6px;
+
+    box-shadow:
+        0 0 20px rgba(0, 191, 255, 0.2),
+        0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+.kde-hero-image > img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    animation:
+        kdeHeroZoom 22s ease-in-out
+        infinite alternate;
+}
+
+@keyframes kdeHeroZoom {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+
+}
+
+.kde-hero-image-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(53, 8, 23, 0.15),
+        transparent 40%,
+        rgba(53, 8, 23, 0.85)
+    );
+}
+
+.kde-image-corner {
+
+    position: absolute;
+
+    width: 55px;
+    height: 55px;
+
+    pointer-events: none;
+}
+
+.kde-image-corner.top-left {
+
+    top: 15px;
+    left: 15px;
+
+    border-top: 2px solid #A5EEFF;
+    border-left: 2px solid #A5EEFF;
+}
+
+.kde-image-corner.bottom-right {
+
+    bottom: 15px;
+    right: 15px;
+
+    border-bottom: 2px solid #A5EEFF;
+    border-right: 2px solid #A5EEFF;
+}
+
+.kde-visual-label {
+
+    position: absolute;
+
+    bottom: 25px;
+    right: 25px;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    text-align: right;
+}
+
+/* FLOATING BLUEPRINT CARD */
+
+.kde-floating-plan {
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 47%;
+
+    padding: 15px;
+
+    background: linear-gradient(
+        145deg,
+        #06234F,
+        #06182F
+    );
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 6px;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.4),
+        0 12px 30px rgba(0, 0, 0, 0.4);
+
+    animation:
+        kdePlanFloat 5s ease-in-out infinite;
+}
+
+.kde-floating-plan svg {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+}
+
+.kde-floating-plan > span {
+
+    display: block;
+
+    color: #A5EEFF;
+
+    font-size: 8px;
+
+    letter-spacing: 1.5px;
+
+    text-align: center;
+
+    margin-top: 10px;
+}
+
+@keyframes kdePlanFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+
+}
+
+.kde-hero-bottom {
+
+    position: absolute;
+
+    left: 7%;
+    right: 7%;
+    bottom: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    color: #F5D76E;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.kde-introduction {
+
+    background: radial-gradient(
+        ellipse at 15% 15%,
+        #581C36,
+        #350817 75%
+    );
+}
+
+.kde-intro-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 70px;
+}
+
+.kde-intro-copy {
+
+    min-width: 0;
+
+    padding-left: 35px;
+
+    border-left: 1px solid
+        rgba(212, 175, 55, 0.4);
+}
+
+.kde-intro-copy > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.95;
+
+    margin: 0 0 20px;
+}
+
+.kde-intro-copy > p:last-child {
+
+    margin-bottom: 0;
+}
+
+.kde-intro-copy .kde-intro-highlight {
+
+    color: #FFFFFF;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(23px, 2.4vw, 31px);
+
+    line-height: 1.5;
+}
+
+/* =========================================
+   COMMON SECTION HEADINGS
+========================================= */
+
+.kde-center-heading {
+
+    max-width: 950px;
+
+    margin: 0 auto 50px;
+
+    text-align: center;
+}
+
+.kde-center-heading .kde-label {
+
+    justify-content: center;
+}
+
+.kde-center-heading > p {
+
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.kde-section-heading {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.3fr)
+        minmax(0, 0.7fr);
+
+    align-items: end;
+
+    gap: 45px;
+
+    margin-bottom: 45px;
+}
+
+.kde-section-heading h2 {
+
+    margin: 0;
+}
+
+.kde-section-heading > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================================
+   DESIGN SERVICES
+========================================= */
+
+.kde-services {
+
+    background: linear-gradient(
+        135deg,
+        #581C36,
+        #350817
+    );
+}
+
+.kde-service-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+.kde-service-card {
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: #350817;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.4);
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kde-service-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.3);
+}
+
+.kde-service-image {
+
+    position: relative;
+
+    height: 340px;
+
+    overflow: hidden;
+}
+
+.kde-service-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.9s ease;
+}
+
+.kde-service-card:hover img {
+
+    transform: scale(1.08);
+}
+
+.kde-service-image::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        transparent 50%,
+        rgba(53, 8, 23, 0.5)
+    );
+
+    pointer-events: none;
+}
+
+.kde-service-number {
+
+    position: absolute;
+
+    top: 20px;
+    right: 25px;
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 55px;
+
+    text-shadow:
+        0 2px 8px #350817;
+
+    z-index: 1;
+}
+
+.kde-service-content {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+}
+
+.kde-service-content h3 {
+
+    font-size: clamp(28px, 3vw, 40px);
+
+    margin: 0 0 20px;
+}
+
+.kde-service-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+/* COMMON FEATURE LIST */
+
+.kde-feature-list {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin: 0 0 25px;
+}
+
+.kde-feature-list > div {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    min-width: 0;
+
+    color: #E8EBEF;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.kde-feature-list > div > span {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 21px;
+    height: 21px;
+
+    flex-shrink: 0;
+
+    color: #350817;
+
+    background: var(--kde-gold-gradient);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    border-radius: 50%;
+}
+
+.kde-service-content .kde-text-link {
+
+    margin-top: auto;
+
+    padding-top: 22px;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+/* =========================================
+   INTERACTIVE DESIGN STUDIO
+========================================= */
+
+.kde-design-studio {
+
+    background: #350817;
+
+    scroll-margin-top: 200px;
+}
+
+.kde-view-switch {
+
+    display: flex;
+
+    align-items: stretch;
+
+    width: fit-content;
+    max-width: 100%;
+
+    gap: 7px;
+
+    padding: 7px;
+
+    margin: 0 0 30px;
+
+    background: #581C36;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.4);
+
+    border-radius: 8px;
+}
+
+.kde-view-switch button {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    min-width: 0;
+
+    padding: 15px 28px;
+
+    background: transparent;
+
+    border: 1px solid transparent;
+
+    border-radius: 5px;
+
+    color: #E8EBEF;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.kde-view-switch button > span {
+
+    font-size: 23px;
+
+    color: #F5D76E;
+}
+
+.kde-view-switch button:hover {
+
+    background: #93415C;
+}
+
+.kde-view-switch button.active {
+
+    color: #FFFFFF;
+
+    background: var(--kde-blue-gradient);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.45);
+}
+
+.kde-view-switch button.active > span {
+
+    color: #FFFFFF;
+}
+
+/* STUDIO WINDOW */
+
+.kde-studio-panel {
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: #06182F;
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.15);
+
+    animation: kdeEntrance 0.5s ease both;
+}
+
+.kde-studio-toolbar {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    padding: 18px 22px;
+
+    background: #06234F;
+
+    border-bottom: 1px solid
+        rgba(0, 191, 255, 0.3);
+}
+
+.kde-toolbar-dots {
+
+    display: flex;
+
+    gap: 7px;
+}
+
+.kde-toolbar-dots > span {
+
+    display: block;
+
+    width: 10px;
+    height: 10px;
+
+    background: #D4AF37;
+
+    border-radius: 50%;
+}
+
+.kde-toolbar-dots > span:nth-child(2) {
+
+    background: #E8EBEF;
+}
+
+.kde-toolbar-dots > span:nth-child(3) {
+
+    background: #00BFFF;
+
+    box-shadow: 0 0 8px #00BFFF;
+}
+
+.kde-studio-toolbar > span {
+
+    color: #A5EEFF;
+
+    font-size: 10px;
+
+    font-weight: 500;
+
+    letter-spacing: 2px;
+}
+
+.kde-studio-layout {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.3fr)
+        minmax(0, 0.7fr);
+}
+
+.kde-studio-visual {
+
+    position: relative;
+
+    min-width: 0;
+    min-height: 480px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #06182F;
+
+    overflow: hidden;
+}
+
+.kde-floorplan {
+
+    width: 100%;
+
+    padding: 15px;
+}
+
+.kde-floorplan svg {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+}
+
+.kde-three-d-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+/* STUDIO INFORMATION */
+
+.kde-studio-information {
+
+    position: relative;
+
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    min-width: 0;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+
+    overflow: hidden;
+}
+
+.kde-view-watermark {
+
+    position: absolute;
+
+    top: 0;
+    right: 5px;
+
+    color: rgba(255, 255, 255, 0.045);
+
+    font-family: Georgia, serif;
+
+    font-size: 180px;
+
+    line-height: 1;
+
+    z-index: -1;
+}
+
+.kde-studio-information h3 {
+
+    font-size: clamp(28px, 3vw, 42px);
+
+    line-height: 1.2;
+
+    margin: 0 0 20px;
+}
+
+.kde-studio-information > p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+.kde-studio-information
+.kde-feature-list {
+
+    grid-template-columns: minmax(0, 1fr);
+
+    width: 100%;
+
+    gap: 14px;
+}
+
+.kde-note {
+
+    color: #D9C8D2;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    margin: 25px 0 0;
+}
+
+/* =========================================
+   ELEVATION STYLE SELECTOR
+========================================= */
+
+.kde-elevation-styles {
+
+    background: radial-gradient(
+        ellipse at 50% 15%,
+        #93415C,
+        #581C36 40%,
+        #350817 85%
+    );
+}
+
+.kde-style-tabs {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.kde-style-tab {
+
+    position: relative;
+
+    min-width: 0;
+
+    min-height: 145px;
+
+    padding: 0;
+
+    background: #350817;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.4);
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.kde-style-tab > img {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+}
+
+.kde-style-tab > span {
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: 28px 10px 15px;
+
+    color: #FFFFFF;
+
+    background: linear-gradient(
+        0deg,
+        #350817,
+        rgba(53, 8, 23, 0.7),
+        transparent
+    );
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+.kde-style-tab:hover img {
+
+    transform: scale(1.08);
+}
+
+.kde-style-tab.active {
+
+    border: 2px solid #67D6FF;
+
+    box-shadow:
+        0 0 12px rgba(0, 191, 255, 0.6);
+}
+
+.kde-style-tab.active > span {
+
+    color: #A5EEFF;
+}
+
+/* LARGE STYLE SHOWCASE */
+
+.kde-style-display {
+
+    position: relative;
+
+    isolation: isolate;
+
+    display: flex;
+
+    align-items: center;
+
+    min-height: 590px;
+
+    padding: 70px 45px 100px;
+
+    border: 1px solid #D4AF37;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    animation: kdeEntrance 0.6s ease both;
+}
+
+.kde-style-main-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -3;
+}
+
+.kde-style-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(53, 8, 23, 0.98),
+        rgba(53, 8, 23, 0.87) 35%,
+        rgba(53, 8, 23, 0.35) 75%,
+        rgba(53, 8, 23, 0.15)
+    );
+
+    z-index: -2;
+}
+
+.kde-style-index {
+
+    position: absolute;
+
+    top: 25px;
+    right: 25px;
+
+    color: #F5D76E;
+
+    background: rgba(53, 8, 23, 0.85);
+
+    border: 1px solid #D4AF37;
+
+    padding: 10px 15px;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.kde-style-content {
+
+    max-width: 550px;
+    min-width: 0;
+}
+
+.kde-style-content h3 {
+
+    font-size: clamp(35px, 4.5vw, 65px);
+
+    line-height: 1.1;
+
+    margin: 0 0 22px;
+}
+
+.kde-style-content > p {
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+.kde-style-content .kde-feature-list {
+
+    gap: 18px;
+}
+
+.kde-style-navigation {
+
+    position: absolute;
+
+    bottom: 25px;
+    right: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.kde-style-navigation button {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    color: #FFFFFF;
+
+    background: var(--kde-blue-gradient);
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+
+    box-shadow:
+        0 0 8px rgba(0, 191, 255, 0.4);
+}
+
+.kde-style-navigation button:hover {
+
+    box-shadow: 0 0 15px #00BFFF;
+}
+
+.kde-style-navigation > span {
+
+    color: #F5D76E;
+
+    background: rgba(53, 8, 23, 0.85);
+
+    padding: 8px 12px;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   DESIGN DELIVERABLES
+========================================= */
+
+.kde-deliverables {
+
+    background: #350817;
+}
+
+.kde-deliverable-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+.kde-deliverable-card {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 30px;
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.35);
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.kde-deliverable-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 15px rgba(0, 191, 255, 0.25);
+}
+
+.kde-deliverable-top {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.kde-icon {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 60px;
+    height: 60px;
+
+    flex-shrink: 0;
+
+    color: #350817;
+
+    background: var(--kde-gold-gradient);
+
+    border: 1px solid #FFF1A3;
+
+    border-radius: 6px;
+}
+
+.kde-icon svg {
+
+    width: 32px;
+    height: 32px;
+}
+
+.kde-deliverable-card:hover .kde-icon {
+
+    color: #FFFFFF;
+
+    background: var(--kde-blue-gradient);
+
+    border-color: #67D6FF;
+
+    box-shadow: 0 0 10px #007BFF;
+}
+
+.kde-deliverable-top > span {
+
+    color: rgba(212, 175, 55, 0.7);
+
+    font-family: Georgia, serif;
+
+    font-size: 42px;
+}
+
+.kde-deliverable-card h3 {
+
+    font-size: 26px;
+
+    line-height: 1.25;
+
+    margin: 0 0 15px;
+}
+
+.kde-deliverable-card p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+
+    line-height: 1.85;
+
+    margin: 0;
+}
+
+.kde-card-line {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF
+    );
+
+    box-shadow:
+        0 0 10px #00BFFF;
+
+    transition: width 0.5s ease;
+}
+
+.kde-deliverable-card:hover .kde-card-line {
+
+    width: 100%;
+}
+
+/* =========================================
+   DESIGN PROCESS
+========================================= */
+
+.kde-process {
+
+    background:
+        linear-gradient(
+            rgba(212, 175, 55, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(212, 175, 55, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            135deg,
+            #350817,
+            #581C36,
+            #350817
+        );
+
+    background-size:
+        45px 45px,
+        45px 45px,
+        cover;
+}
+
+.kde-process-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+}
+
+.kde-process-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding-top: 22px;
+
+    border-top: 1px solid #D4AF37;
+
+    transition: border-color 0.3s ease;
+}
+
+.kde-process-card:hover {
+
+    border-color: #00BFFF;
+}
+
+.kde-process-number {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 70px;
+
+    line-height: 1;
+
+    margin-bottom: 25px;
+
+    transition: color 0.3s ease;
+}
+
+.kde-process-card:hover .kde-process-number {
+
+    color: #A5EEFF;
+}
+
+.kde-process-content {
+
+    flex: 1;
+
+    padding: 0 0 25px;
+}
+
+.kde-process-content > span {
+
+    display: block;
+
+    color: #D4AF37;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.kde-process-content h3 {
+
+    font-size: 27px;
+
+    line-height: 1.3;
+
+    margin: 0 0 15px;
+}
+
+.kde-process-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* =========================================
+   ARCHITECTURAL ENQUIRY
+========================================= */
+
+.kde-enquiry {
+
+    background: radial-gradient(
+        ellipse at 15% 20%,
+        #581C36,
+        #350817 80%
+    );
+
+    scroll-margin-top: 200px;
+}
+
+.kde-enquiry-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.85fr)
+        minmax(0, 1.15fr);
+
+    align-items: start;
+
+    gap: 60px;
+}
+
+.kde-enquiry-content {
+
+    min-width: 0;
+}
+
+.kde-enquiry-content > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+    line-height: 1.95;
+
+    margin: 0 0 30px;
+}
+
+.kde-enquiry-image {
+
+    position: relative;
+
+    height: 370px;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.5);
+
+    border-radius: 80px 0 0 0;
+
+    overflow: hidden;
+}
+
+.kde-enquiry-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.9s ease;
+}
+
+.kde-enquiry-image:hover img {
+
+    transform: scale(1.08);
+}
+
+.kde-enquiry-image > div {
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 50px 25px 25px;
+
+    background: linear-gradient(
+        0deg,
+        #350817,
+        rgba(53, 8, 23, 0.65),
+        transparent
+    );
+}
+
+.kde-enquiry-image > div > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.kde-enquiry-image h3 {
+
+    font-size: 32px;
+
+    margin: 12px 0 0;
+}
+
+.kde-direct-contact {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 13px;
+
+    margin-top: 30px;
+
+    padding: 25px 0;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-bottom: 1px solid
+        rgba(212, 175, 55, 0.3);
+}
+
+.kde-direct-contact > span {
+
+    color: #F5D76E;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.kde-direct-contact > a {
+
+    color: #E8EBEF;
+
+    font-size: 17px;
+}
+
+.kde-direct-contact > a:hover {
+
+    color: #A5EEFF;
+}
+
+/* =========================================
+   ENQUIRY FORM PANEL
+========================================= */
+
+.kde-form-panel {
+
+    position: relative;
+
+    min-width: 0;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        145deg,
+        #93415C,
+        #581C36 40%,
+        #350817
+    );
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.45);
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.25);
+
+    overflow: hidden;
+}
+
+.kde-form-panel::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #007BFF,
+        #D5F8FF,
+        #00BFFF,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow: 0 0 10px #00BFFF;
+
+    animation:
+        kdeMovingLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+.kde-form-panel > h3 {
+
+    font-size: clamp(28px, 3vw, 40px);
+
+    line-height: 1.2;
+
+    margin: 0 0 15px;
+}
+
+.kde-form-intro {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    margin: 0 0 28px;
+}
+
+/* FORM GRID */
+
+.kde-form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 22px 15px;
+}
+
+.kde-form-grid > .full {
+
+    grid-column: 1 / -1;
+}
+
+.kde-field {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    min-width: 0;
+}
+
+.kde-field label {
+
+    color: #E8EBEF;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+.kde-field input,
+.kde-field select,
+.kde-field textarea {
+
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    min-height: 50px;
+
+    padding: 14px 12px;
+
+    color: #FFFFFF;
+
+    background: rgba(53, 8, 23, 0.75);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-radius: 5px;
+
+    font-size: 13px;
+
+    outline: none;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.kde-field input::placeholder,
+.kde-field textarea::placeholder {
+
+    color: #C9AFBE;
+
+    opacity: 1;
+}
+
+.kde-field input:focus,
+.kde-field select:focus,
+.kde-field textarea:focus {
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 123, 255, 0.15),
+        0 0 10px rgba(0, 191, 255, 0.2);
+}
+
+.kde-field select {
+
+    color-scheme: dark;
+
+    cursor: pointer;
+}
+
+.kde-field select option {
+
+    color: #FFFFFF;
+
+    background: #350817;
+}
+
+.kde-field textarea {
+
+    min-height: 120px;
+
+    line-height: 1.8;
+
+    resize: vertical;
+}
+
+/* AUTOMATIC LAND AREA DISPLAY */
+
+.kde-area-display {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    min-width: 0;
+
+    padding: 18px;
+
+    background: linear-gradient(
+        145deg,
+        #06234F,
+        #06182F
+    );
+
+    border: 1px solid #67D6FF;
+
+    border-radius: 6px;
+
+    box-shadow:
+        0 0 10px rgba(0, 191, 255, 0.2);
+}
+
+.kde-area-display > div > span {
+
+    color: #A5EEFF;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+.kde-area-display > div > p {
+
+    color: #E8EBEF;
+
+    font-size: 11px;
+
+    margin: 7px 0 0;
+}
+
+.kde-area-display > strong {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(20px, 2.5vw, 30px);
+
+    overflow-wrap: anywhere;
+}
+
+.kde-submit {
+
+    width: 100%;
+
+    justify-content: space-between;
+
+    min-height: 55px;
+
+    margin-top: 28px;
+
+    text-align: left;
+}
+
+.kde-reset {
+
+    display: block;
+
+    margin: 18px auto 0;
+
+    padding: 8px 12px;
+
+    color: #F5D76E;
+
+    background: transparent;
+
+    border: none;
+
+    font-size: 12px;
+}
+
+.kde-reset:hover {
+
+    color: #A5EEFF;
+}
+
+.kde-form-note {
+
+    color: #D9C8D2;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    margin: 18px 0 0;
+}
+
+.kde-form-error {
+
+    color: #FFD5D5;
+
+    background: rgba(220, 38, 38, 0.15);
+
+    border: 1px solid
+        rgba(255, 120, 120, 0.45);
+
+    border-radius: 5px;
+
+    padding: 14px;
+
+    margin-top: 20px;
+
+    font-size: 13px;
+}
+
+/* =========================================
+   FAQ SECTION
+========================================= */
+
+.kde-faq {
+
+    background: linear-gradient(
+        135deg,
+        #581C36,
+        #350817
+    );
+}
+
+.kde-faq-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.8fr)
+        minmax(0, 1.2fr);
+
+    align-items: start;
+
+    gap: 60px;
+}
+
+.kde-faq-heading > p {
+
+    color: #F0E5EB;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin: 0 0 25px;
+}
+
+.kde-faq-list {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+.kde-faq-item {
+
+    min-width: 0;
+
+    background: rgba(53, 8, 23, 0.5);
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.3);
+
+    border-radius: 6px;
+
+    overflow: hidden;
+
+    transition:
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+.kde-faq-item.active {
+
+    background: linear-gradient(
+        145deg,
+        #581C36,
+        #350817
+    );
+
+    border-color: #67D6FF;
+
+    box-shadow:
+        0 0 10px rgba(0, 123, 255, 0.15);
+}
+
+.kde-faq-question {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    width: 100%;
+
+    padding: 20px;
+
+    color: #E8EBEF;
+
+    background: transparent;
+
+    border: none;
+
+    text-align: left;
+}
+
+.kde-faq-number {
+
+    color: #F5D76E;
+
+    font-family: Georgia, serif;
+
+    font-size: 21px;
+}
+
+.kde-question-text {
+
+    flex: 1;
+
+    min-width: 0;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    line-height: 1.7;
+}
+
+.kde-faq-toggle {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    color: #F5D76E;
+
+    border: 1px solid
+        rgba(212, 175, 55, 0.5);
+
+    border-radius: 50%;
+
+    font-size: 21px;
+}
+
+.kde-faq-item.active .kde-faq-toggle {
+
+    color: #FFFFFF;
+
+    background: var(--kde-blue-gradient);
+
+    border-color: #67D6FF;
+}
+
+/* FAQ SMOOTH EXPANSION */
+
+.kde-faq-answer {
+
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition:
+        grid-template-rows 0.35s ease,
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+}
+
+.kde-faq-answer > div {
+
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+.kde-faq-item.active .kde-faq-answer {
+
+    grid-template-rows: 1fr;
+
+    opacity: 1;
+
+    visibility: visible;
+}
+
+.kde-faq-answer p {
+
+    color: #F0E5EB;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    padding: 0 25px 22px 55px;
+
+    margin: 0;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.kde-final-cta {
+
+    position: relative;
+
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 450px;
+
+    padding: 90px 7%;
+
+    background: radial-gradient(
+        ellipse at center,
+        #93415C,
+        #581C36 40%,
+        #350817 85%
+    );
+
+    overflow: hidden;
+
+    border-top: 1px solid
+        rgba(212, 175, 55, 0.4);
+}
+
+.kde-final-content {
+
+    width: 100%;
+    max-width: 1000px;
+
+    text-align: center;
+}
+
+.kde-final-content .kde-label {
+
+    justify-content: center;
+}
+
+.kde-final-content h2 {
+
+    font-size: clamp(40px, 5.5vw, 80px);
+}
+
+.kde-final-content > p {
+
+    max-width: 650px;
+
+    color: #F0E5EB;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    margin: 0 auto 30px;
+}
+
+.kde-final-content .kde-buttons {
+
+    justify-content: center;
+}
+
+.kde-final-contact {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    color: #F5D76E;
+
+    font-size: 14px;
+
+    margin: 30px 0 20px;
+}
+
+.kde-final-contact a {
+
+    color: #F5D76E;
+}
+
+.kde-final-contact a:hover {
+
+    color: #A5EEFF;
+}
+
+.kde-final-location {
+
+    color: #E8EBEF;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.kde-page a:focus-visible,
+.kde-page button:focus-visible {
+
+    outline: 3px solid #A5EEFF;
+
+    outline-offset: 3px;
+}
+
+.kde-faq-question:focus-visible {
+
+    outline-offset: -4px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .kde-hero-grid {
+
+        gap: 35px;
+    }
+
+    .kde-hero-visual {
+
+        min-height: 430px;
+    }
+
+    .kde-intro-grid {
+
+        gap: 45px;
+    }
+
+    .kde-service-image {
+
+        height: 300px;
+    }
+
+    .kde-service-content {
+
+        padding: 28px;
+    }
+
+    .kde-studio-information {
+
+        padding: 28px;
+    }
+
+    .kde-deliverable-grid {
+
+        gap: 18px;
+    }
+
+    .kde-deliverable-card {
+
+        padding: 25px;
+    }
+
+    .kde-enquiry-grid {
+
+        gap: 35px;
+    }
+
+    .kde-form-panel {
+
+        padding: 28px;
+    }
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .kde-hero {
+
+        min-height: auto;
+
+        padding: 55px 5% 100px;
+    }
+
+    .kde-hero-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 40px;
+    }
+
+    .kde-hero-content {
+
+        max-width: 750px;
+    }
+
+    .kde-hero-visual {
+
+        width: 100%;
+        max-width: 800px;
+
+        min-height: 480px;
+    }
+
+    .kde-floating-plan {
+
+        max-width: 300px;
+    }
+
+    .kde-section {
+
+        padding: 75px 5%;
+    }
+
+    .kde-intro-grid,
+    .kde-section-heading,
+    .kde-enquiry-grid,
+    .kde-faq-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 30px;
+    }
+
+    .kde-intro-copy {
+
+        padding-left: 25px;
+    }
+
+    .kde-service-content
+    .kde-feature-list {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    .kde-studio-layout {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    .kde-studio-visual {
+
+        min-height: 450px;
+    }
+
+    .kde-studio-information {
+
+        padding: 35px;
+    }
+
+    .kde-style-tabs {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .kde-style-tab {
+
+        min-height: 170px;
+    }
+
+    .kde-deliverable-grid,
+    .kde-process-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .kde-enquiry-image {
+
+        height: 400px;
+    }
+
+    .kde-form-panel {
+
+        padding: 35px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .kde-hero {
+
+        padding: 40px 6% 100px;
+    }
+
+    .kde-hero::before {
+
+        inset: 15px;
+    }
+
+    .kde-breadcrumb {
+
+        font-size: 10px;
+
+        gap: 8px;
+
+        margin-bottom: 30px;
+    }
+
+    .kde-label {
+
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+
+        gap: 8px;
+
+        margin-bottom: 20px;
+    }
+
+    .kde-label > span {
+
+        width: 22px;
+    }
+
+    .kde-hero h1 {
+
+        font-size: clamp(40px, 10vw, 53px);
+
+        letter-spacing: -1px;
+
+        margin-bottom: 25px;
+    }
+
+    .kde-hero-content > p {
+
+        font-size: 14px;
+    }
+
+    .kde-buttons {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 14px;
+    }
+
+    .kde-primary-button,
+    .kde-outline-button {
+
+        font-size: 13px;
+
+        padding: 15px 18px;
+
+        gap: 15px;
+    }
+
+    .kde-buttons .kde-primary-button,
+    .kde-buttons .kde-outline-button {
+
+        width: 100%;
+
+        justify-content: space-between;
+    }
+
+    .kde-hero-tags {
+
+        gap: 8px;
+
+        margin-top: 25px;
+    }
+
+    .kde-hero-tags > span {
+
+        font-size: 8px;
+
+        padding: 8px 10px;
+    }
+
+    .kde-hero-visual {
+
+        min-height: 330px;
+    }
+
+    .kde-hero-image {
+
+        inset: 0 0 30px 20px;
+    }
+
+    .kde-floating-plan {
+
+        width: 55%;
+
+        padding: 10px;
+    }
+
+    .kde-floating-plan > span {
+
+        font-size: 7px;
+
+        letter-spacing: 0.5px;
+    }
+
+    .kde-visual-label {
+
+        right: 15px;
+        bottom: 18px;
+
+        max-width: 45%;
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+    }
+
+    .kde-image-corner {
+
+        width: 35px;
+        height: 35px;
+    }
+
+    .kde-hero-bottom {
+
+        left: 6%;
+        right: 6%;
+        bottom: 30px;
+
+        flex-direction: column;
+
+        gap: 8px;
+
+        font-size: 9px;
+
+        letter-spacing: 1px;
+    }
+
+    /* COMMON SECTIONS */
+
+    .kde-section {
+
+        padding: 60px 5%;
+    }
+
+    .kde-page h2 {
+
+        font-size: 34px;
+
+        letter-spacing: -0.5px;
+    }
+
+    .kde-center-heading {
+
+        margin-bottom: 30px;
+    }
+
+    .kde-section-heading {
+
+        gap: 20px;
+
+        margin-bottom: 30px;
+    }
+
+    .kde-intro-copy {
+
+        padding-left: 18px;
+    }
+
+    .kde-intro-copy .kde-intro-highlight {
+
+        font-size: 25px;
+    }
+
+    /* SERVICES */
+
+    .kde-service-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 22px;
+    }
+
+    .kde-service-image {
+
+        height: 260px;
+    }
+
+    .kde-service-content {
+
+        padding: 25px 20px;
+    }
+
+    .kde-service-content h3 {
+
+        font-size: 29px;
+    }
+
+    .kde-service-number {
+
+        font-size: 45px;
+    }
+
+    .kde-feature-list {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    /* DESIGN STUDIO */
+
+    .kde-view-switch {
+
+        width: 100%;
+
+        gap: 5px;
+
+        padding: 5px;
+    }
+
+    .kde-view-switch button {
+
+        flex: 1;
+
+        padding: 12px 8px;
+
+        font-size: 12px;
+
+        gap: 8px;
+    }
+
+    .kde-view-switch button > span {
+
+        font-size: 20px;
+    }
+
+    .kde-studio-toolbar {
+
+        padding: 14px 12px;
+
+        gap: 10px;
+    }
+
+    .kde-studio-toolbar > span {
+
+        font-size: 8px;
+
+        letter-spacing: 0.5px;
+    }
+
+    .kde-toolbar-dots {
+
+        gap: 4px;
+    }
+
+    .kde-toolbar-dots > span {
+
+        width: 7px;
+        height: 7px;
+    }
+
+    .kde-studio-visual {
+
+        min-height: 280px;
+    }
+
+    .kde-floorplan {
+
+        padding: 5px;
+    }
+
+    .kde-studio-information {
+
+        padding: 25px 20px;
+    }
+
+    .kde-studio-information h3 {
+
+        font-size: 30px;
+    }
+
+    .kde-view-watermark {
+
+        font-size: 140px;
+    }
+
+    /* ELEVATION STYLES */
+
+    .kde-style-tabs {
+
+        gap: 10px;
+    }
+
+    .kde-style-tab {
+
+        min-height: 120px;
+    }
+
+    .kde-style-tab > span {
+
+        font-size: 11px;
+
+        padding: 25px 8px 12px;
+    }
+
+    .kde-style-display {
+
+        min-height: 620px;
+
+        align-items: flex-end;
+
+        padding: 160px 22px 95px;
+    }
+
+    .kde-style-overlay {
+
+        background: linear-gradient(
+            180deg,
+            rgba(53, 8, 23, 0.15),
+            rgba(53, 8, 23, 0.6) 30%,
+            rgba(53, 8, 23, 0.97) 70%
+        );
+    }
+
+    .kde-style-content h3 {
+
+        font-size: 37px;
+    }
+
+    .kde-style-content > p {
+
+        font-size: 13px;
+    }
+
+    .kde-style-index {
+
+        top: 15px;
+        right: 15px;
+
+        padding: 8px 10px;
+
+        font-size: 9px;
+    }
+
+    .kde-style-navigation {
+
+        bottom: 20px;
+        right: 20px;
+
+        gap: 10px;
+    }
+
+    .kde-style-navigation button {
+
+        width: 40px;
+        height: 40px;
+    }
+
+    /* DELIVERABLES */
+
+    .kde-deliverable-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 18px;
+    }
+
+    .kde-deliverable-card {
+
+        padding: 25px;
+    }
+
+    .kde-deliverable-card h3 {
+
+        font-size: 25px;
+    }
+
+    .kde-icon {
+
+        width: 55px;
+        height: 55px;
+    }
+
+    .kde-icon svg {
+
+        width: 28px;
+        height: 28px;
+    }
+
+    /* WORKING PROCESS */
+
+    .kde-process-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 25px;
+    }
+
+    .kde-process-card {
+
+        display: grid;
+
+        grid-template-columns:
+            65px minmax(0, 1fr);
+
+        gap: 15px;
+    }
+
+    .kde-process-number {
+
+        font-size: 45px;
+
+        margin: 0;
+    }
+
+    .kde-process-content h3 {
+
+        font-size: 25px;
+    }
+
+    .kde-process-content > p {
+
+        font-size: 12px;
+    }
+
+    /* DESIGN ENQUIRY */
+
+    .kde-enquiry-image {
+
+        height: 300px;
+
+        border-radius: 60px 0 0 0;
+    }
+
+    .kde-enquiry-image h3 {
+
+        font-size: 27px;
+    }
+
+    .kde-form-panel {
+
+        padding: 25px 18px;
+    }
+
+    .kde-form-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .kde-field input,
+    .kde-field select,
+    .kde-field textarea {
+
+        font-size: 16px;
+    }
+
+    .kde-area-display {
+
+        padding: 18px 14px;
+    }
+
+    .kde-area-display > strong {
+
+        font-size: 28px;
+    }
+
+    /* FAQ */
+
+    .kde-faq-question {
+
+        gap: 12px;
+
+        padding: 16px 13px;
+    }
+
+    .kde-question-text {
+
+        font-size: 13px;
+    }
+
+    .kde-faq-number {
+
+        font-size: 18px;
+    }
+
+    .kde-faq-toggle {
+
+        width: 28px;
+        height: 28px;
+    }
+
+    .kde-faq-answer p {
+
+        padding: 0 18px 20px 42px;
+
+        font-size: 12px;
+    }
+
+    /* FINAL CTA */
+
+    .kde-final-cta {
+
+        min-height: 420px;
+
+        padding: 65px 5%;
+    }
+
+    .kde-final-content h2 {
+
+        font-size: 38px;
+    }
+
+    .kde-final-content > p {
+
+        font-size: 14px;
+    }
+
+    .kde-final-contact {
+
+        font-size: 12px;
+    }
+
+    .kde-final-location {
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .kde-hero h1 {
+
+        font-size: 36px;
+    }
+
+    .kde-page h2 {
+
+        font-size: 30px;
+    }
+
+    .kde-hero-visual {
+
+        min-height: 280px;
+    }
+
+    .kde-service-image {
+
+        height: 230px;
+    }
+
+    .kde-service-content {
+
+        padding: 22px 17px;
+    }
+
+    .kde-studio-visual {
+
+        min-height: 240px;
+    }
+
+    .kde-studio-information {
+
+        padding: 22px 17px;
+    }
+
+    .kde-style-display {
+
+        padding: 145px 18px 95px;
+    }
+
+    .kde-style-content h3 {
+
+        font-size: 32px;
+    }
+
+    .kde-form-panel {
+
+        padding: 22px 15px;
+    }
+
+    .kde-primary-button,
+    .kde-outline-button {
+
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kde-page *,
+    .kde-page *::before,
+    .kde-page *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+    .kde-primary-button:hover,
+    .kde-outline-button:hover,
+    .kde-service-card:hover,
+    .kde-deliverable-card:hover,
+    .kde-service-card:hover img,
+    .kde-style-tab:hover img,
+    .kde-enquiry-image:hover img {
+
+        transform: none;
+    }
+
+}
