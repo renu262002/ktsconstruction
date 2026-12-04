@@ -1,6 +1,6 @@
 /* =========================================
    KTS CONSTRUCTION - PREMIUM HERO CAROUSEL
-   BURGUNDY | GOLD | SILVER | GLOSSY BLUE
+   BURGUNDY | GOLD | SILVER | GLOSSY GOLD
 ========================================= */
 
 .kts-hero {
@@ -9,9 +9,9 @@
     --deep-burgundy: #350817;
     --gold: #D4AF37;
     --silver: #C0C0C0;
-    --blue: #007BFF;
-    --light-blue: #00BFFF;
-    --dark-blue: #06234F;
+    --light-gold: #FFF1A3;
+    --dark-gold: #98650B;
+    --glitter-gold: #FFD700;
     --white: #FFFFFF;
 
     --gold-gradient: linear-gradient(
@@ -34,14 +34,15 @@
         #FFFFFF 100%
     );
 
-    --blue-gradient: linear-gradient(
+    --gold-button-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 50%,
+        #C49A35 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
     );
 
     position: relative;
@@ -63,6 +64,7 @@
 .kts-hero *::after {
     box-sizing: border-box;
 }
+
 
 /* =========================================
    CAROUSEL SLIDES
@@ -92,6 +94,7 @@
     z-index: 1;
 }
 
+
 /* =========================================
    BURGUNDY GRADIENT OVERLAY
 ========================================= */
@@ -110,6 +113,7 @@
     );
 }
 
+
 /* ADDITIONAL ROYAL WINE LIGHT */
 
 .kts-hero-overlay::before {
@@ -125,6 +129,7 @@
 
     pointer-events: none;
 }
+
 
 /* DIAGONAL LIGHT REFLECTION */
 
@@ -163,8 +168,8 @@
         transform: translateX(25%);
         opacity: 1;
     }
-
 }
+
 
 /* =========================================
    HERO CONTENT
@@ -184,6 +189,7 @@
 
     color: var(--white);
 }
+
 
 /* =========================================
    METALLIC GOLD SUBTITLE
@@ -210,6 +216,7 @@
         0 2px 3px rgba(212, 175, 55, 0.3)
     );
 }
+
 
 /* =========================================
    METALLIC SILVER MAIN HEADING
@@ -244,8 +251,9 @@
         drop-shadow(0 5px 5px rgba(53, 8, 23, 0.8));
 }
 
+
 /* =========================================
-   BLUE GLOWING LINE UNDER HEADING
+   GOLDEN GLOWING LINE UNDER HEADING
 ========================================= */
 
 .kts-hero-content h1::after {
@@ -262,27 +270,32 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #004B9E,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #004B9E,
+        #98650B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #98650B,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 5px #00BFFF,
-        0 0 12px #007BFF,
-        0 0 25px rgba(0, 123, 255, 0.6);
+        0 0 5px #FFD700,
+        0 0 12px #D4AF37,
+        0 0 25px rgba(212, 175, 55, 0.6);
 
-    animation: ktsHeroBlueLight 4s linear infinite;
+    animation: ktsHeroGoldenLight 4s linear infinite;
 
     pointer-events: none;
 }
 
-@keyframes ktsHeroBlueLight {
+
+/* GOLDEN MOVING LIGHT ANIMATION */
+
+@keyframes ktsHeroGoldenLight {
 
     from {
         background-position: 200% 0;
@@ -291,8 +304,8 @@
     to {
         background-position: -200% 0;
     }
-
 }
+
 
 /* =========================================
    HERO DESCRIPTION
@@ -312,6 +325,7 @@
     text-shadow:
         0 2px 8px rgba(53, 8, 23, 0.5);
 }
+
 
 /* =========================================
    HERO BUTTONS
@@ -352,27 +366,31 @@
         border-color 0.4s ease;
 }
 
+
 /* =========================================
-   PRIMARY GLOSSY BLUE BUTTON
+   PRIMARY GLOSSY METALLIC GOLD BUTTON
 ========================================= */
 
 .kts-hero-primary {
-    background: var(--blue-gradient);
+    background: var(--gold-button-gradient);
 
-    border: 1px solid #67D6FF;
-    color: #FFFFFF;
+    border: 1px solid #FFF1A3;
 
-    text-shadow: 0 2px 3px #06234F;
+    color: #350817;
+
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 5px rgba(0, 191, 255, 0.9),
-        0 0 15px rgba(0, 123, 255, 0.5),
-        0 0 30px rgba(0, 123, 255, 0.2),
+        0 0 5px rgba(255, 215, 0, 0.9),
+        0 0 15px rgba(212, 175, 55, 0.5),
+        0 0 30px rgba(212, 175, 55, 0.2),
         inset 0 1px 2px rgba(255, 255, 255, 0.8),
-        inset 0 -2px 5px rgba(0, 191, 255, 0.7);
+        inset 0 -2px 5px rgba(255, 215, 0, 0.7);
 }
 
-/* GLASS REFLECTION */
+
+/* GOLDEN GLASS REFLECTION */
 
 .kts-hero-primary::before {
     content: "";
@@ -395,7 +413,8 @@
     pointer-events: none;
 }
 
-/* MOVING SHINING LIGHT */
+
+/* MOVING GOLDEN SHINING LIGHT */
 
 .kts-hero-primary::after {
     content: "";
@@ -431,22 +450,25 @@
     80%, 100% {
         left: 150%;
     }
-
 }
 
-.kts-hero-primary:hover {
-    color: #FFFFFF;
 
-    border-color: #C0F5FF;
+/* PRIMARY GOLD BUTTON HOVER */
+
+.kts-hero-primary:hover {
+    color: #350817;
+
+    border-color: #FFF8D6;
 
     transform: translateY(-4px);
 
     box-shadow:
-        0 0 10px #00BFFF,
-        0 0 25px rgba(0, 123, 255, 0.8),
-        0 0 45px rgba(0, 123, 255, 0.35),
+        0 0 10px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.8),
+        0 0 45px rgba(255, 215, 0, 0.35),
         inset 0 1px 3px rgba(255, 255, 255, 0.9);
 }
+
 
 /* =========================================
    SECONDARY METALLIC SILVER BUTTON
@@ -491,8 +513,9 @@
     transform: translate(3px, -3px);
 }
 
+
 /* =========================================
-   CAROUSEL ARROWS
+   GOLDEN CAROUSEL ARROWS
 ========================================= */
 
 .kts-hero-arrow {
@@ -515,14 +538,14 @@
 
     color: #FFFFFF;
 
-    border: 1px solid rgba(165, 238, 255, 0.6);
+    border: 1px solid rgba(255, 241, 163, 0.6);
     border-radius: 50%;
 
     font-size: 19px;
     cursor: pointer;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.2);
+        0 0 8px rgba(212, 175, 55, 0.2);
 
     transition:
         background 0.3s ease,
@@ -531,14 +554,14 @@
 }
 
 .kts-hero-arrow:hover {
-    background: var(--blue-gradient);
+    background: var(--gold-button-gradient);
 
-    color: #FFFFFF;
-    border-color: #67D6FF;
+    color: #350817;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 10px #00BFFF,
-        0 0 20px rgba(0, 123, 255, 0.6);
+        0 0 10px #FFD700,
+        0 0 20px rgba(212, 175, 55, 0.6);
 }
 
 .kts-prev {
@@ -548,6 +571,7 @@
 .kts-next {
     right: 25px;
 }
+
 
 /* =========================================
    CAROUSEL DOTS
@@ -584,22 +608,28 @@
     transition: all 0.4s ease;
 }
 
+
+/* ACTIVE GOLDEN CAROUSEL DOT */
+
 .kts-hero-dot.active {
     width: 38px;
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #A5EEFF,
-        #007BFF
+        #B8860B,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
+        #B8860B
     );
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 7px #00BFFF,
-        0 0 15px rgba(0, 123, 255, 0.7);
+        0 0 7px #FFD700,
+        0 0 15px rgba(212, 175, 55, 0.7);
 }
+
 
 /* =========================================
    SLIDE COUNTER
@@ -631,22 +661,26 @@
         0 0 10px rgba(212, 175, 55, 0.5);
 }
 
+
+/* GOLDEN SLIDE COUNTER LINE */
+
 .kts-count-line {
     width: 65px;
     height: 1px;
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #A5EEFF,
-        #007BFF
+        #B8860B,
+        #FFF1A3,
+        #D4AF37
     );
 
-    box-shadow: 0 0 8px #00BFFF;
+    box-shadow: 0 0 8px #FFD700;
 }
 
+
 /* =========================================
-   HERO BOTTOM GLOWING BORDER
+   HERO BOTTOM GOLDEN GLOWING BORDER
 ========================================= */
 
 .kts-hero::after {
@@ -661,25 +695,27 @@
 
     background: linear-gradient(
         90deg,
-        #06234F,
-        #007BFF,
-        #C0F5FF,
-        #00BFFF,
-        #007BFF,
-        #06234F
+        #80520A,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #80520A
     );
 
     background-size: 250% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 20px #007BFF;
+        0 0 8px #FFD700,
+        0 0 20px #D4AF37;
 
-    animation: ktsHeroBlueLight 5s linear infinite;
+    animation: ktsHeroGoldenLight 5s linear infinite;
 
     z-index: 6;
     pointer-events: none;
 }
+
 
 /* =========================================
    CONTENT ANIMATIONS
@@ -712,8 +748,8 @@
         opacity: 1;
         transform: translateY(0);
     }
-
 }
+
 
 /* =========================================
    KEYBOARD ACCESSIBILITY
@@ -721,9 +757,10 @@
 
 .kts-hero button:focus-visible,
 .kts-hero a:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: 4px;
 }
+
 
 /* =========================================
    TABLET RESPONSIVE
@@ -761,8 +798,8 @@
         letter-spacing: 3px;
         font-size: 13px;
     }
-
 }
+
 
 /* =========================================
    MOBILE RESPONSIVE
@@ -848,8 +885,8 @@
     .kts-hero-dots {
         bottom: 27px;
     }
-
 }
+
 
 /* =========================================
    REDUCED MOTION
@@ -861,6 +898,7 @@
     .kts-hero *::before,
     .kts-hero *::after,
     .kts-hero::after {
+
         animation: none !important;
         transition: none !important;
     }
@@ -868,5 +906,4 @@
     .kts-hero-buttons a:hover {
         transform: none;
     }
-
 }

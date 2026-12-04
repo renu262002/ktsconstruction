@@ -1,17 +1,72 @@
 /* ======================================
    KTS CONSTRUCTION COST CALCULATOR
+   BURGUNDY | SILVER | METALLIC GOLD
 ====================================== */
 
 .kts-calculation {
     --cream: #F7F0F4;
     --dark: #350817;
     --accent: #F5D76E;
+    --gold: #D4AF37;
+    --glow-gold: #FFD700;
+
+    --calc-gold: linear-gradient(
+        180deg,
+        #FFF6C2,
+        #D4AF37 45%,
+        #FFF1A3 65%,
+        #B38217
+    );
+
+    --calc-gold-button: linear-gradient(
+        180deg,
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 50%,
+        #C49A35 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
+    );
+
+    --calc-silver: linear-gradient(
+        180deg,
+        #FFFFFF,
+        #E8EBEF 30%,
+        #B8C1CD 48%,
+        #FFFFFF 60%,
+        #C0C0C0
+    );
+
+    --calc-glow:
+        0 0 8px rgba(255, 215, 0, 0.55),
+        0 0 20px rgba(212, 175, 55, 0.25);
+
+    position: relative;
+    isolation: isolate;
 
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
+
     padding: 100px 5%;
-    background: var(--cream);
+
+    color: #F7F0F4;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 15%,
+            #93415C55,
+            transparent 50%
+        ),
+        linear-gradient(
+            135deg,
+            #350817,
+            #581C36 30%,
+            #701C40 55%,
+            #350817
+        );
+
     font-family: "Poppins", sans-serif;
 }
 
@@ -21,12 +76,65 @@
     box-sizing: border-box;
 }
 
+
+/* ======================================
+   GOLDEN SECTION BOTTOM BORDER
+====================================== */
+
+.kts-calculation::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        transparent
+    );
+
+    background-size: 200% 100%;
+
+    box-shadow: var(--calc-glow);
+
+    animation: ktsCalcLight 6s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsCalcLight {
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+
+/* ======================================
+   MAIN CONTAINER
+====================================== */
+
 .kts-calc-container {
     max-width: 1250px;
     width: 100%;
     min-width: 0;
+
     margin: 0 auto;
 }
+
 
 /* ======================================
    SECTION HEADING
@@ -35,6 +143,7 @@
 .kts-calc-heading {
     text-align: center;
     max-width: 800px;
+
     margin: 0 auto 55px;
 }
 
@@ -42,40 +151,97 @@
     display: flex;
     align-items: center;
     justify-content: center;
+
     gap: 12px;
+
     font-size: 12px;
     font-weight: 600;
     letter-spacing: 3px;
+
     color: #F5D76E;
+
     margin-bottom: 20px;
 }
 
 .kts-calc-label span {
     width: 35px;
     height: 2px;
+
     flex-shrink: 0;
-    background: var(--accent);
+
+    background: var(--calc-gold);
 }
 
 .kts-calc-heading h2 {
-    color: var(--dark);
+    color: #E8EBEF;
+
+    font-family: Georgia, "Times New Roman", serif;
+
     font-size: clamp(32px, 4vw, 55px);
     font-weight: 600;
     line-height: 1.2;
     letter-spacing: -1.5px;
+
     margin: 0 0 20px;
 }
 
 .kts-calc-heading h2 span {
-    color: #F5D76E;
+    color: #E8EBEF;
+
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+/* METALLIC SILVER HEADING */
+
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+
+    .kts-calc-heading h2,
+    .kts-calc-heading h2 span {
+        background: var(--calc-silver);
+
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
+
+
+/* GOLDEN HEADING UNDERLINE */
+
+.kts-calc-heading h2::after {
+    content: "";
+
+    display: block;
+
+    width: min(75%, 460px);
+    height: 2px;
+
+    margin: 18px auto 0;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        transparent
+    );
+
+    box-shadow: var(--calc-glow);
 }
 
 .kts-calc-heading p {
     color: #EADDE5;
+
     font-size: 15px;
     line-height: 1.9;
+
     margin: 0;
 }
+
 
 /* ======================================
    MAIN CALCULATOR LAYOUT
@@ -83,34 +249,58 @@
 
 .kts-calc-layout {
     display: grid;
+
     grid-template-columns:
         minmax(0, 1.25fr)
         minmax(0, 0.85fr);
 
     align-items: start;
+
     gap: 30px;
+
     width: 100%;
     min-width: 0;
 }
 
+
 /* ======================================
-   LEFT SIDE FORM
+   LEFT SIDE CALCULATOR FORM
 ====================================== */
 
 .kts-calc-form {
-    background: #FFFFFF;
-    border: 1px solid #A86A85;
+    background: linear-gradient(
+        145deg,
+        #702941,
+        #581C36 42%,
+        #350817
+    );
+
+    border: 1px solid rgba(212, 175, 55, 0.5);
+
     padding: 35px;
+
     border-radius: 12px;
+
     min-width: 0;
-    box-shadow: 0 10px 35px
-        rgba(53, 8, 23, 0.3);
+
+    color: #F7F0F4;
+
+    box-shadow:
+        0 15px 40px rgba(53, 8, 23, 0.4),
+        var(--calc-glow);
 }
+
+
+/* ======================================
+   SECTION TITLES
+====================================== */
 
 .kts-calc-section-title {
     display: flex;
     align-items: center;
+
     gap: 14px;
+
     margin: 30px 0 20px;
 }
 
@@ -125,21 +315,34 @@
 
     width: 40px;
     height: 40px;
+
     flex-shrink: 0;
 
-    background: var(--dark);
-    color: var(--cream);
+    background: var(--calc-gold);
+    color: #350817;
+
+    border: 1px solid #FFF1A3;
     border-radius: 6px;
+
     font-size: 15px;
     font-weight: 600;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.67),
+        0 0 9px rgba(212, 175, 55, 0.27);
 }
 
 .kts-calc-section-title h3 {
-    color: var(--dark);
+    color: #E8EBEF;
+
+    font-family: Georgia, "Times New Roman", serif;
+
     font-size: 21px;
     font-weight: 600;
+
     margin: 0;
 }
+
 
 /* ======================================
    INPUT FIELDS
@@ -147,8 +350,10 @@
 
 .kts-calc-fields {
     display: grid;
+
     grid-template-columns:
         repeat(2, minmax(0, 1fr));
+
     gap: 20px;
 }
 
@@ -162,8 +367,11 @@
 
 .kts-calc-field label {
     display: block;
+
     margin-bottom: 10px;
-    color: var(--dark);
+
+    color: #F7F0F4;
+
     font-size: 13px;
     font-weight: 600;
 }
@@ -174,16 +382,20 @@
     min-width: 0;
 
     height: 52px;
+
     padding: 14px;
 
     border: 1px solid #A86A85;
     border-radius: 6px;
 
     background: #350817;
-    color: var(--dark);
+    color: #FFFFFF;
+
+    color-scheme: dark;
 
     font-size: 14px;
     font-family: inherit;
+
     outline: none;
 
     transition:
@@ -191,10 +403,19 @@
         box-shadow 0.3s ease;
 }
 
+.kts-calc-field input::placeholder {
+    color: #C8A9BC;
+}
+
+
+/* GOLDEN INPUT FOCUS */
+
 .kts-calc-field input:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px
-        rgba(0, 191, 255, 0.18);
+    border-color: #D4AF37;
+
+    box-shadow:
+        0 0 0 3px rgba(212, 175, 55, 0.18),
+        0 0 10px rgba(212, 175, 55, 0.15);
 }
 
 .kts-calc-input-wrapper {
@@ -207,13 +428,19 @@
 
 .kts-calc-input-wrapper > span {
     position: absolute;
+
     right: 14px;
     top: 50%;
+
     transform: translateY(-50%);
+
     color: #D9C5D2;
+
     font-size: 12px;
+
     pointer-events: none;
 }
+
 
 /* ======================================
    MEASUREMENT UNIT BUTTONS
@@ -221,6 +448,7 @@
 
 .kts-unit-buttons {
     display: grid;
+
     grid-template-columns:
         repeat(2, minmax(0, 1fr));
 
@@ -229,36 +457,58 @@
 
 .kts-unit-buttons button {
     background: #350817;
+
     border: 1px solid #A86A85;
-    color: var(--dark);
+
+    color: #FFFFFF;
+
     border-radius: 6px;
+
     padding: 14px 10px;
 
     font-size: 13px;
     font-weight: 500;
     font-family: inherit;
 
+    color-scheme: dark;
+
     cursor: pointer;
+
     transition: all 0.3s ease;
 }
 
+
+/* ACTIVE GOLDEN UNIT BUTTON */
+
 .kts-unit-buttons button.active {
-    background: var(--dark);
-    border-color: var(--dark);
-    color: var(--cream);
+    background: var(--calc-gold-button);
+
+    border: 1px solid #FFF1A3;
+
+    color: #350817;
+
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
+
+    box-shadow:
+        var(--calc-glow),
+        inset 0 1px 2px rgba(255, 255, 255, 0.67);
 }
 
 .kts-unit-buttons button:hover:not(.active) {
-    border-color: var(--accent);
+    border-color: #D4AF37;
     background: #581C36;
 }
 
 .kts-calc-help {
     color: #D9C5D2;
+
     font-size: 12px;
     line-height: 1.8;
+
     margin: 12px 0 20px;
 }
+
 
 /* ======================================
    CIVIL STRUCTURE PACKAGE
@@ -267,15 +517,21 @@
 .kts-civil-package {
     display: flex;
     align-items: center;
+
     gap: 15px;
 
-    background: var(--cream);
+    background: #451029;
+
     border: 1px solid #A86A85;
     border-radius: 8px;
 
     padding: 20px;
+
     margin: 25px 0 35px;
 }
+
+
+/* METALLIC GOLD CIVIL ICON */
 
 .kts-civil-icon {
     display: flex;
@@ -284,11 +540,19 @@
 
     width: 55px;
     height: 55px;
+
     flex-shrink: 0;
 
-    color: var(--dark);
-    background: var(--accent);
+    color: #350817;
+
+    background: var(--calc-gold);
+
+    border: 1px solid #FFF1A3;
     border-radius: 8px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.67),
+        0 0 9px rgba(212, 175, 55, 0.27);
 }
 
 .kts-civil-icon svg {
@@ -302,14 +566,18 @@
 }
 
 .kts-civil-content h4 {
-    color: var(--dark);
+    color: #F7F0F4;
+
     font-size: 15px;
+
     margin: 0 0 5px;
 }
 
 .kts-civil-content p {
     color: #EADDE5;
+
     font-size: 12px;
+
     margin: 0;
 }
 
@@ -317,20 +585,25 @@
     display: flex;
     flex-direction: column;
     align-items: flex-end;
+
     flex-shrink: 0;
+
     gap: 4px;
 }
 
 .kts-civil-price strong {
     color: #F5D76E;
+
     font-size: 25px;
     line-height: 1.2;
 }
 
 .kts-civil-price span {
     font-size: 11px;
+
     color: #EADDE5;
 }
+
 
 /* ======================================
    BASEMENT & ADD-ON SELECTION
@@ -340,64 +613,99 @@
 .kts-extra-options {
     display: flex;
     flex-direction: column;
+
     gap: 12px;
 }
 
 .kts-calc-option {
     display: flex;
     align-items: center;
+
     gap: 12px;
 
     padding: 16px 14px;
+
     border: 1px solid #A86A85;
     border-radius: 6px;
 
-    background: #FFFFFF;
+    background: #451029;
+
     cursor: pointer;
 
     transition: all 0.3s ease;
 }
 
+
+/* GOLDEN OPTION HOVER */
+
 .kts-calc-option:hover {
-    border-color: var(--accent);
+    border-color: #D4AF37;
+
     background: #581C36;
 }
 
+
+/* SELECTED GOLDEN OPTION */
+
 .kts-calc-option.selected {
-    border-color: var(--accent);
-    background: #163D70;
+    border-color: #D4AF37;
+
+    background: linear-gradient(
+        135deg,
+        #765619,
+        #49330C
+    );
+
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.27),
+        inset 0 1px 2px rgba(255, 241, 163, 0.1);
 }
 
 .kts-calc-option input {
     width: 18px;
     height: 18px;
+
     flex-shrink: 0;
+
     margin: 0;
-    accent-color: #F5D76E;
+
+    accent-color: #D4AF37;
+
     cursor: pointer;
 }
 
 .kts-option-name {
     flex: 1;
+
     min-width: 0;
+
     font-size: 13px;
     font-weight: 500;
-    color: var(--dark);
+
+    color: #F7F0F4;
+
     overflow-wrap: break-word;
 }
 
 .kts-calc-option strong {
     font-size: 12px;
     font-weight: 600;
+
     color: #F5D76E;
+
     text-align: right;
+
+    overflow-wrap: anywhere;
 }
 
 .kts-calc-error {
     color: #FFB4B4;
+
     font-size: 13px;
+
     margin: 20px 0 0;
 }
+
 
 /* ======================================
    RIGHT SIDE ESTIMATION SUMMARY
@@ -408,35 +716,58 @@
     top: 175px;
 
     min-width: 0;
+
     padding: 30px;
 
-    background: var(--dark);
-    color: var(--cream);
+    background: linear-gradient(
+        145deg,
+        #702941,
+        #581C36 42%,
+        #350817
+    );
+
+    color: #F7F0F4;
+
+    border: 1px solid rgba(212, 175, 55, 0.5);
     border-radius: 12px;
 
-    box-shadow: 0 15px 40px
-        rgba(53, 8, 23, 0.4);
+    box-shadow:
+        0 15px 40px rgba(53, 8, 23, 0.4),
+        var(--calc-glow);
 }
 
 .kts-summary-heading {
     display: flex;
     align-items: center;
+
     gap: 15px;
+
     margin-bottom: 25px;
 }
+
+
+/* METALLIC GOLD SUMMARY ICON */
 
 .kts-summary-icon {
     width: 50px;
     height: 50px;
+
     flex-shrink: 0;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    background: var(--accent);
-    color: var(--dark);
+    background: var(--calc-gold);
+
+    color: #350817;
+
+    border: 1px solid #FFF1A3;
     border-radius: 7px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.67),
+        0 0 9px rgba(212, 175, 55, 0.27);
 }
 
 .kts-summary-icon svg {
@@ -446,27 +777,39 @@
 
 .kts-summary-heading span {
     color: var(--accent);
+
     font-size: 10px;
     font-weight: 600;
     letter-spacing: 2px;
 }
 
 .kts-summary-heading h3 {
-    color: var(--cream);
+    color: #E8EBEF;
+
+    font-family: Georgia, "Times New Roman", serif;
+
     font-size: 22px;
     font-weight: 600;
+
     margin: 5px 0 0;
 }
 
 .kts-summary-project {
     padding: 12px;
+
     background: #581C36;
+
     border-radius: 5px;
+
     color: var(--cream);
+
     margin-bottom: 15px;
+
     font-size: 13px;
+
     overflow-wrap: anywhere;
 }
+
 
 /* ======================================
    COST BREAKDOWN
@@ -476,6 +819,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     gap: 12px;
 
     padding: 15px 0;
@@ -484,109 +828,221 @@
         rgba(243, 239, 230, 0.12);
 
     color: var(--cream);
+
     font-size: 13px;
 }
 
 .kts-summary-row > span {
     color: #EADDE5;
+
     min-width: 0;
 }
 
 .kts-summary-row strong {
     text-align: right;
+
     font-weight: 600;
+
     overflow-wrap: anywhere;
 }
 
 .kts-summary-row.addons {
     color: var(--accent);
+
     font-weight: 600;
 }
 
+.kts-summary-row.addons > span,
+.kts-summary-row.addons strong {
+    color: #F5D76E;
+}
+
+
 /* ======================================
-   TOTAL COST
+   GOLDEN TOTAL COST BOX
 ====================================== */
 
 .kts-calc-total {
-    background: #451029;
-    border-left: 4px solid var(--accent);
+    background: linear-gradient(
+        145deg,
+        #765619,
+        #49330C
+    );
+
+    border: 1px solid #D4AF37;
+
+    border-left: 4px solid #FFD700;
+
     border-radius: 5px;
 
     padding: 23px 20px;
+
     margin: 25px 0;
+
+    box-shadow: var(--calc-glow);
 }
 
 .kts-calc-total > span {
     color: #F0E5EB;
+
     font-size: 11px;
     letter-spacing: 2px;
     font-weight: 600;
 }
 
+
+/* METALLIC GOLD TOTAL AMOUNT */
+
 .kts-calc-total h2 {
-    color: var(--accent);
+    color: #FFF1A3;
+
     font-size: clamp(28px, 3vw, 44px);
     font-weight: 700;
     line-height: 1.3;
+
     margin: 12px 0 8px;
+
     overflow-wrap: anywhere;
+
     font-variant-numeric: tabular-nums;
+
+    text-shadow:
+        0 2px 5px #350817,
+        0 0 10px rgba(212, 175, 55, 0.3);
 }
 
 .kts-calc-total p {
     font-size: 12px;
+
     color: #EADDE5;
+
     margin: 0;
 }
 
+
 /* ======================================
-   WHATSAPP BUTTON
+   GLOSSY GOLDEN WHATSAPP BUTTON
 ====================================== */
 
 .kts-calc-whatsapp {
+    position: relative;
+
+    overflow: hidden;
+    isolation: isolate;
+
     display: flex;
     justify-content: center;
     align-items: center;
+
     gap: 12px;
 
     width: 100%;
+
     padding: 17px 15px;
 
-    border: 1px solid var(--accent);
+    border: 1px solid #FFF1A3;
     border-radius: 6px;
 
-    background: var(--accent);
-    color: var(--dark);
+    background: var(--calc-gold-button);
+
+    color: #350817;
 
     font-family: inherit;
     font-size: 14px;
     font-weight: 600;
 
     cursor: pointer;
+
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
+
+    box-shadow:
+        var(--calc-glow),
+        inset 0 1px 2px rgba(255, 255, 255, 0.67);
+
     transition: all 0.3s ease;
+}
+
+
+/* MOVING GOLDEN SHINE EFFECT */
+
+.kts-calc-whatsapp::after {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 40%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.4),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    animation: ktsCalcShine 4s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes ktsCalcShine {
+    0%, 40% {
+        left: -100%;
+    }
+
+    80%, 100% {
+        left: 150%;
+    }
 }
 
 .kts-calc-whatsapp svg {
     width: 22px;
     height: 22px;
+
     flex-shrink: 0;
 }
 
 .kts-calc-whatsapp > span {
     margin-left: auto;
+
     font-size: 20px;
 }
 
+
+/* GOLDEN WHATSAPP BUTTON HOVER */
+
 .kts-calc-whatsapp:hover:not(:disabled) {
-    background: var(--cream);
-    border-color: var(--cream);
+    background: var(--calc-gold-button);
+
+    color: #350817;
+
+    border-color: #FFF8D6;
+
     transform: translateY(-3px);
+
+    box-shadow:
+        0 0 10px #FFD700,
+        0 0 20px rgba(212, 175, 55, 0.65);
 }
 
 .kts-calc-whatsapp:disabled {
     opacity: 0.5;
+
     cursor: not-allowed;
+
+    box-shadow: none;
 }
+
+.kts-calc-whatsapp:disabled::after {
+    animation: none;
+}
+
 
 /* ======================================
    RESET BUTTON
@@ -594,27 +1050,33 @@
 
 .kts-calc-reset {
     width: 100%;
+
     padding: 14px;
+
     margin-top: 12px;
 
-    border: 1px solid #D9C5D2;
+    border: 1px solid #C0C0C0;
     border-radius: 6px;
 
     background: transparent;
-    color: var(--cream);
+
+    color: #F7F0F4;
 
     font-size: 13px;
     font-weight: 500;
     font-family: inherit;
 
     cursor: pointer;
+
     transition: all 0.3s ease;
 }
 
 .kts-calc-reset:hover {
-    background: var(--cream);
-    color: var(--dark);
+    background: #E8EBEF;
+
+    color: #350817;
 }
+
 
 /* ======================================
    CONTACT DETAILS
@@ -622,26 +1084,33 @@
 
 .kts-calc-contact {
     text-align: center;
+
     border-top: 1px solid #A86A85;
+
     margin-top: 25px;
+
     padding-top: 20px;
 }
 
 .kts-calc-contact p {
     color: #EADDE5;
+
     font-size: 12px;
     line-height: 1.8;
+
     margin: 5px 0;
 }
 
 .kts-calc-contact a {
     color: var(--cream);
+
     text-decoration: none;
 }
 
 .kts-calc-contact a:hover {
-    color: var(--accent);
+    color: #FFF1A3;
 }
+
 
 /* ======================================
    DISCLAIMER
@@ -649,29 +1118,42 @@
 
 .kts-calc-disclaimer {
     background: #451029;
+
     border-radius: 6px;
+
     padding: 15px;
+
     margin-top: 20px;
 }
 
 .kts-calc-disclaimer strong {
     color: var(--accent);
+
     font-size: 12px;
 }
 
 .kts-calc-disclaimer p {
     color: #EADDE5;
+
     font-size: 11px;
     line-height: 1.8;
+
     margin: 8px 0 0;
 }
+
+
+/* ======================================
+   KEYBOARD ACCESSIBILITY
+====================================== */
 
 .kts-calculation button:focus-visible,
 .kts-calculation a:focus-visible,
 .kts-calc-option input:focus-visible {
-    outline: 3px solid #F5D76E;
+    outline: 3px solid #FFF1A3;
+
     outline-offset: 3px;
 }
+
 
 /* ======================================
    TABLET RESPONSIVE
@@ -702,9 +1184,11 @@
 
     .kts-civil-package {
         padding: 15px;
+
         flex-wrap: wrap;
     }
 }
+
 
 /* ======================================
    MOBILE RESPONSIVE
@@ -722,6 +1206,7 @@
 
     .kts-calc-heading h2 {
         font-size: 34px;
+
         letter-spacing: -0.8px;
     }
 
@@ -731,6 +1216,7 @@
 
     .kts-calc-label {
         font-size: 10px;
+
         letter-spacing: 1.5px;
     }
 
@@ -740,6 +1226,7 @@
 
     .kts-calc-layout {
         grid-template-columns: minmax(0, 1fr);
+
         gap: 25px;
     }
 
@@ -749,6 +1236,7 @@
 
     .kts-calc-summary {
         position: static;
+
         padding: 24px;
     }
 
@@ -756,8 +1244,13 @@
         font-size: 19px;
     }
 
+    .kts-calc-field input {
+        font-size: 16px;
+    }
+
     .kts-calc-option {
         padding: 14px 10px;
+
         gap: 10px;
     }
 
@@ -795,124 +1288,23 @@
     }
 }
 
+
+/* ======================================
+   REDUCED MOTION
+====================================== */
+
 @media (prefers-reduced-motion: reduce) {
+
     .kts-calculation *,
     .kts-calculation *::before,
-    .kts-calculation *::after {
+    .kts-calculation *::after,
+    .kts-calculation::after,
+    .kts-calc-whatsapp::after {
         transition: none !important;
         animation: none !important;
     }
 
-    .kts-calc-whatsapp:hover {
+    .kts-calc-whatsapp:hover:not(:disabled) {
         transform: none;
     }
 }
-/* ======================================
-   FINAL BURGUNDY / METALLIC BLUE THEME
-====================================== */
-.kts-calculation {
-    --calc-blue: linear-gradient(180deg, #50CFFF 0%, #008CFF 12%, #004B9E 35%, #06234F 65%, #06234F 85%, #007BFF 100%);
-    --calc-silver: linear-gradient(180deg, #FFFFFF, #E8EBEF 30%, #B8C1CD 48%, #FFFFFF 60%, #C0C0C0);
-    --calc-gold: linear-gradient(180deg, #FFF6C2, #D4AF37 45%, #FFF1A3 65%, #B38217);
-    --calc-glow: 0 0 8px rgba(0,191,255,.55), 0 0 20px rgba(0,123,255,.25);
-    position: relative;
-    isolation: isolate;
-    color: #F7F0F4;
-    background: radial-gradient(ellipse at 15% 15%, #93415C55, transparent 50%), linear-gradient(135deg, #350817, #581C36 30%, #701C40 55%, #350817);
-}
-.kts-calculation::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background: linear-gradient(90deg, transparent, #007BFF, #D5F8FF, #00BFFF, transparent);
-    background-size: 200% 100%;
-    box-shadow: var(--calc-glow);
-    animation: ktsCalcLight 6s linear infinite;
-    pointer-events: none;
-}
-@keyframes ktsCalcLight { from { background-position: 200% 0; } to { background-position: -200% 0; } }
-.kts-calc-heading h2, .kts-calc-heading h2 span,
-.kts-calc-section-title h3, .kts-summary-heading h3 {
-    color: #E8EBEF;
-    font-family: Georgia, "Times New Roman", serif;
-}
-@supports ((background-clip: text) or (-webkit-background-clip: text)) {
-    .kts-calc-heading h2, .kts-calc-heading h2 span {
-        background: var(--calc-silver);
-        -webkit-background-clip: text;
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-    }
-}
-.kts-calc-heading h2::after {
-    content: "";
-    display: block;
-    width: min(75%, 460px);
-    height: 2px;
-    margin: 18px auto 0;
-    background: linear-gradient(90deg, transparent, #007BFF, #D5F8FF, #00BFFF, transparent);
-    box-shadow: var(--calc-glow);
-}
-.kts-calc-label span { background: var(--calc-gold); }
-.kts-calc-form, .kts-calc-summary {
-    background: linear-gradient(145deg, #702941, #581C36 42%, #350817);
-    border: 1px solid #67D6FF66;
-    box-shadow: 0 15px 40px #35081766, var(--calc-glow);
-    color: #F7F0F4;
-}
-.kts-calc-summary { top: 175px; }
-.kts-calc-section-title > span, .kts-civil-icon, .kts-summary-icon {
-    background: var(--calc-gold);
-    color: #350817;
-    border: 1px solid #FFF1A3;
-    box-shadow: inset 0 1px 2px #FFFFFFAA, 0 0 9px #D4AF3744;
-}
-.kts-calc-field label, .kts-option-name, .kts-civil-content h4 { color: #F7F0F4; }
-.kts-calc-field input, .kts-unit-buttons button {
-    background: #350817;
-    color: #FFFFFF;
-    color-scheme: dark;
-    border-color: #A86A85;
-}
-.kts-calc-field input::placeholder { color: #C8A9BC; }
-.kts-calc-field input:focus { border-color: #67D6FF; box-shadow: 0 0 0 3px #00BFFF30; }
-.kts-unit-buttons button.active, .kts-calc-whatsapp {
-    background: var(--calc-blue);
-    color: #FFFFFF;
-    border: 1px solid #67D6FF;
-    box-shadow: var(--calc-glow), inset 0 1px 2px #FFFFFFAA;
-    text-shadow: 0 2px 3px #06234F;
-}
-.kts-unit-buttons button:hover:not(.active) { background: #581C36; border-color: #67D6FF; }
-.kts-civil-package, .kts-calc-option { background: #451029; border-color: #A86A85; }
-.kts-calc-option:hover { background: #581C36; border-color: #67D6FF; }
-.kts-calc-option.selected { background: linear-gradient(135deg, #163D70, #06234F); border-color: #67D6FF; box-shadow: 0 0 8px #007BFF44; }
-.kts-calc-option input { accent-color: #007BFF; }
-.kts-calc-option strong { color: #F5D76E; overflow-wrap: anywhere; }
-.kts-summary-row.addons > span, .kts-summary-row.addons strong { color: #F5D76E; }
-.kts-calc-total { background: linear-gradient(145deg, #163D70, #06234F); border: 1px solid #67D6FF; border-left: 4px solid #00BFFF; box-shadow: var(--calc-glow); }
-.kts-calc-total h2 { color: #F5D76E; text-shadow: 0 2px 5px #06234F; }
-.kts-calc-whatsapp { position: relative; overflow: hidden; isolation: isolate; }
-.kts-calc-whatsapp::after {
-    content: "";
-    position: absolute;
-    top: -50%; left: -100%; width: 40%; height: 200%;
-    background: linear-gradient(90deg, transparent, #FFFFFF66, transparent);
-    transform: skewX(-25deg);
-    animation: ktsCalcShine 4s ease-in-out infinite;
-    pointer-events: none;
-}
-@keyframes ktsCalcShine { 0%,40% { left: -100%; } 80%,100% { left: 150%; } }
-.kts-calc-whatsapp:hover:not(:disabled) { background: var(--calc-blue); color: #FFFFFF; border-color: #D5F8FF; box-shadow: 0 0 20px #00BFFF88; }
-.kts-calc-whatsapp:disabled { box-shadow: none; }
-.kts-calc-whatsapp:disabled::after { animation: none; }
-.kts-calc-reset { border-color: #C0C0C0; color: #F7F0F4; }
-.kts-calc-reset:hover { background: #E8EBEF; color: #350817; }
-.kts-calc-contact a:hover { color: #A5EEFF; }
-.kts-calculation button:focus-visible, .kts-calculation a:focus-visible, .kts-calc-option input:focus-visible { outline-color: #A5EEFF; }
-@media (max-width: 1024px) { .kts-calc-summary { top: 140px; } }
-@media (max-width: 767px) { .kts-calc-summary { position: static; } .kts-calc-field input { font-size: 16px; } }
-@media (prefers-reduced-motion: reduce) { .kts-calculation::after, .kts-calc-whatsapp::after { animation: none !important; } .kts-calc-whatsapp:hover:not(:disabled) { transform: none; } }

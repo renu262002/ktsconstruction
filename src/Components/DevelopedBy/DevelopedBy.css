@@ -1,5 +1,6 @@
 /* =====================================
    KTS CONSTRUCTION - DEVELOPED BY
+   BURGUNDY | METALLIC GOLD
    CONTINUOUS SCROLLING ANIMATION
 ===================================== */
 
@@ -25,12 +26,12 @@
 
     font-family: "Poppins", sans-serif;
 
-    border-top: 1px solid #67D6FF;
-    border-bottom: 1px solid #67D6FF;
+    border-top: 1px solid #D4AF37;
+    border-bottom: 1px solid #D4AF37;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.4),
-        inset 0 0 15px rgba(0, 123, 255, 0.12);
+        0 0 8px rgba(255, 215, 0, 0.4),
+        inset 0 0 15px rgba(212, 175, 55, 0.12);
 }
 
 /* =====================================
@@ -146,33 +147,36 @@
 
 }
 
+/* GOLDEN BRAND HOVER EFFECT */
+
 .kts-developed-brand:hover {
 
     background: none;
 
-    color: #A5EEFF;
-    -webkit-text-fill-color: #A5EEFF;
+    color: #FFF1A3;
+    -webkit-text-fill-color: #FFF1A3;
 
     filter: drop-shadow(
-        0 0 8px #00BFFF
+        0 0 8px #FFD700
     );
 
 }
 
 /* =====================================
-   GLITTERING STAR EFFECT
+   GOLDEN GLITTERING STAR EFFECT
 ===================================== */
 
 .kts-developed-star {
     display: inline-block;
 
-    color: #D5F8FF;
+    color: #FFF8D6;
+
     font-size: 19px;
 
     text-shadow:
-        0 0 5px #00BFFF,
-        0 0 10px #007BFF,
-        0 0 18px #00BFFF;
+        0 0 5px #FFD700,
+        0 0 10px #D4AF37,
+        0 0 18px #FFD700;
 
     animation:
         ktsDevelopedSparkle 2s ease-in-out infinite;
@@ -193,7 +197,7 @@
 }
 
 /* =====================================
-   TOP AND BOTTOM GLOWING LIGHT
+   TOP AND BOTTOM GOLDEN GLOWING LIGHT
 ===================================== */
 
 .kts-developed-by::before,
@@ -209,19 +213,21 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px #007BFF;
+        0 0 8px #FFD700,
+        0 0 15px #D4AF37;
 
     animation:
         ktsDevelopedLight 5s linear infinite;
@@ -237,6 +243,8 @@
     bottom: 0;
 }
 
+/* GOLDEN MOVING LIGHT ANIMATION */
+
 @keyframes ktsDevelopedLight {
 
     from {
@@ -249,7 +257,9 @@
 
 }
 
-/* KEYBOARD ACCESSIBILITY */
+/* =====================================
+   KEYBOARD ACCESSIBILITY
+===================================== */
 
 .kts-developed-by:focus-within
 .kts-developed-track {
@@ -257,7 +267,7 @@
 }
 
 .kts-developed-brand:focus-visible {
-    outline: 2px solid #A5EEFF;
+    outline: 2px solid #FFF1A3;
     outline-offset: 4px;
 }
 
@@ -296,13 +306,16 @@
 
 }
 
-/* REDUCED MOTION */
+/* =====================================
+   REDUCED MOTION
+===================================== */
 
 @media (prefers-reduced-motion: reduce) {
 
     .kts-developed-by *,
     .kts-developed-by::before,
     .kts-developed-by::after {
+
         animation: none !important;
         transition: none !important;
     }

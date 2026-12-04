@@ -1,6 +1,6 @@
 /* =====================================
    KTS CONSTRUCTION - OUR WORKS
-   PREMIUM GLOSSY METALLIC THEME
+   BURGUNDY | SILVER | METALLIC GOLD
 ===================================== */
 
 .kts-works {
@@ -9,8 +9,9 @@
     --deep-burgundy: #350817;
     --gold: #D4AF37;
     --silver: #C0C0C0;
-    --blue: #007BFF;
-    --glow-blue: #00BFFF;
+    --glow-gold: #FFD700;
+    --light-gold: #FFF1A3;
+    --dark-gold: #98650B;
     --white: #FFFFFF;
 
     --gold-gradient: linear-gradient(
@@ -32,14 +33,15 @@
         #FFFFFF 100%
     );
 
-    --blue-gradient: linear-gradient(
+    --gold-button-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 50%,
+        #C49A35 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
     );
 
     position: relative;
@@ -68,7 +70,10 @@
     box-sizing: border-box;
 }
 
-/* BACKGROUND LIGHT EFFECT */
+
+/* =====================================
+   BACKGROUND GOLDEN LIGHT EFFECT
+===================================== */
 
 .kts-works::before {
     content: "";
@@ -83,7 +88,7 @@
         ),
         radial-gradient(
             ellipse at 90% 85%,
-            rgba(0, 123, 255, 0.08),
+            rgba(212, 175, 55, 0.08),
             transparent 45%
         );
 
@@ -91,7 +96,8 @@
     pointer-events: none;
 }
 
-/* SECTION BOTTOM LIGHT */
+
+/* SECTION BOTTOM GOLDEN LIGHT */
 
 .kts-works::after {
     content: "";
@@ -104,19 +110,21 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 20px rgba(0, 123, 255, 0.5);
+        0 0 8px #FFD700,
+        0 0 20px rgba(212, 175, 55, 0.5);
 
     animation: ktsWorksLight 6s linear infinite;
 
@@ -133,6 +141,7 @@
     }
 }
 
+
 /* =====================================
    MAIN CONTAINER
 ===================================== */
@@ -143,6 +152,7 @@
     min-width: 0;
     margin: 0 auto;
 }
+
 
 /* =====================================
    SECTION HEADING
@@ -160,6 +170,7 @@
     flex: 1;
     min-width: 0;
 }
+
 
 /* GOLD LABEL */
 
@@ -189,7 +200,10 @@
         0 0 8px rgba(212, 175, 55, 0.5);
 }
 
-/* METALLIC SILVER HEADING */
+
+/* =====================================
+   METALLIC SILVER HEADING
+===================================== */
 
 .kts-works-heading h2 {
     position: relative;
@@ -213,7 +227,7 @@
     color: #E8EBEF;
 
     filter: drop-shadow(
-        0 2px 4px rgba(0, 123, 255, 0.5)
+        0 2px 4px rgba(212, 175, 55, 0.5)
     );
 }
 
@@ -222,14 +236,17 @@
     .kts-works-heading h2,
     .kts-works-heading h2 span {
         background: var(--silver-gradient);
+
         -webkit-background-clip: text;
         background-clip: text;
         -webkit-text-fill-color: transparent;
     }
-
 }
 
-/* GLOWING BLUE HEADING LINE */
+
+/* =====================================
+   GLOWING GOLDEN HEADING LINE
+===================================== */
 
 .kts-works-heading h2::after {
     content: "";
@@ -243,18 +260,19 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 5px #00BFFF,
-        0 0 12px rgba(0, 123, 255, 0.6);
+        0 0 5px #FFD700,
+        0 0 12px rgba(212, 175, 55, 0.6);
 
     animation: ktsWorksLight 5s linear infinite;
 }
@@ -268,6 +286,7 @@
     line-height: 1.9;
     margin: 0;
 }
+
 
 /* =====================================
    CATEGORY FILTER BUTTONS
@@ -315,20 +334,27 @@
         transform 0.3s ease;
 }
 
-/* ACTIVE FILTER */
+
+/* ACTIVE GOLDEN FILTER */
 
 .kts-filter-button.active {
-    background: var(--blue-gradient);
-    color: #FFFFFF;
-    border-color: #67D6FF;
+    background: var(--gold-button-gradient);
+
+    color: #350817;
+
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.7),
-        0 0 18px rgba(0, 123, 255, 0.35),
+        0 0 8px rgba(255, 215, 0, 0.7),
+        0 0 18px rgba(212, 175, 55, 0.35),
         inset 0 1px 2px rgba(255, 255, 255, 0.7);
 
-    text-shadow: 0 2px 3px #06234F;
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
 }
+
+
+/* GOLDEN FILTER HOVER */
 
 .kts-filter-button:hover:not(.active) {
     background: linear-gradient(
@@ -337,14 +363,16 @@
         #581C36
     );
 
-    border-color: #67D6FF;
+    border-color: #D4AF37;
+
     color: #FFFFFF;
 
     transform: translateY(-2px);
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.3);
+        0 0 10px rgba(212, 175, 55, 0.3);
 }
+
 
 /* GLASS REFLECTION */
 
@@ -369,6 +397,7 @@
     pointer-events: none;
 }
 
+
 /* =====================================
    BENTO GRID PROJECT LAYOUT
 ===================================== */
@@ -386,6 +415,7 @@
     min-width: 0;
 }
 
+
 /* RESIDENTIAL LARGE CARD */
 
 .kts-work-card.large {
@@ -393,11 +423,13 @@
     grid-row: span 2;
 }
 
+
 /* REAL ESTATE WIDE CARD */
 
 .kts-work-card.wide {
     grid-column: 1 / -1;
 }
+
 
 /* FILTERED CATEGORY LAYOUT */
 
@@ -413,12 +445,14 @@
     grid-row: auto;
 }
 
+
 /* SINGLE PROJECT FULL WIDTH */
 
 .kts-works-grid.filtered
 .kts-work-card:only-child {
     grid-column: 1 / -1;
 }
+
 
 /* =====================================
    PROJECT CARD
@@ -439,14 +473,14 @@
     background: var(--deep-burgundy);
 
     border: 1px solid
-        rgba(103, 214, 255, 0.55);
+        rgba(212, 175, 55, 0.55);
 
     border-radius: 10px;
     text-decoration: none;
 
     box-shadow:
         0 10px 30px rgba(53, 8, 23, 0.4),
-        0 0 10px rgba(0, 123, 255, 0.15);
+        0 0 10px rgba(212, 175, 55, 0.15);
 
     animation: ktsWorkReveal 0.7s ease both;
     animation-delay: var(--delay, 0ms);
@@ -456,18 +490,20 @@
         border-color 0.4s ease;
 }
 
+
+/* GOLDEN PROJECT CARD HOVER */
+
 .kts-work-card:hover,
 .kts-work-card:focus-visible {
-    border-color: #A5EEFF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.7),
-        0 0 25px rgba(0, 123, 255, 0.4),
+        0 0 12px rgba(255, 215, 0, 0.7),
+        0 0 25px rgba(212, 175, 55, 0.4),
         0 15px 35px rgba(53, 8, 23, 0.5);
 }
 
 @keyframes ktsWorkReveal {
-
     from {
         opacity: 0;
         transform: translateY(25px);
@@ -477,8 +513,8 @@
         opacity: 1;
         transform: translateY(0);
     }
-
 }
+
 
 /* =====================================
    PROJECT CARD LIGHT REFLECTION
@@ -513,7 +549,10 @@
     left: 150%;
 }
 
-/* TOP BLUE LIGHT */
+
+/* =====================================
+   TOP GOLDEN LIGHT
+===================================== */
 
 .kts-work-card::after {
     content: "";
@@ -528,15 +567,17 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
         transparent
     );
 
     opacity: 0.65;
 
-    box-shadow: 0 0 7px #00BFFF;
+    box-shadow: 0 0 7px #FFD700;
 
     pointer-events: none;
     z-index: 3;
@@ -547,6 +588,7 @@
 .kts-work-card:hover::after {
     opacity: 1;
 }
+
 
 /* =====================================
    PROJECT IMAGE
@@ -574,11 +616,13 @@
     transform: scale(1.1);
 }
 
+
 /* COMMERCIAL PROJECT */
 
 .kts-work-card:nth-child(2):hover img {
     transform: scale(1.15) translateX(-3%);
 }
+
 
 /* INTERIOR PROJECT */
 
@@ -586,11 +630,13 @@
     transform: scale(1.15) translateY(-3%);
 }
 
+
 /* REAL ESTATE PROJECT */
 
 .kts-work-card:nth-child(4):hover img {
     transform: scale(1.08) translateX(2%);
 }
+
 
 /* =====================================
    BURGUNDY IMAGE OVERLAY
@@ -622,6 +668,7 @@
     );
 }
 
+
 /* =====================================
    GOLD PROJECT NUMBER
 ===================================== */
@@ -645,6 +692,7 @@
         0 2px 4px rgba(53, 8, 23, 0.9),
         0 0 10px rgba(212, 175, 55, 0.5);
 }
+
 
 /* =====================================
    PROJECT CONTENT
@@ -672,6 +720,7 @@
     min-width: 0;
 }
 
+
 /* PROJECT CATEGORY */
 
 .kts-work-category {
@@ -689,6 +738,7 @@
     text-shadow:
         0 0 8px rgba(212, 175, 55, 0.35);
 }
+
 
 /* METALLIC SILVER PROJECT TITLE */
 
@@ -713,11 +763,11 @@
 
     .kts-work-details h3 {
         background: var(--silver-gradient);
+
         -webkit-background-clip: text;
         background-clip: text;
         -webkit-text-fill-color: transparent;
     }
-
 }
 
 .kts-work-card.large h3 {
@@ -727,6 +777,7 @@
 .kts-work-card.wide h3 {
     font-size: clamp(25px, 3vw, 35px);
 }
+
 
 /* =====================================
    DESCRIPTION REVEAL
@@ -760,8 +811,9 @@
     transform: translateY(0);
 }
 
+
 /* =====================================
-   GLOSSY BLUE PROJECT ARROW
+   GLOSSY GOLDEN PROJECT ARROW
 ===================================== */
 
 .kts-work-arrow {
@@ -773,21 +825,22 @@
     height: 48px;
     flex-shrink: 0;
 
-    background: var(--blue-gradient);
+    background: var(--gold-button-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 50%;
 
-    color: #FFFFFF;
+    color: #350817;
     font-size: 23px;
 
-    text-shadow: 0 2px 3px #06234F;
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.65),
-        0 0 15px rgba(0, 123, 255, 0.3),
+        0 0 8px rgba(255, 215, 0, 0.65),
+        0 0 15px rgba(212, 175, 55, 0.3),
         inset 0 1px 2px rgba(255, 255, 255, 0.7),
-        inset 0 -2px 4px rgba(0, 191, 255, 0.5);
+        inset 0 -2px 4px rgba(255, 215, 0, 0.5);
 
     transition:
         transform 0.4s ease,
@@ -795,19 +848,24 @@
         border-color 0.4s ease;
 }
 
+
+/* GOLDEN ARROW HOVER */
+
 .kts-work-card:hover .kts-work-arrow,
 .kts-work-card:focus-visible .kts-work-arrow {
-    border-color: #D5F8FF;
+    border-color: #FFF8D6;
+
     transform: rotate(8deg);
 
     box-shadow:
-        0 0 12px #00BFFF,
-        0 0 25px rgba(0, 123, 255, 0.7),
+        0 0 12px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.7),
         inset 0 1px 3px rgba(255, 255, 255, 0.9);
 }
 
+
 /* =====================================
-   ANIMATED BLUE BOTTOM BORDER
+   ANIMATED GOLDEN BOTTOM BORDER
 ===================================== */
 
 .kts-work-line {
@@ -820,18 +878,20 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 18px #007BFF;
+        0 0 8px #FFD700,
+        0 0 18px #D4AF37;
 
     z-index: 5;
     pointer-events: none;
@@ -842,8 +902,10 @@
 .kts-work-card:hover .kts-work-line,
 .kts-work-card:focus-visible .kts-work-line {
     width: 100%;
+
     animation: ktsWorksLight 4s linear infinite;
 }
+
 
 /* =====================================
    BOTTOM CTA
@@ -873,8 +935,9 @@
     margin: 0;
 }
 
+
 /* =====================================
-   GLOSSY BLUE VIEW ALL PROJECTS
+   GLOSSY GOLD VIEW ALL PROJECTS BUTTON
 ===================================== */
 
 .kts-works-button {
@@ -891,30 +954,33 @@
     max-width: 100%;
     padding: 17px 28px;
 
-    background: var(--blue-gradient);
-    color: #FFFFFF;
+    background: var(--gold-button-gradient);
 
-    border: 1px solid #67D6FF;
+    color: #350817;
+
+    border: 1px solid #FFF1A3;
     border-radius: 8px;
 
     font-size: 14px;
     font-weight: 600;
     text-decoration: none;
 
-    text-shadow: 0 2px 3px #06234F;
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 5px rgba(0, 191, 255, 0.9),
-        0 0 15px rgba(0, 123, 255, 0.5),
-        0 0 25px rgba(0, 123, 255, 0.2),
+        0 0 5px rgba(255, 215, 0, 0.9),
+        0 0 15px rgba(212, 175, 55, 0.5),
+        0 0 25px rgba(212, 175, 55, 0.2),
         inset 0 1px 2px rgba(255, 255, 255, 0.8),
-        inset 0 -2px 4px rgba(0, 191, 255, 0.7);
+        inset 0 -2px 4px rgba(255, 215, 0, 0.7);
 
     transition:
         transform 0.4s ease,
         box-shadow 0.4s ease,
         border-color 0.4s ease;
 }
+
 
 /* BUTTON GLASS REFLECTION */
 
@@ -940,7 +1006,10 @@
     pointer-events: none;
 }
 
-/* MOVING SHINE EFFECT */
+
+/* =====================================
+   MOVING GOLDEN SHINE EFFECT
+===================================== */
 
 .kts-works-button::after {
     content: "";
@@ -969,7 +1038,6 @@
 }
 
 @keyframes ktsWorksButtonShine {
-
     0%, 40% {
         left: -100%;
     }
@@ -977,19 +1045,22 @@
     80%, 100% {
         left: 150%;
     }
-
 }
 
+
+/* GOLDEN BUTTON HOVER */
+
 .kts-works-button:hover {
-    color: #FFFFFF;
-    border-color: #D5F8FF;
+    color: #350817;
+
+    border-color: #FFF8D6;
 
     transform: translateY(-4px);
 
     box-shadow:
-        0 0 10px #00BFFF,
-        0 0 25px rgba(0, 123, 255, 0.8),
-        0 0 40px rgba(0, 123, 255, 0.35),
+        0 0 10px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.8),
+        0 0 40px rgba(255, 215, 0, 0.35),
         inset 0 1px 3px rgba(255, 255, 255, 0.9);
 }
 
@@ -1004,15 +1075,17 @@
     transform: translate(3px, -3px);
 }
 
+
 /* =====================================
    KEYBOARD ACCESSIBILITY
 ===================================== */
 
 .kts-works a:focus-visible,
 .kts-works button:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: 4px;
 }
+
 
 /* =====================================
    LAPTOP RESPONSIVE
@@ -1037,8 +1110,8 @@
         height: 42px;
         font-size: 21px;
     }
-
 }
+
 
 /* =====================================
    TABLET RESPONSIVE
@@ -1088,8 +1161,8 @@
     .kts-works-grid.filtered {
         grid-auto-rows: 380px;
     }
-
 }
+
 
 /* =====================================
    TOUCHSCREEN SUPPORT
@@ -1112,8 +1185,8 @@
     .kts-work-card::before {
         display: none;
     }
-
 }
+
 
 /* =====================================
    MOBILE RESPONSIVE
@@ -1221,8 +1294,8 @@
         justify-content: space-between;
         padding: 15px 22px;
     }
-
 }
+
 
 /* =====================================
    SMALL MOBILE RESPONSIVE
@@ -1259,8 +1332,8 @@
         padding: 15px 18px;
         gap: 15px;
     }
-
 }
+
 
 /* =====================================
    REDUCED MOTION
@@ -1285,5 +1358,4 @@
     .kts-works-button:hover span {
         transform: none;
     }
-
 }

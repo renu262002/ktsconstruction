@@ -1,6 +1,6 @@
 /* =========================================
    KTS CONSTRUCTION - FAQ & ENQUIRY
-   PREMIUM METALLIC THEME
+   BURGUNDY | SILVER | METALLIC GOLD
 ========================================= */
 
 .kts-faq {
@@ -9,8 +9,9 @@
     --deep-burgundy: #350817;
     --gold: #D4AF37;
     --silver: #C0C0C0;
-    --blue: #007BFF;
-    --glow-blue: #00BFFF;
+    --glow-gold: #FFD700;
+    --light-gold: #FFF1A3;
+    --dark-gold: #98650B;
     --white: #FFFFFF;
 
     --gold-gradient: linear-gradient(
@@ -32,14 +33,15 @@
         #FFFFFF 100%
     );
 
-    --blue-gradient: linear-gradient(
+    --gold-button-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 50%,
+        #C49A35 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
     );
 
     position: relative;
@@ -70,7 +72,9 @@
     box-sizing: border-box;
 }
 
-/* BACKGROUND LIGHT */
+/* =========================================
+   BACKGROUND GOLDEN LIGHT
+========================================= */
 
 .kts-faq::before {
     content: "";
@@ -85,7 +89,7 @@
         ),
         radial-gradient(
             ellipse at 90% 85%,
-            rgba(0, 123, 255, 0.08),
+            rgba(212, 175, 55, 0.08),
             transparent 45%
         );
 
@@ -93,11 +97,10 @@
     pointer-events: none;
 }
 
-/* BOTTOM GLOWING LIGHT */
+/* BOTTOM GOLDEN GLOWING LIGHT */
 
 .kts-faq::after {
     content: "";
-
     position: absolute;
     bottom: 0;
     left: 0;
@@ -108,19 +111,21 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 20px rgba(0, 123, 255, 0.5);
+        0 0 8px #FFD700,
+        0 0 20px rgba(212, 175, 55, 0.5);
 
     animation: ktsFaqLight 6s linear infinite;
 
@@ -128,7 +133,6 @@
 }
 
 @keyframes ktsFaqLight {
-
     from {
         background-position: 200% 0;
     }
@@ -136,7 +140,6 @@
     to {
         background-position: -200% 0;
     }
-
 }
 
 /* =========================================
@@ -160,7 +163,7 @@
     text-align: center;
 }
 
-/* GOLD LABEL */
+/* METALLIC GOLD LABEL */
 
 .kts-faq-label {
     display: flex;
@@ -193,7 +196,9 @@
         0 0 8px rgba(212, 175, 55, 0.5);
 }
 
-/* METALLIC SILVER HEADING */
+/* =========================================
+   METALLIC SILVER HEADING
+========================================= */
 
 .kts-faq-heading h2 {
     position: relative;
@@ -209,11 +214,13 @@
     margin: 0 0 40px;
 }
 
+/* SILVER HEADING WITH GOLDEN EDGE GLOW */
+
 .kts-faq-heading h2 span {
     color: #E8EBEF;
 
     filter: drop-shadow(
-        0 2px 4px rgba(0, 123, 255, 0.5)
+        0 2px 4px rgba(212, 175, 55, 0.5)
     );
 }
 
@@ -230,15 +237,14 @@
         background-clip: text;
         -webkit-text-fill-color: transparent;
     }
-
 }
 
-/* BLUE LIGHT UNDER HEADING */
+/* GOLDEN LIGHT UNDER HEADING */
 
 .kts-faq-heading h2::after {
     content: "";
-
     position: absolute;
+
     bottom: -16px;
     left: 50%;
 
@@ -250,19 +256,21 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 5px #00BFFF,
-        0 0 12px rgba(0, 123, 255, 0.6);
+        0 0 5px #FFD700,
+        0 0 12px rgba(212, 175, 55, 0.6);
 
     animation: ktsFaqLight 5s linear infinite;
 }
@@ -290,7 +298,6 @@
         minmax(0, 0.9fr);
 
     align-items: start;
-
     gap: 60px;
 }
 
@@ -372,11 +379,13 @@
         box-shadow 0.4s ease;
 }
 
+/* GOLDEN FAQ HOVER */
+
 .kts-faq-item:hover {
-    border-color: #67D6FF;
+    border-color: #D4AF37;
 }
 
-/* ACTIVE FAQ CARD */
+/* ACTIVE GOLDEN FAQ CARD */
 
 .kts-faq-item.active {
     background: linear-gradient(
@@ -386,15 +395,15 @@
         #350817
     );
 
-    border-color: #67D6FF;
+    border-color: #D4AF37;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.45),
-        0 0 22px rgba(0, 123, 255, 0.15),
+        0 0 10px rgba(255, 215, 0, 0.45),
+        0 0 22px rgba(212, 175, 55, 0.15),
         inset 0 1px 2px rgba(255, 255, 255, 0.15);
 }
 
-/* ACTIVE CARD TOP LIGHT */
+/* ACTIVE CARD TOP GOLDEN LIGHT */
 
 .kts-faq-item.active::before {
     content: "";
@@ -409,15 +418,17 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
         transparent
     );
 
     background-size: 200% 100%;
 
-    box-shadow: 0 0 8px #00BFFF;
+    box-shadow: 0 0 8px #FFD700;
 
     animation: ktsFaqLight 5s linear infinite;
 
@@ -477,12 +488,14 @@
     overflow-wrap: break-word;
 }
 
+/* ACTIVE QUESTION GOLDEN TEXT */
+
 .kts-faq-item.active .kts-faq-question-text {
-    color: #D5F8FF;
+    color: #FFF1A3;
 }
 
 /* =========================================
-   GLOSSY BLUE TOGGLE ICON
+   GLOSSY GOLDEN TOGGLE ICON
 ========================================= */
 
 .kts-faq-toggle {
@@ -517,18 +530,20 @@
         box-shadow 0.4s ease;
 }
 
+/* ACTIVE GOLDEN TOGGLE */
+
 .kts-faq-item.active .kts-faq-toggle {
-    background: var(--blue-gradient);
+    background: var(--gold-button-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     transform: rotate(180deg);
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px rgba(0, 123, 255, 0.5),
+        0 0 8px #FFD700,
+        0 0 15px rgba(212, 175, 55, 0.5),
         inset 0 1px 2px rgba(255, 255, 255, 0.7);
 }
 
@@ -593,15 +608,17 @@
     );
 
     border: 1px solid
-        rgba(103, 214, 255, 0.35);
+        rgba(212, 175, 55, 0.35);
 
-    border-left: 3px solid #00BFFF;
+    border-left: 3px solid #D4AF37;
 
     border-radius: 8px;
 
     box-shadow:
-        0 0 12px rgba(0, 123, 255, 0.15);
+        0 0 12px rgba(212, 175, 55, 0.15);
 }
+
+/* METALLIC GOLD CONTACT ICON */
 
 .kts-faq-contact-icon {
     width: 55px;
@@ -662,7 +679,7 @@
 }
 
 .kts-faq-contact a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
     text-decoration: underline;
 }
 
@@ -688,7 +705,7 @@
     color: #FFFFFF;
 
     border: 1px solid
-        rgba(103, 214, 255, 0.65);
+        rgba(212, 175, 55, 0.65);
 
     border-radius: 12px;
 
@@ -698,7 +715,7 @@
 
     box-shadow:
         0 15px 40px rgba(53, 8, 23, 0.5),
-        0 0 12px rgba(0, 191, 255, 0.3),
+        0 0 12px rgba(212, 175, 55, 0.3),
         inset 0 1px 2px rgba(255, 255, 255, 0.15);
 }
 
@@ -720,7 +737,7 @@
     pointer-events: none;
 }
 
-/* FORM TOP BLUE LIGHT */
+/* FORM TOP GOLDEN LIGHT */
 
 .kts-enquiry::after {
     content: "";
@@ -735,18 +752,20 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px #007BFF;
+        0 0 8px #FFD700,
+        0 0 15px #D4AF37;
 
     animation: ktsFaqLight 5s linear infinite;
 
@@ -903,22 +922,24 @@
     display: block;
 }
 
-/* GLOWING INPUT FOCUS */
+/* =========================================
+   GOLDEN GLOWING INPUT FOCUS
+========================================= */
 
 .kts-enquiry-field input:focus,
 .kts-enquiry-field select:focus,
 .kts-enquiry-field textarea:focus {
-    border-color: #67D6FF;
+    border-color: #D4AF37;
 
     background: #451029;
 
     box-shadow:
-        0 0 0 3px rgba(0, 191, 255, 0.12),
-        0 0 10px rgba(0, 123, 255, 0.25);
+        0 0 0 3px rgba(212, 175, 55, 0.12),
+        0 0 10px rgba(212, 175, 55, 0.25);
 }
 
 /* =========================================
-   GLOSSY BLUE SUBMIT BUTTON
+   GLOSSY GOLDEN SUBMIT BUTTON
 ========================================= */
 
 .kts-enquiry-submit {
@@ -937,11 +958,11 @@
     padding: 18px 22px;
     margin-top: 25px;
 
-    background: var(--blue-gradient);
+    background: var(--gold-button-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 8px;
 
     font-family: inherit;
@@ -950,13 +971,14 @@
 
     cursor: pointer;
 
-    text-shadow: 0 2px 3px #06234F;
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 5px rgba(0, 191, 255, 0.9),
-        0 0 15px rgba(0, 123, 255, 0.5),
+        0 0 5px rgba(255, 215, 0, 0.9),
+        0 0 15px rgba(212, 175, 55, 0.5),
         inset 0 1px 2px rgba(255, 255, 255, 0.8),
-        inset 0 -2px 4px rgba(0, 191, 255, 0.7);
+        inset 0 -2px 4px rgba(255, 215, 0, 0.7);
 
     transition:
         transform 0.4s ease,
@@ -989,7 +1011,7 @@
     pointer-events: none;
 }
 
-/* MOVING BUTTON SHINE */
+/* MOVING GOLDEN BUTTON SHINE */
 
 .kts-enquiry-submit::after {
     content: "";
@@ -1018,7 +1040,6 @@
 }
 
 @keyframes ktsFaqButtonShine {
-
     0%, 40% {
         left: -100%;
     }
@@ -1026,18 +1047,19 @@
     80%, 100% {
         left: 150%;
     }
-
 }
 
+/* GOLDEN SUBMIT BUTTON HOVER */
+
 .kts-enquiry-submit:hover {
-    border-color: #D5F8FF;
+    border-color: #FFF8D6;
 
     transform: translateY(-3px);
 
     box-shadow:
-        0 0 10px #00BFFF,
-        0 0 25px rgba(0, 123, 255, 0.8),
-        0 0 40px rgba(0, 123, 255, 0.25),
+        0 0 10px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.8),
+        0 0 40px rgba(255, 215, 0, 0.25),
         inset 0 1px 3px rgba(255, 255, 255, 0.9);
 }
 
@@ -1053,7 +1075,9 @@
     transform: translate(3px, -3px);
 }
 
-/* PRIVACY AND ERROR MESSAGE */
+/* =========================================
+   PRIVACY AND ERROR MESSAGE
+========================================= */
 
 .kts-enquiry-privacy {
     color: #EADDE5;
@@ -1083,16 +1107,18 @@
     margin-top: 15px;
 }
 
-/* ACCESSIBILITY */
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
 
 .kts-faq button:focus-visible,
 .kts-faq a:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: -3px;
 }
 
 .kts-enquiry button:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: 4px;
 }
 
@@ -1114,7 +1140,6 @@
         padding: 18px;
         gap: 12px;
     }
-
 }
 
 /* =========================================
@@ -1141,7 +1166,6 @@
     .kts-enquiry-header h3 {
         font-size: 34px;
     }
-
 }
 
 /* =========================================
@@ -1248,10 +1272,11 @@
         padding: 16px;
         font-size: 13px;
     }
-
 }
 
-/* SMALL MOBILE */
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
 
 @media (max-width: 380px) {
 
@@ -1271,7 +1296,6 @@
         gap: 10px;
         padding: 15px;
     }
-
 }
 
 /* =========================================
@@ -1285,6 +1309,7 @@
     .kts-faq *::after,
     .kts-faq::before,
     .kts-faq::after {
+
         transition: none !important;
         animation: none !important;
     }
@@ -1294,5 +1319,4 @@
     .kts-faq-item.active .kts-faq-toggle {
         transform: none;
     }
-
 }

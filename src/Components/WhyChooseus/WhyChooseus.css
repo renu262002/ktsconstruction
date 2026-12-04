@@ -1,6 +1,6 @@
 /* =========================================
    KTS CONSTRUCTION - WHY CHOOSE US
-   BURGUNDY | GOLD | SILVER | GLOSSY BLUE
+   BURGUNDY | SILVER | METALLIC GOLD
 ========================================= */
 
 .kts-why {
@@ -9,9 +9,9 @@
     --deep-burgundy: #350817;
     --gold: #D4AF37;
     --silver: #C0C0C0;
-    --blue: #007BFF;
-    --glow-blue: #00BFFF;
-    --dark-blue: #06234F;
+    --glow-gold: #FFD700;
+    --light-gold: #FFF1A3;
+    --dark-gold: #98650B;
     --white: #FFFFFF;
 
     --gold-gradient: linear-gradient(
@@ -34,14 +34,15 @@
         #FFFFFF 100%
     );
 
-    --blue-gradient: linear-gradient(
+    --gold-button-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 50%,
+        #C49A35 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
     );
 
     position: relative;
@@ -72,6 +73,7 @@
     box-sizing: border-box;
 }
 
+
 /* =========================================
    BACKGROUND LIGHT EFFECT
 ========================================= */
@@ -90,7 +92,7 @@
         ),
         radial-gradient(
             ellipse at 85% 80%,
-            rgba(0, 123, 255, 0.08),
+            rgba(212, 175, 55, 0.08),
             transparent 45%
         );
 
@@ -98,7 +100,10 @@
     pointer-events: none;
 }
 
-/* SECTION BOTTOM BLUE LIGHT */
+
+/* =========================================
+   SECTION BOTTOM GOLDEN LIGHT
+========================================= */
 
 .kts-why::after {
     content: "";
@@ -113,19 +118,21 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 20px rgba(0, 123, 255, 0.5);
+        0 0 8px #FFD700,
+        0 0 20px rgba(212, 175, 55, 0.5);
 
     animation: ktsWhyLight 6s linear infinite;
 
@@ -142,6 +149,7 @@
     }
 }
 
+
 /* =========================================
    MAIN CONTAINER
 ========================================= */
@@ -150,8 +158,10 @@
     width: 100%;
     max-width: 1500px;
     min-width: 0;
+
     margin: 0 auto;
 }
+
 
 /* =========================================
    SECTION HEADING
@@ -159,9 +169,12 @@
 
 .kts-why-heading {
     max-width: 850px;
+
     text-align: center;
+
     margin: 0 auto 55px;
 }
+
 
 /* GOLD SUBTITLE */
 
@@ -196,7 +209,10 @@
         0 0 8px rgba(212, 175, 55, 0.5);
 }
 
-/* METALLIC SILVER HEADING */
+
+/* =========================================
+   METALLIC SILVER HEADING
+========================================= */
 
 .kts-why-heading h2 {
     position: relative;
@@ -224,16 +240,19 @@
         drop-shadow(0 4px 4px rgba(53, 8, 23, 0.7));
 }
 
+
+/* SILVER HEADING WITH GOLDEN EDGE GLOW */
+
 .kts-why-heading h2 span {
     color: #FFFFFF;
 
     background: linear-gradient(
         180deg,
         #FFFFFF,
-        #D9E4F2,
+        #E8EBEF,
         #A5ACB5,
         #FFFFFF,
-        #C8D5E8
+        #D9DDE3
     );
 
     -webkit-background-clip: text;
@@ -241,11 +260,14 @@
     -webkit-text-fill-color: transparent;
 
     filter: drop-shadow(
-        0 2px 4px rgba(0, 123, 255, 0.5)
+        0 2px 4px rgba(212, 175, 55, 0.5)
     );
 }
 
-/* BLUE LIGHT UNDER HEADING */
+
+/* =========================================
+   GOLDEN LIGHT UNDER HEADING
+========================================= */
 
 .kts-why-heading h2::after {
     content: "";
@@ -263,19 +285,21 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 5px #00BFFF,
-        0 0 12px rgba(0, 123, 255, 0.6);
+        0 0 5px #FFD700,
+        0 0 12px rgba(212, 175, 55, 0.6);
 
     animation: ktsWhyLight 5s linear infinite;
 }
@@ -290,6 +314,7 @@
 
     margin: 0 auto;
 }
+
 
 /* =========================================
    MAIN LAYOUT
@@ -309,6 +334,7 @@
     min-width: 0;
 }
 
+
 /* =========================================
    LEFT SIDE IMAGE
 ========================================= */
@@ -319,7 +345,7 @@
     min-width: 0;
     min-height: 580px;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #D4AF37;
     border-radius: 10px;
 
     overflow: hidden;
@@ -328,8 +354,8 @@
     background: var(--deep-burgundy);
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.35),
-        0 0 25px rgba(0, 123, 255, 0.15),
+        0 0 10px rgba(212, 175, 55, 0.35),
+        0 0 25px rgba(212, 175, 55, 0.15),
         0 15px 40px rgba(53, 8, 23, 0.5);
 
     transition: box-shadow 0.4s ease;
@@ -355,11 +381,15 @@
     transform: scale(1.08);
 }
 
+
+/* GOLDEN IMAGE HOVER */
+
 .kts-why-image:hover {
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.7),
-        0 0 35px rgba(0, 123, 255, 0.35);
+        0 0 15px rgba(255, 215, 0, 0.7),
+        0 0 35px rgba(212, 175, 55, 0.35);
 }
+
 
 /* =========================================
    BURGUNDY IMAGE OVERLAY
@@ -379,6 +409,7 @@
 
     pointer-events: none;
 }
+
 
 /* =========================================
    IMAGE CONTENT
@@ -436,29 +467,31 @@
     margin: 0;
 }
 
+
 /* =========================================
-   GLOSSY BLUE IMAGE BORDER
+   GLOSSY GOLDEN IMAGE BORDER
 ========================================= */
 
 .kts-why-image-border {
     position: absolute;
     inset: 18px;
 
-    border: 1px solid rgba(103, 214, 255, 0.65);
+    border: 1px solid rgba(212, 175, 55, 0.65);
     border-radius: 6px;
 
     pointer-events: none;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.35),
-        inset 0 0 8px rgba(0, 123, 255, 0.12);
+        0 0 8px rgba(212, 175, 55, 0.35),
+        inset 0 0 8px rgba(212, 175, 55, 0.12);
 
     transition:
         border-color 0.4s ease,
         box-shadow 0.4s ease;
 }
 
-/* TOP LEFT CORNER LIGHT */
+
+/* TOP LEFT GOLDEN CORNER LIGHT */
 
 .kts-why-image-border::before {
     content: "";
@@ -470,17 +503,18 @@
     width: 70px;
     height: 70px;
 
-    border-top: 2px solid #D5F8FF;
-    border-left: 2px solid #D5F8FF;
+    border-top: 2px solid #FFF8D6;
+    border-left: 2px solid #FFF8D6;
 
     border-radius: 6px 0 0 0;
 
     filter: drop-shadow(
-        0 0 6px #00BFFF
+        0 0 6px #FFD700
     );
 }
 
-/* BOTTOM RIGHT CORNER LIGHT */
+
+/* BOTTOM RIGHT GOLDEN CORNER LIGHT */
 
 .kts-why-image-border::after {
     content: "";
@@ -492,23 +526,24 @@
     width: 70px;
     height: 70px;
 
-    border-bottom: 2px solid #D5F8FF;
-    border-right: 2px solid #D5F8FF;
+    border-bottom: 2px solid #FFF8D6;
+    border-right: 2px solid #FFF8D6;
 
     border-radius: 0 0 6px 0;
 
     filter: drop-shadow(
-        0 0 6px #00BFFF
+        0 0 6px #FFD700
     );
 }
 
 .kts-why-image:hover .kts-why-image-border {
-    border-color: #A5EEFF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px #00BFFF,
-        inset 0 0 10px rgba(0, 123, 255, 0.3);
+        0 0 12px #FFD700,
+        inset 0 0 10px rgba(212, 175, 55, 0.3);
 }
+
 
 /* =========================================
    RIGHT SIDE FEATURE GRID
@@ -524,6 +559,7 @@
 
     min-width: 0;
 }
+
 
 /* =========================================
    PREMIUM BURGUNDY GLASS CARDS
@@ -564,6 +600,7 @@
         box-shadow 0.4s ease;
 }
 
+
 /* GLASS TOP REFLECTION */
 
 .kts-why-card::before {
@@ -585,6 +622,7 @@
     pointer-events: none;
     z-index: -1;
 }
+
 
 /* MOVING CARD SHINE */
 
@@ -617,7 +655,10 @@
     left: 150%;
 }
 
-/* CARD HOVER */
+
+/* =========================================
+   GOLDEN CARD HOVER
+========================================= */
 
 .kts-why-card:hover {
     background: linear-gradient(
@@ -627,15 +668,16 @@
         #350817
     );
 
-    border-color: #67D6FF;
+    border-color: #D4AF37;
 
     transform: translateY(-6px);
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.65),
-        0 0 25px rgba(0, 123, 255, 0.3),
+        0 0 10px rgba(255, 215, 0, 0.65),
+        0 0 25px rgba(212, 175, 55, 0.3),
         0 15px 30px rgba(53, 8, 23, 0.4);
 }
+
 
 /* =========================================
    CARD TOP
@@ -650,6 +692,7 @@
 
     margin-bottom: 22px;
 }
+
 
 /* =========================================
    METALLIC GOLD ICON BOX
@@ -687,21 +730,25 @@
         box-shadow 0.4s ease;
 }
 
-/* GLOSSY BLUE ICON HOVER */
+
+/* =========================================
+   GLOSSY GOLDEN ICON HOVER
+========================================= */
 
 .kts-why-card:hover .kts-why-icon {
-    background: var(--blue-gradient);
+    background: var(--gold-button-gradient);
 
-    border-color: #67D6FF;
-    color: #FFFFFF;
+    border-color: #FFF8D6;
+
+    color: #350817;
 
     transform: rotate(-6deg);
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 18px rgba(0, 123, 255, 0.65),
+        0 0 8px #FFD700,
+        0 0 18px rgba(212, 175, 55, 0.65),
         inset 0 1px 3px rgba(255, 255, 255, 0.8),
-        inset 0 -2px 4px rgba(0, 191, 255, 0.6);
+        inset 0 -2px 4px rgba(255, 215, 0, 0.6);
 }
 
 .kts-why-icon svg {
@@ -711,6 +758,7 @@
 .kts-why-card:hover .kts-why-icon svg {
     transform: scale(1.12);
 }
+
 
 /* =========================================
    METALLIC CARD NUMBER
@@ -744,6 +792,7 @@
         0 0 6px rgba(212, 175, 55, 0.5)
     );
 }
+
 
 /* =========================================
    CARD CONTENT
@@ -784,8 +833,9 @@
     margin: 0;
 }
 
+
 /* =========================================
-   ANIMATED BLUE CARD BOTTOM BORDER
+   ANIMATED GOLDEN CARD BOTTOM BORDER
 ========================================= */
 
 .kts-why-card-line {
@@ -799,18 +849,20 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px #007BFF;
+        0 0 8px #FFD700,
+        0 0 15px #D4AF37;
 
     transition: width 0.5s ease;
 
@@ -820,6 +872,7 @@
 .kts-why-card:hover .kts-why-card-line {
     width: 100%;
 }
+
 
 /* =========================================
    BOTTOM HIGHLIGHTS
@@ -843,18 +896,21 @@
     );
 
     border: 1px solid
-        rgba(103, 214, 255, 0.35);
+        rgba(212, 175, 55, 0.35);
 
     border-radius: 10px;
 
     box-shadow:
-        0 0 12px rgba(0, 123, 255, 0.15),
+        0 0 12px rgba(212, 175, 55, 0.15),
         inset 0 1px 1px rgba(255, 255, 255, 0.1);
 
     overflow: hidden;
 }
 
-/* TOP LIGHT REFLECTION */
+
+/* =========================================
+   GOLDEN TOP LIGHT REFLECTION
+========================================= */
 
 .kts-why-highlights::before {
     content: "";
@@ -869,18 +925,21 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #B8860B,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
         transparent
     );
 
     background-size: 200% 100%;
 
-    box-shadow: 0 0 8px #00BFFF;
+    box-shadow: 0 0 8px #FFD700;
 
     animation: ktsWhyLight 5s linear infinite;
 }
+
 
 /* INDIVIDUAL HIGHLIGHT */
 
@@ -900,7 +959,10 @@
     border-right: none;
 }
 
-/* METALLIC GOLD NUMBERS */
+
+/* =========================================
+   METALLIC GOLD NUMBERS
+========================================= */
 
 .kts-why-highlight h3 {
     font-family: Georgia, "Times New Roman", serif;
@@ -948,6 +1010,7 @@
     overflow-wrap: break-word;
 }
 
+
 /* =========================================
    LAPTOP RESPONSIVE
 ========================================= */
@@ -975,6 +1038,7 @@
         right: 30px;
     }
 }
+
 
 /* =========================================
    TABLET RESPONSIVE
@@ -1009,6 +1073,7 @@
         font-size: 35px;
     }
 }
+
 
 /* =========================================
    MOBILE RESPONSIVE
@@ -1129,7 +1194,10 @@
     }
 }
 
-/* SMALL MOBILE */
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
 
 @media (max-width: 380px) {
 
@@ -1154,7 +1222,10 @@
     }
 }
 
-/* TOUCHSCREEN SUPPORT */
+
+/* =========================================
+   TOUCHSCREEN SUPPORT
+========================================= */
 
 @media (hover: none) {
 
@@ -1163,6 +1234,7 @@
         opacity: 0.65;
     }
 }
+
 
 /* =========================================
    REDUCED MOTION
@@ -1175,6 +1247,7 @@
     .kts-why *::after,
     .kts-why::before,
     .kts-why::after {
+
         transition: none !important;
         animation: none !important;
     }
@@ -1188,7 +1261,10 @@
     }
 }
 
-/* TEXT GRADIENT FALLBACK */
+
+/* =========================================
+   TEXT GRADIENT FALLBACK
+========================================= */
 
 @supports not (background-clip: text) {
 
@@ -1198,6 +1274,7 @@
     .kts-why-card h3,
     .kts-why-number,
     .kts-why-highlight h3 {
+
         background: none;
         -webkit-text-fill-color: currentColor;
     }

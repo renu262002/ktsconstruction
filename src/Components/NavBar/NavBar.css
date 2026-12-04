@@ -1113,3 +1113,548 @@
     }
 
 }
+/* ==========================================
+   KTS CONSTRUCTION
+   PREMIUM METALLIC GOLD THEME UPDATE
+========================================== */
+
+.kts-header {
+
+    --premium-gold: #D4AF37;
+    --light-gold: #FFF1A3;
+    --dark-gold: #98650B;
+
+    --gold-button-gradient: linear-gradient(
+        180deg,
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #B8860B 50%,
+        #80520A 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
+    );
+
+    box-shadow:
+        0 5px 25px rgba(53, 8, 23, 0.25),
+        0 2px 12px rgba(212, 175, 55, 0.25);
+}
+
+/* ==========================================
+   ANIMATED GOLDEN NAVBAR BORDER
+========================================== */
+
+.kts-header .kts-navbar {
+
+    border-bottom: 1px solid #D4AF37;
+}
+
+.kts-header .kts-navbar::after {
+
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #80520A,
+        #D4AF37,
+        #FFF1A3,
+        #FFFFFF,
+        #D4AF37,
+        #80520A
+    );
+
+    background-size: 250% 100%;
+
+    box-shadow:
+        0 0 6px #D4AF37,
+        0 0 15px rgba(212, 175, 55, 0.8);
+
+    animation: ktsNavbarLight 5s linear infinite;
+}
+
+/* ==========================================
+   GOLDEN NAVIGATION ACTIVE & HOVER
+========================================== */
+
+.kts-header .kts-nav-menu > li > a:hover,
+.kts-header .kts-nav-menu > li > a.active,
+.kts-header .kts-services-main-link:hover,
+.kts-header .kts-services-main-link.active {
+
+    color: #FFF1A3;
+
+    text-shadow:
+        0 0 8px rgba(212, 175, 55, 0.8),
+        0 0 16px rgba(255, 215, 0, 0.5);
+}
+
+/* GOLDEN UNDERLINE */
+
+.kts-header .kts-nav-menu > li > a::after,
+.kts-header .kts-services-main-link::after {
+
+    background: linear-gradient(
+        90deg,
+        #B8860B,
+        #FFF8D6,
+        #D4AF37
+    );
+
+    box-shadow:
+        0 0 7px #D4AF37,
+        0 0 14px #FFD700;
+}
+
+/* ==========================================
+   GOLDEN SERVICES DROPDOWN ARROW
+========================================== */
+
+.kts-header .kts-dropdown-arrow,
+.kts-header .kts-services-toggle .kts-dropdown-arrow {
+
+    color: #FFD700;
+}
+
+.kts-header .kts-dropdown-button:hover,
+.kts-header .kts-dropdown-button.selected,
+.kts-header .kts-services-toggle:hover
+.kts-dropdown-arrow {
+
+    color: #FFF1A3;
+
+    text-shadow:
+        0 0 10px #D4AF37;
+}
+
+/* ==========================================
+   GOLDEN DROPDOWN MENU
+========================================== */
+
+.kts-header .kts-dropdown-menu {
+
+    border-top-color: #D4AF37;
+
+    box-shadow:
+        0 15px 40px rgba(53, 8, 23, 0.4),
+        0 0 12px rgba(212, 175, 55, 0.25);
+}
+
+.kts-header .kts-dropdown-menu li a:hover,
+.kts-header .kts-dropdown-menu li a.active {
+
+    color: #350817;
+
+    background: var(--gold-button-gradient);
+
+    border-color: #FFF1A3;
+
+    box-shadow:
+        0 0 10px rgba(212, 175, 55, 0.5),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* ==========================================
+   PREMIUM GLOSSY GOLD GET A QUOTE BUTTON
+========================================== */
+
+.kts-header .kts-quote-btn,
+.kts-header .kts-nav-menu > li > a.kts-quote-btn {
+
+    background: var(--gold-button-gradient);
+
+    color: #350817;
+
+    font-weight: 700;
+
+    border: 1px solid #FFF1A3;
+
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
+
+    box-shadow:
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 15px rgba(212, 175, 55, 0.45),
+        inset 0 1px 3px rgba(255, 255, 255, 0.9),
+        inset 0 -1px 4px rgba(255, 215, 0, 0.7);
+}
+
+/* GOLD BUTTON HOVER */
+
+.kts-header .kts-quote-btn:hover,
+.kts-header .kts-nav-menu > li > a.kts-quote-btn:hover {
+
+    color: #350817;
+
+    border-color: #FFFFFF;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 10px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.8),
+        0 0 40px rgba(255, 215, 0, 0.3),
+        inset 0 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+/* GOLDEN MOVING BUTTON REFLECTION */
+
+.kts-header .kts-quote-btn::after {
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.85),
+        transparent
+    );
+
+    animation: ktsButtonShine 4s ease-in-out infinite;
+}
+
+/* ==========================================
+   KTS CONSTRUCTION MOVING BRAND TEXT
+========================================== */
+
+.kts-header .kts-topbar {
+
+    gap: 18px;
+}
+
+.kts-header .kts-topbar-contact,
+.kts-header .kts-topbar-location {
+
+    flex-shrink: 0;
+}
+
+.kts-header .kts-moving-brand-container {
+
+    position: relative;
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 5px 0;
+
+    overflow: hidden;
+
+    container-type: inline-size;
+}
+
+/* LARGE METALLIC GOLD TEXT */
+
+.kts-header .kts-moving-brand {
+
+    display: block;
+
+    width: max-content;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 25px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    line-height: 1.3;
+
+    white-space: nowrap;
+
+    color: #FFD700;
+
+    background: linear-gradient(
+        110deg,
+        #98650B 0%,
+        #D4AF37 15%,
+        #FFD700 30%,
+        #FFF1A3 40%,
+        #FFFFFF 50%,
+        #FFF1A3 60%,
+        #FFD700 70%,
+        #D4AF37 85%,
+        #98650B 100%
+    );
+
+    background-size: 300% 100%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow: none;
+
+    filter:
+        drop-shadow(0 0 3px rgba(255, 215, 0, 0.7))
+        drop-shadow(0 0 7px rgba(212, 175, 55, 0.4));
+
+    animation:
+        ktsGoldenBrandMove 5s ease-in-out infinite alternate,
+        ktsGoldenGlitter 2s linear infinite,
+        ktsGoldenGlow 2.5s ease-in-out infinite;
+}
+
+/* CONTINUOUS LEFT TO RIGHT MOVEMENT */
+
+@keyframes ktsGoldenBrandMove {
+
+    from {
+
+        transform: translateX(0);
+    }
+
+    to {
+
+        transform: translateX(
+            max(0px, calc(100cqw - 100%))
+        );
+    }
+}
+
+/* CONTINUOUS METALLIC GLITTER */
+
+@keyframes ktsGoldenGlitter {
+
+    0% {
+
+        background-position: 300% 50%;
+    }
+
+    100% {
+
+        background-position: 0% 50%;
+    }
+}
+
+/* GOLDEN GLOW PULSE */
+
+@keyframes ktsGoldenGlow {
+
+    0%, 100% {
+
+        filter:
+            drop-shadow(0 0 3px rgba(255, 215, 0, 0.6))
+            drop-shadow(0 0 7px rgba(212, 175, 55, 0.4));
+    }
+
+    50% {
+
+        filter:
+            drop-shadow(0 0 6px rgba(255, 215, 0, 0.9))
+            drop-shadow(0 0 12px rgba(255, 215, 0, 0.6))
+            drop-shadow(0 0 18px rgba(212, 175, 55, 0.3));
+    }
+}
+
+/* ==========================================
+   GOLDEN MOBILE HAMBURGER
+========================================== */
+
+.kts-header .kts-hamburger {
+
+    background: rgba(212, 175, 55, 0.08);
+
+    border-color: rgba(212, 175, 55, 0.5);
+}
+
+.kts-header .kts-hamburger span {
+
+    background: linear-gradient(
+        90deg,
+        #D4AF37,
+        #FFF1A3
+    );
+
+    box-shadow: 0 0 5px #D4AF37;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.kts-header a:focus-visible,
+.kts-header button:focus-visible {
+
+    outline-color: #FFF1A3;
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .kts-header .kts-moving-brand {
+
+        font-size: 21px;
+
+        letter-spacing: 2px;
+    }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .kts-header .kts-moving-brand {
+
+        font-size: 18px;
+
+        letter-spacing: 1.5px;
+    }
+
+    .kts-header .kts-nav-menu {
+
+        border-bottom-color: #D4AF37;
+
+        box-shadow:
+            0 15px 25px rgba(53, 8, 23, 0.4),
+            0 0 10px rgba(212, 175, 55, 0.2);
+    }
+
+    .kts-header .kts-dropdown-menu {
+
+        box-shadow: none;
+    }
+}
+
+/* KEEP TEXT FROM CLIPPING ON SMALL TABLETS */
+
+@media (min-width: 601px) and (max-width: 800px) {
+
+    .kts-header .kts-topbar {
+
+        flex-wrap: wrap;
+    }
+
+    .kts-header .kts-moving-brand-container {
+
+        order: 3;
+
+        flex: 0 0 100%;
+
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .kts-header .kts-topbar {
+
+        gap: 8px;
+    }
+
+    .kts-header .kts-moving-brand-container {
+
+        width: 100%;
+
+        flex: none;
+    }
+
+    .kts-header .kts-moving-brand {
+
+        font-size: 19px;
+
+        letter-spacing: 1.5px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .kts-header .kts-moving-brand {
+
+        font-size: 16px;
+
+        letter-spacing: 1px;
+    }
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kts-header .kts-moving-brand {
+
+        animation: none !important;
+
+        margin: 0 auto;
+
+        transform: none;
+
+        background-position: 50% 50%;
+    }
+}
+/* LOGO & GET A QUOTE SIZE UPDATE */
+.kts-header .kts-logo {
+    width: 190px;
+    height: 90px;
+    padding: 0;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.kts-header .kts-logo img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: contain;
+    transform: scale(1.55);
+    transition: transform 0.4s ease;
+}
+
+.kts-header .kts-logo:hover img {
+    transform: scale(1.60);
+}
+
+.kts-header .kts-nav-action .kts-quote-btn {
+    min-width: 185px;
+    min-height: 60px;
+    padding: 17px 30px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.kts-header .kts-quote-btn span {
+    font-size: 23px;
+}
+
+@media (max-width: 1200px) {
+    .kts-header .kts-logo {
+        width: 175px;
+        height: 80px;
+    }
+    .kts-header .kts-nav-action .kts-quote-btn {
+        min-width: 165px;
+        min-height: 55px;
+        padding: 15px 24px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .kts-header .kts-logo {
+        width: 165px;
+        height: 75px;
+    }
+}
+
+@media (max-width: 600px) {
+    .kts-header .kts-logo {
+        width: 145px;
+        height: 65px;
+    }
+    .kts-header .kts-logo img {
+        transform: scale(1.45);
+    }
+    .kts-header .kts-logo:hover img {
+        transform: scale(1.50);
+    }
+}

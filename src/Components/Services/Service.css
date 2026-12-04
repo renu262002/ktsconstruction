@@ -1,6 +1,6 @@
 /* =========================================
    KTS CONSTRUCTION - PREMIUM SERVICES
-   BURGUNDY | GOLD | SILVER | GLOSSY BLUE
+   BURGUNDY | SILVER | METALLIC GOLD
 ========================================= */
 
 .kts-services {
@@ -9,8 +9,9 @@
     --deep-burgundy: #350817;
     --gold: #D4AF37;
     --silver: #C0C0C0;
-    --blue: #007BFF;
-    --glow-blue: #00BFFF;
+    --glow-gold: #FFD700;
+    --light-gold: #FFF1A3;
+    --dark-gold: #98650B;
     --white: #FFFFFF;
 
     --gold-gradient: linear-gradient(
@@ -33,14 +34,15 @@
         #FFFFFF 100%
     );
 
-    --blue-gradient: linear-gradient(
+    --gold-button-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 50%,
+        #C49A35 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
     );
 
     position: relative;
@@ -71,6 +73,7 @@
     box-sizing: border-box;
 }
 
+
 /* =========================================
    BACKGROUND LIGHT REFLECTION
 ========================================= */
@@ -96,7 +99,10 @@
     pointer-events: none;
 }
 
-/* BOTTOM BLUE LIGHT */
+
+/* =========================================
+   BOTTOM GOLDEN LIGHT
+========================================= */
 
 .kts-services::after {
     content: "";
@@ -111,19 +117,21 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 20px rgba(0, 123, 255, 0.5);
+        0 0 8px #FFD700,
+        0 0 20px rgba(212, 175, 55, 0.5);
 
     animation: ktsServiceLight 6s linear infinite;
 
@@ -131,6 +139,7 @@
 }
 
 @keyframes ktsServiceLight {
+
     from {
         background-position: 200% 0;
     }
@@ -140,6 +149,7 @@
     }
 }
 
+
 /* =========================================
    MAIN CONTAINER
 ========================================= */
@@ -148,8 +158,10 @@
     width: 100%;
     max-width: 1500px;
     min-width: 0;
+
     margin: 0 auto;
 }
+
 
 /* =========================================
    SECTION HEADING
@@ -161,6 +173,7 @@
     justify-content: space-between;
 
     gap: 40px;
+
     margin-bottom: 50px;
 }
 
@@ -169,11 +182,13 @@
     min-width: 0;
 }
 
+
 /* METALLIC GOLD LABEL */
 
 .kts-services-label {
     display: flex;
     align-items: center;
+
     gap: 12px;
 
     color: #F5D76E;
@@ -200,7 +215,10 @@
         0 0 8px rgba(212, 175, 55, 0.5);
 }
 
-/* METALLIC SILVER HEADING */
+
+/* =========================================
+   METALLIC SILVER HEADING
+========================================= */
 
 .kts-services-heading h2 {
     position: relative;
@@ -209,6 +227,7 @@
     max-width: 100%;
 
     font-family: Georgia, "Times New Roman", serif;
+
     font-size: clamp(34px, 4vw, 60px);
     font-weight: 700;
     line-height: 1.15;
@@ -229,16 +248,19 @@
     margin: 0 0 20px;
 }
 
+
+/* SILVER HEADING WITH GOLDEN EDGE GLOW */
+
 .kts-services-heading h2 > span {
     color: #E8EBEF;
 
     background: linear-gradient(
         180deg,
         #FFFFFF,
-        #D9E4F2,
+        #E8EBEF,
         #A5ACB5,
         #FFFFFF,
-        #C8D5E8
+        #D9DDE3
     );
 
     -webkit-background-clip: text;
@@ -246,11 +268,12 @@
     -webkit-text-fill-color: transparent;
 
     filter: drop-shadow(
-        0 2px 4px rgba(0, 123, 255, 0.5)
+        0 2px 4px rgba(212, 175, 55, 0.5)
     );
 }
 
-/* BLUE LIGHT UNDER HEADING */
+
+/* GOLDEN LIGHT UNDER HEADING */
 
 .kts-services-heading h2::after {
     content: "";
@@ -264,18 +287,19 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 5px #00BFFF,
-        0 0 12px rgba(0, 123, 255, 0.6);
+        0 0 5px #FFD700,
+        0 0 12px rgba(212, 175, 55, 0.6);
 
     animation: ktsServiceLight 5s linear infinite;
 }
@@ -291,6 +315,7 @@
 
     margin: 0 0 5px;
 }
+
 
 /* =========================================
    EXPANDING SERVICE CARDS
@@ -319,7 +344,7 @@
     background: var(--deep-burgundy);
     color: var(--white);
 
-    border: 1px solid rgba(103, 214, 255, 0.45);
+    border: 1px solid rgba(212, 175, 55, 0.45);
     border-radius: 10px;
 
     text-decoration: none;
@@ -328,7 +353,7 @@
 
     box-shadow:
         0 10px 25px rgba(53, 8, 23, 0.4),
-        0 0 8px rgba(0, 123, 255, 0.12);
+        0 0 8px rgba(212, 175, 55, 0.12);
 
     transition:
         flex 0.65s cubic-bezier(0.22, 1, 0.36, 1),
@@ -336,17 +361,19 @@
         border-color 0.5s ease;
 }
 
+
 /* REAL ESTATE FEATURED CARD */
 
 .kts-service-card:first-child {
     flex: 1.3 1 0;
 
-    border-color: rgba(103, 214, 255, 0.75);
+    border-color: rgba(212, 175, 55, 0.75);
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.25),
+        0 0 12px rgba(212, 175, 55, 0.25),
         0 10px 25px rgba(53, 8, 23, 0.4);
 }
+
 
 /* =========================================
    FULL BACKGROUND IMAGE
@@ -370,6 +397,7 @@
         filter 0.6s ease;
 }
 
+
 /* =========================================
    BURGUNDY GRADIENT OVERLAY
 ========================================= */
@@ -391,6 +419,7 @@
 
     pointer-events: none;
 }
+
 
 /* =========================================
    GLASS LIGHT REFLECTION
@@ -425,7 +454,10 @@
     left: 150%;
 }
 
-/* TOP BLUE EDGE LIGHT */
+
+/* =========================================
+   TOP GOLDEN EDGE LIGHT
+========================================= */
 
 .kts-service-card::after {
     content: "";
@@ -440,16 +472,18 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
         transparent
     );
 
     opacity: 0.55;
 
     box-shadow:
-        0 0 7px #00BFFF;
+        0 0 7px #FFD700;
 
     transition: opacity 0.4s ease;
 
@@ -459,6 +493,7 @@
 .kts-service-card:hover::after {
     opacity: 1;
 }
+
 
 /* =========================================
    TOP NUMBER AND ARROW
@@ -479,6 +514,7 @@
     z-index: 3;
 }
 
+
 /* METALLIC GOLD NUMBER */
 
 .kts-service-number {
@@ -493,7 +529,10 @@
         0 0 10px rgba(212, 175, 55, 0.3);
 }
 
-/* GLOSSY BLUE CIRCULAR ARROW */
+
+/* =========================================
+   GLOSSY GOLDEN CIRCULAR ARROW
+========================================= */
 
 .kts-service-arrow {
     display: flex;
@@ -505,16 +544,17 @@
 
     flex-shrink: 0;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 50%;
 
-    background: var(--blue-gradient);
+    background: var(--gold-button-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
+
     font-size: 23px;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.5),
+        0 0 8px rgba(255, 215, 0, 0.5),
         inset 0 1px 2px rgba(255, 255, 255, 0.6);
 
     transition:
@@ -522,6 +562,7 @@
         box-shadow 0.4s ease,
         border-color 0.4s ease;
 }
+
 
 /* =========================================
    SERVICE CARD CONTENT
@@ -537,6 +578,7 @@
 
     z-index: 2;
 }
+
 
 /* GOLD CATEGORY LABEL */
 
@@ -554,6 +596,7 @@
     text-shadow:
         0 0 8px rgba(212, 175, 55, 0.3);
 }
+
 
 /* METALLIC SILVER TITLE */
 
@@ -582,12 +625,14 @@
     );
 }
 
+
 /* =========================================
    DESCRIPTION REVEAL ON HOVER
 ========================================= */
 
 .kts-service-details {
     display: grid;
+
     grid-template-rows: auto auto;
 
     max-height: 0;
@@ -611,7 +656,10 @@
     margin: 16px 0 18px;
 }
 
-/* EXPLORE SERVICE TEXT */
+
+/* =========================================
+   GOLDEN EXPLORE SERVICE TEXT
+========================================= */
 
 .kts-service-explore {
     display: flex;
@@ -619,13 +667,13 @@
 
     gap: 15px;
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 
     font-size: 13px;
     font-weight: 600;
 
     text-shadow:
-        0 0 8px rgba(0, 191, 255, 0.5);
+        0 0 8px rgba(212, 175, 55, 0.5);
 }
 
 .kts-service-explore > span {
@@ -638,8 +686,9 @@
     transform: translateX(6px);
 }
 
+
 /* =========================================
-   ANIMATED BLUE BOTTOM BORDER
+   ANIMATED GOLDEN BOTTOM BORDER
 ========================================= */
 
 .kts-service-line {
@@ -653,18 +702,20 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF
+        #B8860B,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
+        #B8860B
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px #007BFF;
+        0 0 8px #FFD700,
+        0 0 15px #D4AF37;
 
     z-index: 5;
 
@@ -672,6 +723,7 @@
 
     animation: ktsServiceLight 4s linear infinite;
 }
+
 
 /* =========================================
    DESKTOP EXPANDING ANIMATION
@@ -687,11 +739,11 @@
     .kts-services-grid .kts-service-card:focus-visible {
         flex: 1.9 1 0;
 
-        border-color: #67D6FF;
+        border-color: #FFF1A3;
 
         box-shadow:
-            0 0 10px rgba(0, 191, 255, 0.8),
-            0 0 25px rgba(0, 123, 255, 0.4),
+            0 0 10px rgba(255, 215, 0, 0.8),
+            0 0 25px rgba(212, 175, 55, 0.4),
             0 15px 35px rgba(53, 8, 23, 0.5);
     }
 
@@ -703,18 +755,19 @@
     }
 
     .kts-service-card:hover .kts-service-arrow {
-        border-color: #C0F5FF;
+        border-color: #FFF8D6;
 
         transform: rotate(8deg);
 
         box-shadow:
-            0 0 10px #00BFFF,
-            0 0 20px rgba(0, 123, 255, 0.7);
+            0 0 10px #FFD700,
+            0 0 20px rgba(212, 175, 55, 0.7);
     }
 
     .kts-service-card:hover .kts-service-line {
         width: 100%;
     }
+
 
     /* REAL ESTATE - ZOOM EFFECT */
 
@@ -722,17 +775,20 @@
         transform: scale(1.12);
     }
 
+
     /* RESIDENTIAL - RIGHT MOVEMENT */
 
     .kts-service-card:nth-child(2):hover .kts-service-bg {
         transform: scale(1.12) translateX(3%);
     }
 
+
     /* COMMERCIAL - UPWARD MOVEMENT */
 
     .kts-service-card:nth-child(3):hover .kts-service-bg {
         transform: scale(1.12) translateY(-3%);
     }
+
 
     /* INTERIOR - LEFT MOVEMENT */
 
@@ -741,12 +797,13 @@
     }
 }
 
+
 /* =========================================
    KEYBOARD ACCESSIBILITY
 ========================================= */
 
 .kts-service-card:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: 4px;
 }
 
@@ -759,6 +816,7 @@
 .kts-service-card:focus-visible .kts-service-line {
     width: 100%;
 }
+
 
 /* =========================================
    BOTTOM SECTION
@@ -785,8 +843,9 @@
     font-weight: 500;
 }
 
+
 /* =========================================
-   GLOSSY BLUE VIEW ALL BUTTON
+   GLOSSY GOLD VIEW ALL SERVICES BUTTON
 ========================================= */
 
 .kts-view-all-button {
@@ -803,31 +862,34 @@
     max-width: 100%;
     padding: 17px 28px;
 
-    background: var(--blue-gradient);
-    color: #FFFFFF;
+    background: var(--gold-button-gradient);
+
+    color: #350817;
 
     font-size: 14px;
     font-weight: 600;
 
     text-decoration: none;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 8px;
 
-    text-shadow: 0 2px 3px #06234F;
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 5px rgba(0, 191, 255, 0.9),
-        0 0 15px rgba(0, 123, 255, 0.5),
-        0 0 25px rgba(0, 123, 255, 0.2),
+        0 0 5px rgba(255, 215, 0, 0.9),
+        0 0 15px rgba(212, 175, 55, 0.5),
+        0 0 25px rgba(212, 175, 55, 0.2),
         inset 0 1px 2px rgba(255, 255, 255, 0.8),
-        inset 0 -2px 4px rgba(0, 191, 255, 0.7);
+        inset 0 -2px 4px rgba(255, 215, 0, 0.7);
 
     transition:
         transform 0.4s ease,
         box-shadow 0.4s ease,
         border-color 0.4s ease;
 }
+
 
 /* BUTTON GLASS REFLECTION */
 
@@ -854,7 +916,10 @@
     pointer-events: none;
 }
 
-/* BUTTON SHINE ANIMATION */
+
+/* =========================================
+   GOLDEN BUTTON SHINE ANIMATION
+========================================= */
 
 .kts-view-all-button::after {
     content: "";
@@ -891,20 +956,22 @@
     80%, 100% {
         left: 150%;
     }
-
 }
 
-.kts-view-all-button:hover {
-    color: #FFFFFF;
 
-    border-color: #C0F5FF;
+/* GOLDEN BUTTON HOVER */
+
+.kts-view-all-button:hover {
+    color: #350817;
+
+    border-color: #FFF8D6;
 
     transform: translateY(-4px);
 
     box-shadow:
-        0 0 10px #00BFFF,
-        0 0 25px rgba(0, 123, 255, 0.8),
-        0 0 40px rgba(0, 123, 255, 0.35),
+        0 0 10px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.8),
+        0 0 40px rgba(255, 215, 0, 0.35),
         inset 0 1px 3px rgba(255, 255, 255, 0.9);
 }
 
@@ -920,9 +987,10 @@
 }
 
 .kts-view-all-button:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: 4px;
 }
+
 
 /* =========================================
    TABLET RESPONSIVE
@@ -977,6 +1045,7 @@
     }
 }
 
+
 /* =========================================
    TOUCHSCREEN SUPPORT
 ========================================= */
@@ -992,8 +1061,8 @@
     .kts-service-line {
         width: 100%;
     }
-
 }
+
 
 /* =========================================
    MOBILE RESPONSIVE
@@ -1085,7 +1154,10 @@
     }
 }
 
-/* SMALL MOBILE */
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
 
 @media (max-width: 380px) {
 
@@ -1110,6 +1182,7 @@
         gap: 15px;
     }
 }
+
 
 /* =========================================
    REDUCED MOTION

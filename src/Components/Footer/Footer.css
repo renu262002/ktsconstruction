@@ -1,7 +1,5 @@
-/* =========================================
-   KTS CONSTRUCTION - FOOTER
-   PREMIUM METALLIC THEME
-========================================= */
+/* KTS CONSTRUCTION - FOOTER
+   BURGUNDY | SILVER | METALLIC GOLD */
 
 .kts-footer {
     --burgundy: #581C36;
@@ -9,8 +7,8 @@
     --deep-burgundy: #350817;
     --gold: #D4AF37;
     --silver: #C0C0C0;
-    --blue: #007BFF;
-    --glow-blue: #00BFFF;
+    --metallic-gold: #D4AF37;
+    --glow-gold: #FFD700;
     --white: #FFFFFF;
 
     --gold-gradient: linear-gradient(
@@ -32,19 +30,19 @@
         #FFFFFF 100%
     );
 
-    --blue-gradient: linear-gradient(
+    --gold-button-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 50%,
+        #C49A35 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
     );
 
     position: relative;
     isolation: isolate;
-
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
@@ -57,9 +55,7 @@
     );
 
     color: #E8EBEF;
-
     font-family: "Poppins", sans-serif;
-
     overflow: hidden;
 }
 
@@ -73,7 +69,6 @@
 
 .kts-footer::before {
     content: "";
-
     position: absolute;
     inset: 0;
 
@@ -85,7 +80,7 @@
         ),
         radial-gradient(
             ellipse at 90% 90%,
-            rgba(0, 123, 255, 0.07),
+            rgba(212, 175, 55, 0.07),
             transparent 45%
         );
 
@@ -93,14 +88,11 @@
     pointer-events: none;
 }
 
-/* =========================================
-   TOP CALL TO ACTION
-========================================= */
+/* TOP CALL TO ACTION */
 
 .kts-footer-cta {
     position: relative;
     isolation: isolate;
-
     padding: 50px 6%;
 
     background: linear-gradient(
@@ -112,19 +104,18 @@
         #350817 100%
     );
 
-    border-top: 1px solid #67D6FF;
-    border-bottom: 1px solid #67D6FF;
+    border-top: 1px solid #FFF1A3;
+    border-bottom: 1px solid #FFF1A3;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.3),
-        0 0 25px rgba(0, 123, 255, 0.15);
+        0 0 10px rgba(255, 215, 0, 0.3),
+        0 0 25px rgba(212, 175, 55, 0.15);
 }
 
 /* CTA GLASS REFLECTION */
 
 .kts-footer-cta::before {
     content: "";
-
     position: absolute;
     inset: 0;
 
@@ -139,64 +130,53 @@
     pointer-events: none;
 }
 
-/* CTA ANIMATED LIGHT BORDER */
+/* CTA ANIMATED GOLDEN BORDER */
 
 .kts-footer-cta::after {
     content: "";
-
     position: absolute;
-
     bottom: 0;
     left: 0;
-
     width: 100%;
     height: 2px;
 
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #00BFFF,
-        #D5F8FF,
-        #00BFFF,
-        #007BFF,
+        #D4AF37,
+        #FFD700,
+        #FFF8D6,
+        #FFD700,
+        #D4AF37,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px rgba(0, 123, 255, 0.7);
+        0 0 8px #FFD700,
+        0 0 15px rgba(212, 175, 55, 0.7);
 
-    animation: ktsFooterLight
-        6s linear infinite;
-
+    animation: ktsFooterLight 6s linear infinite;
     pointer-events: none;
 }
 
 @keyframes ktsFooterLight {
-
     from {
         background-position: 200% 0;
     }
-
     to {
         background-position: -200% 0;
     }
-
 }
 
 .kts-footer-cta-content {
     max-width: 1450px;
     width: 100%;
-
     margin: 0 auto;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     gap: 30px;
 }
 
@@ -208,13 +188,10 @@
 
 .kts-footer-small-heading {
     display: block;
-
     color: #F5D76E;
-
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
-
     margin-bottom: 15px;
 
     text-shadow:
@@ -225,14 +202,11 @@
 
 .kts-footer-cta h2 {
     color: #E8EBEF;
-
     font-family: Georgia, "Times New Roman", serif;
-
     font-size: clamp(30px, 3.5vw, 48px);
     font-weight: 700;
     letter-spacing: -1px;
     line-height: 1.2;
-
     margin: 0 0 15px;
 }
 
@@ -250,21 +224,16 @@
         background-clip: text;
         -webkit-text-fill-color: transparent;
     }
-
 }
 
 .kts-footer-cta p {
     color: #F0E5EB;
-
     font-size: 15px;
     line-height: 1.8;
-
     margin: 0;
 }
 
-/* =========================================
-   GLOSSY BLUE CTA BUTTON
-========================================= */
+/* GLOSSY GOLDEN CTA BUTTON */
 
 .kts-footer-cta-button {
     position: relative;
@@ -276,32 +245,29 @@
     justify-content: center;
 
     gap: 30px;
-
     max-width: 100%;
     padding: 18px 30px;
 
-    background: var(--blue-gradient);
-
-    color: #FFFFFF;
-
+    background: var(--gold-button-gradient);
+    color: #350817;
     text-decoration: none;
 
     font-size: 14px;
     font-weight: 600;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 8px;
-
     flex-shrink: 0;
 
-    text-shadow: 0 2px 3px #06234F;
+    text-shadow:
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 5px rgba(0, 191, 255, 0.9),
-        0 0 15px rgba(0, 123, 255, 0.5),
-        0 0 25px rgba(0, 123, 255, 0.2),
+        0 0 5px rgba(255, 215, 0, 0.9),
+        0 0 15px rgba(212, 175, 55, 0.5),
+        0 0 25px rgba(212, 175, 55, 0.2),
         inset 0 1px 2px rgba(255, 255, 255, 0.8),
-        inset 0 -2px 4px rgba(0, 191, 255, 0.7);
+        inset 0 -2px 4px rgba(255, 215, 0, 0.7);
 
     transition:
         transform 0.4s ease,
@@ -313,12 +279,9 @@
 
 .kts-footer-cta-button::before {
     content: "";
-
     position: absolute;
-
     top: 0;
     left: 0;
-
     width: 100%;
     height: 45%;
 
@@ -329,7 +292,6 @@
     );
 
     border-radius: 8px 8px 50% 50%;
-
     z-index: -1;
     pointer-events: none;
 }
@@ -338,12 +300,9 @@
 
 .kts-footer-cta-button::after {
     content: "";
-
     position: absolute;
-
     top: -50%;
     left: -100%;
-
     width: 40%;
     height: 200%;
 
@@ -355,15 +314,11 @@
     );
 
     transform: skewX(-25deg);
-
-    animation: ktsFooterButtonShine
-        4s ease-in-out infinite;
-
+    animation: ktsFooterButtonShine 4s ease-in-out infinite;
     pointer-events: none;
 }
 
 @keyframes ktsFooterButtonShine {
-
     0%, 40% {
         left: -100%;
     }
@@ -371,28 +326,23 @@
     80%, 100% {
         left: 150%;
     }
-
 }
 
 .kts-footer-cta-button:hover {
-    color: #FFFFFF;
-
-    border-color: #D5F8FF;
-
+    color: #350817;
+    border-color: #FFF8D6;
     transform: translateY(-4px);
 
     box-shadow:
-        0 0 10px #00BFFF,
-        0 0 25px rgba(0, 123, 255, 0.8),
-        0 0 40px rgba(0, 123, 255, 0.35),
+        0 0 10px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.8),
+        0 0 40px rgba(212, 175, 55, 0.35),
         inset 0 1px 3px rgba(255, 255, 255, 0.9);
 }
 
 .kts-footer-cta-button span {
     font-size: 22px;
-
     flex-shrink: 0;
-
     transition: transform 0.4s ease;
 }
 
@@ -400,16 +350,12 @@
     transform: translate(3px, -3px);
 }
 
-/* =========================================
-   MAIN FOOTER
-========================================= */
+/* MAIN FOOTER */
 
 .kts-footer-container {
     width: 100%;
     max-width: 1600px;
-
     margin: 0 auto;
-
     padding: 70px 6% 0;
 }
 
@@ -423,13 +369,10 @@
         minmax(0, 1fr);
 
     gap: 45px;
-
     padding-bottom: 55px;
 }
 
-/* =========================================
-   COMPANY LOGO
-========================================= */
+/* COMPANY LOGO */
 
 .kts-footer-company {
     min-width: 0;
@@ -459,15 +402,15 @@
 
     box-shadow:
         0 0 10px rgba(192, 192, 192, 0.2),
-        0 0 15px rgba(0, 123, 255, 0.15);
+        0 0 15px rgba(212, 175, 55, 0.15);
 
     transition: box-shadow 0.4s ease;
 }
 
 .kts-footer-logo:hover {
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.45),
-        0 0 25px rgba(0, 123, 255, 0.2);
+        0 0 12px rgba(255, 215, 0, 0.45),
+        0 0 25px rgba(212, 175, 55, 0.2);
 }
 
 .kts-footer-logo img {
@@ -478,10 +421,8 @@
 
 .kts-footer-company > p {
     color: #F0E5EB;
-
     font-size: 13px;
     line-height: 1.9;
-
     margin: 0 0 20px;
 }
 
@@ -489,21 +430,17 @@
 
 .kts-footer-tagline {
     color: #F5D76E;
-
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 2px;
     line-height: 1.8;
-
     margin-bottom: 25px;
 
     text-shadow:
         0 0 6px rgba(212, 175, 55, 0.25);
 }
 
-/* =========================================
-   WHATSAPP BUTTON
-========================================= */
+/* WHATSAPP BUTTON */
 
 .kts-footer-whatsapp {
     display: inline-flex;
@@ -511,9 +448,7 @@
     justify-content: center;
 
     gap: 10px;
-
     max-width: 100%;
-
     padding: 12px 18px;
 
     background: linear-gradient(
@@ -528,7 +463,6 @@
     border-radius: 7px;
 
     text-decoration: none;
-
     font-size: 12px;
     font-weight: 600;
 
@@ -543,28 +477,22 @@
 .kts-footer-whatsapp svg {
     width: 21px;
     height: 21px;
-
     flex-shrink: 0;
 }
 
 .kts-footer-whatsapp:hover {
-    background: var(--blue-gradient);
-
-    color: #FFFFFF;
-
-    border-color: #67D6FF;
-
+    background: var(--gold-button-gradient);
+    color: #350817;
+    border-color: #FFF1A3;
     transform: translateY(-3px);
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px rgba(0, 123, 255, 0.5),
+        0 0 8px #FFD700,
+        0 0 15px rgba(212, 175, 55, 0.5),
         inset 0 1px 2px rgba(255, 255, 255, 0.7);
 }
 
-/* =========================================
-   FOOTER COLUMN HEADINGS
-========================================= */
+/* FOOTER COLUMN HEADINGS */
 
 .kts-footer-column {
     min-width: 0;
@@ -573,16 +501,13 @@
 
 .kts-footer-column h3 {
     color: #E8EBEF;
-
     font-family: Georgia, "Times New Roman", serif;
-
     font-size: 23px;
     font-weight: 700;
-
     margin: 0 0 15px;
 }
 
-/* BLUE GLOWING HEADING LINE */
+/* GOLDEN GLOWING HEADING LINE */
 
 .kts-footer-line {
     width: 45px;
@@ -590,25 +515,22 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF
+        #D4AF37,
+        #FFF8D6,
+        #FFD700
     );
 
     box-shadow:
-        0 0 6px #00BFFF,
-        0 0 12px rgba(0, 123, 255, 0.5);
+        0 0 6px #FFD700,
+        0 0 12px rgba(212, 175, 55, 0.5);
 
     margin-bottom: 28px;
 }
 
-/* =========================================
-   FOOTER NAVIGATION LINKS
-========================================= */
+/* FOOTER NAVIGATION LINKS */
 
 .kts-footer-column ul {
     list-style: none;
-
     margin: 0;
     padding: 0;
 }
@@ -620,16 +542,13 @@
 .kts-footer-column li a {
     display: flex;
     align-items: flex-start;
-
     gap: 10px;
 
     color: #F0E5EB;
-
     text-decoration: none;
 
     font-size: 13px;
     line-height: 1.6;
-
     overflow-wrap: break-word;
 
     transition:
@@ -640,36 +559,31 @@
 
 .kts-footer-column li a > span {
     color: #F5D76E;
-
     font-size: 18px;
     line-height: 1.2;
-
     flex-shrink: 0;
 }
 
-.kts-footer-column li a:hover {
-    color: #A5EEFF;
+/* GOLDEN LINK HOVER */
 
+.kts-footer-column li a:hover {
+    color: #FFF1A3;
     transform: translateX(5px);
 
     text-shadow:
-        0 0 8px rgba(0, 191, 255, 0.5);
+        0 0 8px rgba(255, 215, 0, 0.5);
 }
 
 .kts-footer-column li a:hover > span {
-    color: #67D6FF;
+    color: #FFF1A3;
 }
 
-/* =========================================
-   CONTACT DETAILS
-========================================= */
+/* CONTACT DETAILS */
 
 .kts-footer-contact {
     display: flex;
     align-items: flex-start;
-
     gap: 13px;
-
     margin-bottom: 25px;
 }
 
@@ -686,11 +600,9 @@
 
     width: 42px;
     height: 42px;
-
     flex-shrink: 0;
 
     background: var(--gold-gradient);
-
     color: #350817;
 
     border: 1px solid #FFF1A3;
@@ -713,41 +625,31 @@
 }
 
 .kts-footer-contact:hover .kts-footer-icon {
-    background: var(--blue-gradient);
-
-    color: #FFFFFF;
-
-    border-color: #67D6FF;
-
+    background: var(--gold-button-gradient);
+    color: #350817;
+    border-color: #FFF1A3;
     transform: rotate(-5deg);
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px rgba(0, 123, 255, 0.5);
+        0 0 8px #FFD700,
+        0 0 15px rgba(212, 175, 55, 0.5);
 }
 
 .kts-footer-contact h4 {
     color: #E8EBEF;
-
     font-size: 14px;
     font-weight: 600;
-
     margin: 0 0 7px;
 }
 
 .kts-footer-contact a,
 .kts-footer-contact p {
     display: block;
-
     color: #F0E5EB;
-
     text-decoration: none;
-
     font-size: 13px;
     line-height: 1.8;
-
     margin: 0 0 3px;
-
     overflow-wrap: anywhere;
 }
 
@@ -755,9 +657,7 @@
     color: #F5D76E;
 }
 
-/* =========================================
-   CONSTRUCTION CALCULATOR LINK
-========================================= */
+/* CONSTRUCTION CALCULATOR LINK */
 
 .kts-footer-estimate {
     display: flex;
@@ -765,7 +665,6 @@
     justify-content: space-between;
 
     gap: 12px;
-
     padding: 15px;
 
     background: linear-gradient(
@@ -777,18 +676,15 @@
 
     color: #E8EBEF;
 
-    border: 1px solid
-        rgba(103, 214, 255, 0.45);
-
+    border: 1px solid rgba(212, 175, 55, 0.45);
     border-radius: 7px;
 
     text-decoration: none;
-
     font-size: 12px;
     line-height: 1.6;
 
     box-shadow:
-        0 0 8px rgba(0, 123, 255, 0.1),
+        0 0 8px rgba(212, 175, 55, 0.1),
         inset 0 1px 1px rgba(255, 255, 255, 0.15);
 
     transition:
@@ -798,30 +694,25 @@
 }
 
 .kts-footer-estimate span {
-    color: #A5EEFF;
-
+    color: #FFF1A3;
     font-size: 22px;
-
     flex-shrink: 0;
-
     transition: transform 0.3s ease;
 }
 
 .kts-footer-estimate:hover {
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.45),
-        0 0 20px rgba(0, 123, 255, 0.2);
+        0 0 10px rgba(255, 215, 0, 0.45),
+        0 0 20px rgba(212, 175, 55, 0.2);
 }
 
 .kts-footer-estimate:hover span {
     transform: translate(3px, -3px);
 }
 
-/* =========================================
-   COPYRIGHT SECTION
-========================================= */
+/* COPYRIGHT SECTION */
 
 .kts-footer-bottom {
     position: relative;
@@ -833,17 +724,15 @@
 
     gap: 20px;
 
-    border-top: 1px solid
-        rgba(212, 175, 55, 0.3);
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
 
     padding: 25px 0;
 }
 
-/* COPYRIGHT TOP LIGHT */
+/* COPYRIGHT TOP GOLDEN LIGHT */
 
 .kts-footer-bottom::before {
     content: "";
-
     position: absolute;
 
     top: -1px;
@@ -869,10 +758,8 @@
 
 .kts-footer-bottom p {
     color: #D9C8D2;
-
     font-size: 12px;
     line-height: 1.8;
-
     margin: 0;
 }
 
@@ -882,21 +769,17 @@
 
 .kts-footer-bottom a {
     color: #F5D76E;
-
     font-weight: 600;
     text-decoration: none;
-
     transition: color 0.3s ease;
 }
 
 .kts-footer-bottom a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
     text-decoration: underline;
 }
 
-/* =========================================
-   GLOSSY BLUE BACK TO TOP BUTTON
-========================================= */
+/* GLOSSY GOLDEN BACK TO TOP BUTTON */
 
 .kts-back-top {
     display: flex;
@@ -905,23 +788,20 @@
 
     width: 44px;
     height: 44px;
-
     flex-shrink: 0;
 
-    background: var(--blue-gradient);
+    background: var(--gold-button-gradient);
+    color: #350817;
 
-    color: #FFFFFF;
-
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 8px;
 
     font-size: 24px;
-
     cursor: pointer;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.7),
-        0 0 15px rgba(0, 123, 255, 0.35),
+        0 0 8px rgba(255, 215, 0, 0.7),
+        0 0 15px rgba(212, 175, 55, 0.35),
         inset 0 1px 2px rgba(255, 255, 255, 0.7);
 
     transition:
@@ -931,28 +811,24 @@
 }
 
 .kts-back-top:hover {
-    color: #FFFFFF;
-
-    border-color: #D5F8FF;
-
+    color: #350817;
+    border-color: #FFF8D6;
     transform: translateY(-4px);
 
     box-shadow:
-        0 0 12px #00BFFF,
-        0 0 25px rgba(0, 123, 255, 0.7);
+        0 0 12px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.7);
 }
 
-/* ACCESSIBILITY */
+/* KEYBOARD ACCESSIBILITY */
 
 .kts-footer a:focus-visible,
 .kts-footer button:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: 4px;
 }
 
-/* =========================================
-   LAPTOP RESPONSIVE
-========================================= */
+/* LAPTOP RESPONSIVE */
 
 @media (max-width: 1200px) {
 
@@ -967,19 +843,15 @@
     .kts-footer-column h3 {
         font-size: 20px;
     }
-
 }
 
-/* =========================================
-   TABLET RESPONSIVE
-========================================= */
+/* TABLET RESPONSIVE */
 
 @media (max-width: 1024px) {
 
     .kts-footer-grid {
         grid-template-columns:
             repeat(2, minmax(0, 1fr));
-
         gap: 40px;
     }
 
@@ -991,12 +863,9 @@
     .kts-footer-cta {
         padding: 40px 5%;
     }
-
 }
 
-/* =========================================
-   MOBILE RESPONSIVE
-========================================= */
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
 
@@ -1007,7 +876,6 @@
     .kts-footer-cta-content {
         flex-direction: column;
         align-items: flex-start;
-
         gap: 25px;
     }
 
@@ -1028,7 +896,6 @@
     .kts-footer-cta-button {
         width: 100%;
         justify-content: space-between;
-
         padding: 16px 22px;
     }
 
@@ -1037,11 +904,8 @@
     }
 
     .kts-footer-grid {
-        grid-template-columns:
-            minmax(0, 1fr);
-
+        grid-template-columns: minmax(0, 1fr);
         gap: 35px;
-
         padding-bottom: 35px;
     }
 
@@ -1064,9 +928,7 @@
     .kts-footer-bottom {
         flex-direction: column;
         align-items: center;
-
         text-align: center;
-
         gap: 15px;
     }
 
@@ -1074,10 +936,9 @@
         width: 200px;
         height: 90px;
     }
-
 }
 
-/* SMALL MOBILE */
+/* SMALL MOBILE RESPONSIVE */
 
 @media (max-width: 380px) {
 
@@ -1090,12 +951,9 @@
         padding: 15px 18px;
         gap: 15px;
     }
-
 }
 
-/* =========================================
-   REDUCED MOTION
-========================================= */
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -1114,5 +972,4 @@
     .kts-footer-contact:hover .kts-footer-icon {
         transform: none;
     }
-
 }
