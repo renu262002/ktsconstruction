@@ -10,8 +10,8 @@
     --kre-wine: #93415C;
     --kre-gold: #D4AF37;
     --kre-silver: #E8EBEF;
-    --kre-blue: #007BFF;
-    --kre-cyan: #00BFFF;
+    --kre-blue: #D4AF37;
+    --kre-cyan: #FFD700;
 
     --kre-gold-gradient: linear-gradient(
         180deg,
@@ -35,12 +35,12 @@
 
     --kre-blue-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 65%,
+        #C49A35 85%,
+        #FFF1A3 100%
     );
 
     width: 100%;
@@ -265,13 +265,15 @@
 
     background: var(--kre-blue-gradient);
 
-    border: 1px solid #67D6FF;
+    color: #350817;
 
-    text-shadow: 0 2px 3px #06234F;
+    border: 1px solid #FFF1A3;
+
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 6px rgba(0, 191, 255, 0.7),
-        0 0 15px rgba(0, 123, 255, 0.35),
+        0 0 6px rgba(255, 215, 0, 0.7),
+        0 0 15px rgba(212, 175, 55, 0.35),
         inset 0 1px 2px rgba(255, 255, 255, 0.7);
 }
 
@@ -329,11 +331,15 @@
 
     transform: translateY(-3px);
 
-    border-color: #A5EEFF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.7),
-        0 0 25px rgba(0, 123, 255, 0.3);
+        0 0 12px rgba(255, 215, 0, 0.7),
+        0 0 25px rgba(212, 175, 55, 0.3);
+}
+
+.kre-primary-button:hover {
+    color: #350817;
 }
 
 .kre-primary-button > span,
@@ -354,7 +360,7 @@
 
 .kre-text-link:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 /* =========================================
@@ -456,16 +462,16 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 10px #00BFFF;
+        0 0 10px #FFD700;
 
     animation:
         kreMovingLight 6s linear infinite;
@@ -507,7 +513,7 @@
 
 .kre-breadcrumb a:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kre-hero-content {
@@ -635,12 +641,12 @@
         #350817
     );
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 10px;
 
     box-shadow:
-        0 0 18px rgba(0, 191, 255, 0.25),
+        0 0 18px rgba(255, 215, 0, 0.25),
         0 15px 40px rgba(0, 0, 0, 0.3);
 }
 
@@ -733,10 +739,10 @@
 .kre-search-field input:focus,
 .kre-search-field select:focus {
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.25);
+        0 0 10px rgba(255, 215, 0, 0.25);
 }
 
 .kre-search-button {
@@ -872,10 +878,10 @@
 
     transform: translateY(-6px);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.35);
+        0 0 15px rgba(255, 215, 0, 0.35);
 }
 
 .kre-category-number {
@@ -923,14 +929,14 @@
 .kre-category-card:hover .kre-category-icon,
 .kre-category-card.active .kre-category-icon {
 
-    color: #FFFFFF;
+    color: #350817;
 
     background: var(--kre-blue-gradient);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px #007BFF;
+        0 0 12px #D4AF37;
 }
 
 .kre-category-card h3 {
@@ -974,11 +980,11 @@
 
 .kre-category-card:hover .kre-category-arrow {
 
-    color: #FFFFFF;
+    color: #350817;
 
     background: var(--kre-blue-gradient);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 }
 
 /* =========================================
@@ -1046,14 +1052,14 @@
 
 .kre-filter-button.active {
 
-    color: #FFFFFF;
+    color: #350817;
 
     background: var(--kre-blue-gradient);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.45);
+        0 0 10px rgba(255, 215, 0, 0.45);
 }
 
 .kre-reset-filter {
@@ -1069,7 +1075,7 @@
 
 .kre-reset-filter:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kre-property-count {
@@ -1134,10 +1140,10 @@
 
     transform: translateY(-6px);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.3);
+        0 0 15px rgba(255, 215, 0, 0.3);
 }
 
 .kre-property-image {
@@ -1238,18 +1244,18 @@
     width: 43px;
     height: 43px;
 
-    color: #FFFFFF;
+    color: #350817;
 
     background: var(--kre-blue-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 50%;
 
     font-size: 22px;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.5);
+        0 0 10px rgba(255, 215, 0, 0.5);
 }
 
 /* PROPERTY CONTENT */
@@ -1445,7 +1451,7 @@
     font-size: 12px;
 }
 
-/* BLUE HOVER LINE */
+/* GOLDEN HOVER LINE */
 
 .kre-card-line {
 
@@ -1459,12 +1465,12 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF
+        #D4AF37,
+        #FFF8D6,
+        #FFD700
     );
 
-    box-shadow: 0 0 10px #00BFFF;
+    box-shadow: 0 0 10px #FFD700;
 
     transition: width 0.5s ease;
 }
@@ -1759,10 +1765,10 @@
 
     transform: translateY(-5px);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.25);
+        0 0 15px rgba(255, 215, 0, 0.25);
 }
 
 .kre-service-top {
@@ -1800,11 +1806,11 @@
 
 .kre-service-card:hover .kre-service-icon {
 
-    color: #FFFFFF;
+    color: #350817;
 
     background: var(--kre-blue-gradient);
 
-    box-shadow: 0 0 10px #007BFF;
+    box-shadow: 0 0 10px #D4AF37;
 }
 
 .kre-service-top > span {
@@ -2009,7 +2015,7 @@
 
 .kre-process-card:hover .kre-process-number {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kre-process-content > span {
@@ -2089,14 +2095,14 @@
 
     height: 380px;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 8px;
 
     overflow: hidden;
 
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.25);
+        0 0 15px rgba(255, 215, 0, 0.25);
 }
 
 .kre-development-image img {
@@ -2276,7 +2282,7 @@
 
 .kre-contact-info a:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kre-contact-info p {
@@ -2333,15 +2339,15 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
-    box-shadow: 0 0 10px #00BFFF;
+    box-shadow: 0 0 10px #FFD700;
 
     animation:
         kreMovingLight 6s linear infinite;
@@ -2447,11 +2453,11 @@
 .kre-field select:focus,
 .kre-field textarea:focus {
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 0 3px rgba(0, 123, 255, 0.15),
-        0 0 10px rgba(0, 191, 255, 0.2);
+        0 0 0 3px rgba(212, 175, 55, 0.15),
+        0 0 10px rgba(255, 215, 0, 0.2);
 }
 
 .kre-field select option {
@@ -2500,7 +2506,7 @@
 
 .kre-reset-form:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kre-form-note {
@@ -2605,10 +2611,10 @@
         #350817
     );
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 10px rgba(0, 123, 255, 0.15);
+        0 0 10px rgba(212, 175, 55, 0.15);
 }
 
 .kre-faq-question {
@@ -2677,11 +2683,11 @@
 
 .kre-faq-item.active .kre-faq-toggle {
 
-    color: #FFFFFF;
+    color: #350817;
 
     background: var(--kre-blue-gradient);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 }
 
 .kre-faq-answer {
@@ -2840,7 +2846,7 @@
 
 .kre-final-contact a:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kre-final-location {
@@ -2915,12 +2921,12 @@
         #350817
     );
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 12px;
 
     box-shadow:
-        0 0 25px rgba(0, 191, 255, 0.3),
+        0 0 25px rgba(255, 215, 0, 0.3),
         0 20px 60px rgba(0, 0, 0, 0.5);
 
     overflow: hidden;
@@ -2983,11 +2989,11 @@
     width: 43px;
     height: 43px;
 
-    color: #FFFFFF;
+    color: #350817;
 
     background: var(--kre-blue-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 50%;
 
@@ -2995,12 +3001,12 @@
 
     line-height: 1;
 
-    box-shadow: 0 0 10px #007BFF;
+    box-shadow: 0 0 10px #D4AF37;
 }
 
 .kre-modal-close:hover {
 
-    box-shadow: 0 0 15px #00BFFF;
+    box-shadow: 0 0 15px #FFD700;
 }
 
 /* POPUP CONTENT */
@@ -3109,18 +3115,18 @@
 
     background: linear-gradient(
         145deg,
-        #06234F,
+        #49330C,
         #350817
     );
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 7px;
 }
 
 .kre-modal-price > span {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 
     font-size: 10px;
 
@@ -3153,7 +3159,7 @@
 .kts-realestate-page select:focus-visible,
 .kts-realestate-page textarea:focus-visible {
 
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
 
     outline-offset: 3px;
 }

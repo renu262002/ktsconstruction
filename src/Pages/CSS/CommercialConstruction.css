@@ -9,8 +9,8 @@
     --kcc-wine: #93415C;
     --kcc-gold: #D4AF37;
     --kcc-silver: #E8EBEF;
-    --kcc-blue: #007BFF;
-    --kcc-cyan: #00BFFF;
+    --kcc-metallic-gold: #D4AF37;
+    --kcc-glow-gold: #FFD700;
 
     --kcc-gold-gradient: linear-gradient(
         180deg,
@@ -32,14 +32,14 @@
         #FFFFFF 100%
     );
 
-    --kcc-blue-gradient: linear-gradient(
+    --kcc-gold-button-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 65%,
+        #C49A35 85%,
+        #FFF1A3 100%
     );
 
     width: 100%;
@@ -212,16 +212,18 @@
 
 .kcc-primary-button {
 
-    background: var(--kcc-blue-gradient);
+    background: var(--kcc-gold-button-gradient);
 
-    border: 1px solid #67D6FF;
+    color: #350817;
+
+    border: 1px solid #FFF1A3;
 
     text-shadow:
-        0 2px 3px #06234F;
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 6px rgba(0, 191, 255, 0.8),
-        0 0 15px rgba(0, 123, 255, 0.35),
+        0 0 6px rgba(255, 215, 0, 0.8),
+        0 0 15px rgba(212, 175, 55, 0.35),
         inset 0 1px 2px rgba(255, 255, 255, 0.8);
 }
 
@@ -280,11 +282,11 @@
 
     transform: translateY(-4px);
 
-    border-color: #A5EEFF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.8),
-        0 0 25px rgba(0, 123, 255, 0.35);
+        0 0 12px rgba(255, 215, 0, 0.8),
+        0 0 25px rgba(212, 175, 55, 0.35);
 }
 
 .kcc-primary-button > span,
@@ -301,6 +303,12 @@
 .kcc-outline-button:hover > span {
 
     transform: translate(3px, -3px);
+}
+
+/* GOLDEN PRIMARY BUTTON HOVER FOREGROUND */
+
+.kcc-primary-button:hover {
+    color: #350817;
 }
 
 /* TEXT LINK */
@@ -329,7 +337,7 @@
 
 .kcc-text-link:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kcc-text-link:hover > span {
@@ -454,7 +462,7 @@
     pointer-events: none;
 }
 
-/* ANIMATED BLUE LIGHT */
+/* ANIMATED GOLDEN LIGHT */
 
 .kcc-hero::after {
 
@@ -471,17 +479,17 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px #007BFF;
+        0 0 8px #FFD700,
+        0 0 15px #D4AF37;
 
     animation:
         kccMovingLight 6s linear infinite;
@@ -558,7 +566,7 @@
 
 .kcc-breadcrumb a:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kcc-hero-content {
@@ -947,10 +955,10 @@
 
     transform: translateY(-6px);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.25);
+        0 0 15px rgba(255, 215, 0, 0.25);
 }
 
 .kcc-building-image {
@@ -1125,10 +1133,10 @@
 
     transform: translateY(-5px);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 15px rgba(0, 123, 255, 0.25);
+        0 0 15px rgba(212, 175, 55, 0.25);
 }
 
 .kcc-solution-top {
@@ -1178,14 +1186,14 @@
 .kcc-solution-card:hover
 .kcc-solution-icon {
 
-    background: var(--kcc-blue-gradient);
+    background: var(--kcc-gold-button-gradient);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
-    color: #FFFFFF;
+    color: #350817;
 
     box-shadow:
-        0 0 10px #007BFF;
+        0 0 10px #D4AF37;
 }
 
 .kcc-solution-number {
@@ -1229,13 +1237,13 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF
+        #D4AF37,
+        #FFF8D6,
+        #FFD700
     );
 
     box-shadow:
-        0 0 8px #00BFFF;
+        0 0 8px #FFD700;
 
     transition: width 0.5s ease;
 }
@@ -1374,21 +1382,21 @@
 
 .kcc-process-tab.active {
 
-    background: var(--kcc-blue-gradient);
+    background: var(--kcc-gold-button-gradient);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
-    color: #FFFFFF;
+    color: #350817;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.45),
+        0 0 10px rgba(255, 215, 0, 0.45),
         inset 0 1px 2px rgba(255, 255, 255, 0.7);
 }
 
 .kcc-process-tab.active .kcc-tab-number,
 .kcc-process-tab.active .kcc-tab-arrow {
 
-    color: #FFFFFF;
+    color: #350817;
 }
 
 .kcc-process-tab.active .kcc-tab-arrow {
@@ -1577,18 +1585,18 @@
     width: 45px;
     height: 45px;
 
-    background: var(--kcc-blue-gradient);
+    background: var(--kcc-gold-button-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 50%;
 
     font-size: 23px;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.4);
+        0 0 8px rgba(255, 215, 0, 0.4);
 }
 
 .kcc-process-navigation button:disabled {
@@ -1850,10 +1858,10 @@
 
 .kcc-gallery-card:hover {
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.35);
+        0 0 12px rgba(255, 215, 0, 0.35);
 }
 
 .kcc-gallery-overlay {
@@ -1911,18 +1919,18 @@
 
     flex-shrink: 0;
 
-    background: var(--kcc-blue-gradient);
+    background: var(--kcc-gold-button-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 50%;
 
-    color: #FFFFFF;
+    color: #350817;
 
     font-size: 23px;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.5);
+        0 0 8px rgba(255, 215, 0, 0.5);
 }
 
 .kcc-gallery-content {
@@ -2062,12 +2070,12 @@
         #581C36
     );
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 10px;
 
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.35),
+        0 0 15px rgba(255, 215, 0, 0.35),
         0 15px 35px rgba(0, 0, 0, 0.25);
 }
 
@@ -2147,14 +2155,14 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     box-shadow:
-        0 0 8px #00BFFF;
+        0 0 8px #FFD700;
 }
 
 .kcc-estimate-panel p {
@@ -2241,10 +2249,10 @@
         #350817
     );
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 10px rgba(0, 123, 255, 0.15);
+        0 0 10px rgba(212, 175, 55, 0.15);
 }
 
 .kcc-faq-question {
@@ -2312,11 +2320,11 @@
 .kcc-faq-item.active
 .kcc-faq-toggle {
 
-    background: var(--kcc-blue-gradient);
+    background: var(--kcc-gold-button-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 }
 
 /* FAQ ANSWER EXPANSION */
@@ -2481,7 +2489,7 @@
 
 .kcc-final-contact a:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kcc-final-location {
@@ -2500,7 +2508,7 @@
 .kts-commercial-page a:focus-visible,
 .kts-commercial-page button:focus-visible {
 
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
 
     outline-offset: 3px;
 }

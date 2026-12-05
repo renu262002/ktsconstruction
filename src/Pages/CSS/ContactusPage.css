@@ -8,8 +8,8 @@
     --kcp-wine: #93415C;
     --kcp-gold: #D4AF37;
     --kcp-silver: #E8EBEF;
-    --kcp-blue: #007BFF;
-    --kcp-cyan: #00BFFF;
+    --kcp-blue: #D4AF37;
+    --kcp-cyan: #FFD700;
 
     --kcp-gold-gradient: linear-gradient(
         180deg,
@@ -21,12 +21,12 @@
 
     --kcp-blue-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #FFF1A3 65%,
+        #C49A35 85%,
+        #D4AF37 100%
     );
 
     width: 100%;
@@ -159,7 +159,7 @@
 }
 
 /* =========================================
-   GLOSSY BLUE BUTTON
+   GLOSSY GOLD BUTTON
 ========================================= */
 
 .kcp-primary-button,
@@ -193,16 +193,17 @@
 }
 
 .kcp-primary-button {
+    color: #350817;
     background: var(--kcp-blue-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     text-shadow:
-        0 2px 3px #06234F;
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 6px rgba(0, 191, 255, 0.8),
-        0 0 15px rgba(0, 123, 255, 0.35),
+        0 0 6px rgba(255, 215, 0, 0.8),
+        0 0 15px rgba(212, 175, 55, 0.35),
         inset 0 1px 2px rgba(255, 255, 255, 0.8);
 }
 
@@ -252,11 +253,11 @@
 
     transform: translateY(-4px);
 
-    border-color: #A5EEFF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.8),
-        0 0 25px rgba(0, 123, 255, 0.35);
+        0 0 12px rgba(255, 215, 0, 0.8),
+        0 0 25px rgba(212, 175, 55, 0.35);
 }
 
 .kcp-primary-button > span,
@@ -363,7 +364,7 @@
     z-index: -1;
 }
 
-/* BLUE LIGHT BORDER */
+/* GOLD LIGHT BORDER */
 
 .kcp-hero::after {
     content: "";
@@ -379,16 +380,16 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF;
+        0 0 8px #FFD700;
 
     animation:
         kcpMovingLight 6s linear infinite;
@@ -452,7 +453,7 @@
 }
 
 .kcp-breadcrumb a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 /* HERO GRID */
@@ -707,7 +708,7 @@
 }
 
 .kcp-strip-item a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kcp-strip-item p {
@@ -874,15 +875,15 @@
 
     background: var(--kcp-blue-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 50%;
 
-    color: #FFFFFF;
+    color: #350817;
 
     font-size: 23px;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.5);
+        0 0 10px rgba(255, 215, 0, 0.5);
 }
 
 .kcp-direct-contact h3 {
@@ -900,7 +901,7 @@
 }
 
 .kcp-direct-contact a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 /* =========================================
@@ -949,16 +950,16 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 10px #00BFFF;
+        0 0 10px #FFD700;
 
     animation:
         kcpMovingLight 6s linear infinite;
@@ -1120,11 +1121,11 @@
 .kcp-field textarea:focus {
     background: rgba(53, 8, 23, 0.9);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 0 3px rgba(0, 123, 255, 0.15),
-        0 0 10px rgba(0, 191, 255, 0.2);
+        0 0 0 3px rgba(212, 175, 55, 0.15),
+        0 0 10px rgba(255, 215, 0, 0.2);
 }
 
 /* =========================================
@@ -1162,7 +1163,7 @@
 }
 
 .kcp-reset:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kcp-form-privacy {
@@ -1301,12 +1302,12 @@
 .kcp-location-card:hover {
     background: rgba(88, 28, 54, 0.9);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     transform: translateY(-5px);
 
     box-shadow:
-        0 0 15px rgba(0, 123, 255, 0.25);
+        0 0 15px rgba(212, 175, 55, 0.25);
 }
 
 .kcp-location-number {
@@ -1403,7 +1404,7 @@
 }
 
 .kcp-location-actions a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 /* =========================================
@@ -1472,7 +1473,7 @@
 
 .kts-contact-page a:focus-visible,
 .kts-contact-page button:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: 4px;
 }
 
@@ -1966,7 +1967,7 @@
     overflow: hidden;
 
     box-shadow:
-        0 0 15px rgba(0, 123, 255, 0.2),
+        0 0 15px rgba(212, 175, 55, 0.2),
         0 15px 40px rgba(0, 0, 0, 0.25);
 }
 
@@ -1994,6 +1995,7 @@
 /* LOCATION ICON */
 
 .kcp-map-icon {
+    color: #350817;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2003,14 +2005,14 @@
 
     background: var(--kcp-blue-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 50%;
 
     font-size: 30px;
 
     box-shadow:
-        0 0 10px #00BFFF,
-        0 0 25px rgba(0, 123, 255, 0.4);
+        0 0 10px #FFD700,
+        0 0 25px rgba(212, 175, 55, 0.4);
 
     margin-bottom: 25px;
 
@@ -2088,7 +2090,7 @@
 }
 
 .kcp-map-contact a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 /* DIRECTIONS BUTTON */
@@ -2191,4 +2193,9 @@
     .kcp-map-icon {
         animation: none;
     }
+}
+
+/* Preserve dark text on the metallic gold primary button during hover. */
+.kcp-primary-button:hover {
+    color: #350817;
 }

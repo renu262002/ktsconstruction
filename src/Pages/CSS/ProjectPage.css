@@ -10,8 +10,8 @@
     --kpp-wine: #93415C;
     --kpp-gold: #D4AF37;
     --kpp-silver: #E8EBEF;
-    --kpp-blue: #007BFF;
-    --kpp-cyan: #00BFFF;
+    --kpp-blue: #D4AF37;
+    --kpp-cyan: #FFD700;
 
     --kpp-gold-gradient: linear-gradient(
         180deg,
@@ -35,12 +35,13 @@
 
     --kpp-blue-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 50%,
+        #C49A35 75%,
+        #D4AF37 90%,
+        #FFF1A3 100%
     );
 
     width: 100%;
@@ -202,15 +203,16 @@
 }
 
 .kpp-primary-button {
+    color: #350817;
     background: var(--kpp-blue-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
-    text-shadow: 0 2px 3px #06234F;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 5px rgba(0, 191, 255, 0.8),
-        0 0 15px rgba(0, 123, 255, 0.35),
+        0 0 5px rgba(255, 215, 0, 0.8),
+        0 0 15px rgba(212, 175, 55, 0.35),
         inset 0 1px 2px rgba(255, 255, 255, 0.8);
 }
 
@@ -260,11 +262,11 @@
 
     transform: translateY(-4px);
 
-    border-color: #A5EEFF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.8),
-        0 0 25px rgba(0, 123, 255, 0.35);
+        0 0 12px rgba(255, 215, 0, 0.8),
+        0 0 25px rgba(212, 175, 55, 0.35);
 }
 
 .kpp-primary-button > span,
@@ -367,7 +369,7 @@
     z-index: -1;
 }
 
-/* ANIMATED BLUE BORDER */
+/* ANIMATED GOLD BORDER */
 
 .kpp-hero::after {
     content: "";
@@ -383,17 +385,17 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px #007BFF;
+        0 0 8px #FFD700,
+        0 0 15px #D4AF37;
 
     animation:
         kppMovingLight 6s linear infinite;
@@ -456,7 +458,7 @@
 }
 
 .kpp-breadcrumb a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kpp-hero-content .kpp-label {
@@ -820,12 +822,12 @@
 .kpp-filter-button.active {
     background: var(--kpp-blue-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.55),
+        0 0 8px rgba(255, 215, 0, 0.55),
         inset 0 1px 2px rgba(255, 255, 255, 0.7);
 }
 
@@ -943,11 +945,11 @@
 
 .kpp-project-card:hover,
 .kpp-project-card:focus-within {
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.5),
-        0 0 25px rgba(0, 123, 255, 0.2);
+        0 0 12px rgba(255, 215, 0, 0.5),
+        0 0 25px rgba(212, 175, 55, 0.2);
 }
 
 .kpp-project-image {
@@ -1031,15 +1033,15 @@
 
     background: var(--kpp-blue-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 50%;
 
     font-size: 24px;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.6);
+        0 0 8px rgba(255, 215, 0, 0.6);
 
     transition:
         transform 0.4s ease,
@@ -1049,7 +1051,7 @@
 .kpp-expand-button:hover {
     transform: rotate(12deg);
 
-    box-shadow: 0 0 15px #00BFFF;
+    box-shadow: 0 0 15px #FFD700;
 }
 
 /* =========================================
@@ -1167,7 +1169,7 @@
 
     border: none;
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 
     font-size: 12px;
     font-weight: 600;
@@ -1202,13 +1204,13 @@
 
     background: linear-gradient(
         90deg,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF
+        #D4AF37,
+        #FFF8D6,
+        #FFD700
     );
 
     box-shadow:
-        0 0 10px #00BFFF;
+        0 0 10px #FFD700;
 
     transition: width 0.5s ease;
 }
@@ -1325,14 +1327,14 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #00BFFF,
+        #FFD700,
         #FFFFFF,
-        #00BFFF,
+        #FFD700,
         transparent
     );
 
     box-shadow:
-        0 0 10px #00BFFF;
+        0 0 10px #FFD700;
 }
 
 .kpp-statement-brand {
@@ -1422,7 +1424,7 @@
 }
 
 .kpp-contact a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kpp-location {
@@ -1497,7 +1499,7 @@
     overflow-x: hidden;
 
     box-shadow:
-        0 0 30px rgba(0, 123, 255, 0.25),
+        0 0 30px rgba(212, 175, 55, 0.25),
         0 15px 60px rgba(0, 0, 0, 0.45);
 
     animation:
@@ -1535,9 +1537,9 @@
 
     background: var(--kpp-blue-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 50%;
 
     font-size: 28px;
@@ -1545,7 +1547,7 @@
     z-index: 10;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.6);
+        0 0 10px rgba(255, 215, 0, 0.6);
 
     transition: transform 0.3s ease;
 }
@@ -1703,7 +1705,7 @@
 
 .kts-project-page a:focus-visible,
 .kts-project-page button:focus-visible {
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
     outline-offset: 4px;
 }
 
@@ -2204,4 +2206,9 @@
         transform: none;
     }
 
+}
+
+/* Maintain dark text on the gold primary button during hover. */
+.kpp-primary-button:hover {
+    color: #350817;
 }

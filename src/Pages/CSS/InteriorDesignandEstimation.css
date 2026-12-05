@@ -10,8 +10,8 @@
     --kid-wine: #93415C;
     --kid-gold: #D4AF37;
     --kid-silver: #E8EBEF;
-    --kid-blue: #007BFF;
-    --kid-cyan: #00BFFF;
+    --kid-metallic-gold: #D4AF37;
+    --kid-glow-gold: #FFD700;
 
     --kid-gold-gradient: linear-gradient(
         180deg,
@@ -33,14 +33,14 @@
         #FFFFFF 100%
     );
 
-    --kid-blue-gradient: linear-gradient(
+    --kid-gold-button-gradient: linear-gradient(
         180deg,
-        #50CFFF 0%,
-        #008CFF 12%,
-        #004B9E 35%,
-        #06234F 65%,
-        #06234F 85%,
-        #007BFF 100%
+        #FFF8D6 0%,
+        #FFE69A 12%,
+        #D4AF37 35%,
+        #E8C45D 65%,
+        #C49A35 85%,
+        #FFF1A3 100%
     );
 
     width: 100%;
@@ -207,16 +207,18 @@
 
 .kid-primary-button {
 
-    background: var(--kid-blue-gradient);
+    background: var(--kid-gold-button-gradient);
 
-    border: 1px solid #67D6FF;
+    color: #350817;
+
+    border: 1px solid #FFF1A3;
 
     text-shadow:
-        0 2px 3px #06234F;
+        0 1px 2px rgba(255, 255, 255, 0.45);
 
     box-shadow:
-        0 0 6px rgba(0, 191, 255, 0.8),
-        0 0 15px rgba(0, 123, 255, 0.35),
+        0 0 6px rgba(255, 215, 0, 0.8),
+        0 0 15px rgba(212, 175, 55, 0.35),
         inset 0 1px 2px rgba(255, 255, 255, 0.8);
 }
 
@@ -273,11 +275,11 @@
 
     transform: translateY(-4px);
 
-    border-color: #A5EEFF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.8),
-        0 0 25px rgba(0, 123, 255, 0.35);
+        0 0 12px rgba(255, 215, 0, 0.8),
+        0 0 25px rgba(212, 175, 55, 0.35);
 }
 
 .kid-primary-button > span,
@@ -316,7 +318,7 @@
 }
 
 .kid-text-link:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 /* =========================================
@@ -424,17 +426,17 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #007BFF,
-        #D5F8FF,
-        #00BFFF,
+        #D4AF37,
+        #FFF8D6,
+        #FFD700,
         transparent
     );
 
     background-size: 200% 100%;
 
     box-shadow:
-        0 0 8px #00BFFF,
-        0 0 15px #007BFF;
+        0 0 8px #FFD700,
+        0 0 15px #D4AF37;
 
     animation: kidMovingLight 6s linear infinite;
 
@@ -497,7 +499,7 @@
 }
 
 .kid-breadcrumb a:hover {
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kid-hero h1 {
@@ -872,10 +874,10 @@
 
     transform: translateY(-6px);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.25);
+        0 0 15px rgba(255, 215, 0, 0.25);
 }
 
 .kid-service-image {
@@ -1080,18 +1082,18 @@
 
 .kid-room-tab.active {
 
-    background: var(--kid-blue-gradient);
+    background: var(--kid-gold-button-gradient);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
-    color: #FFFFFF;
+    color: #350817;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.5);
+        0 0 10px rgba(255, 215, 0, 0.5);
 }
 
 .kid-room-tab.active > span {
-    color: #FFFFFF;
+    color: #350817;
 }
 
 /* ROOM DISPLAY */
@@ -1314,23 +1316,23 @@
     width: 43px;
     height: 43px;
 
-    background: var(--kid-blue-gradient);
+    background: var(--kid-gold-button-gradient);
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
     border-radius: 50%;
 
-    color: #FFFFFF;
+    color: #350817;
 
     font-size: 22px;
 
     box-shadow:
-        0 0 8px rgba(0, 191, 255, 0.4);
+        0 0 8px rgba(255, 215, 0, 0.4);
 }
 
 .kid-room-navigation button:hover {
 
     box-shadow:
-        0 0 12px #00BFFF;
+        0 0 12px #FFD700;
 }
 
 .kid-room-navigation > span {
@@ -1409,10 +1411,10 @@
 
     transform: translateY(-6px);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.25);
+        0 0 12px rgba(255, 215, 0, 0.25);
 }
 
 .kid-material-swatch {
@@ -1722,10 +1724,10 @@
 
 .kid-input-wrapper:focus-within {
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.3);
+        0 0 12px rgba(255, 215, 0, 0.3);
 }
 
 .kid-input-wrapper input {
@@ -1837,14 +1839,14 @@
 
     background: linear-gradient(
         145deg,
-        #06234F,
+        #49330C,
         #350817
     );
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 10px rgba(0, 191, 255, 0.35);
+        0 0 10px rgba(255, 215, 0, 0.35);
 }
 
 .kid-package-check {
@@ -1872,9 +1874,11 @@
 .kid-package.selected
 .kid-package-check {
 
-    background: var(--kid-blue-gradient);
+    background: var(--kid-gold-button-gradient);
 
-    border-color: #67D6FF;
+    color: #350817;
+
+    border-color: #FFF1A3;
 }
 
 .kid-package h4 {
@@ -1959,9 +1963,9 @@
 
 .kid-extra-option.selected {
 
-    background: rgba(6, 35, 79, 0.65);
+    background: rgba(73, 51, 12, 0.65);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 }
 
 .kid-extra-option input {
@@ -1971,7 +1975,7 @@
 
     flex-shrink: 0;
 
-    accent-color: #007BFF;
+    accent-color: #D4AF37;
 
     cursor: pointer;
 }
@@ -2036,12 +2040,12 @@
         #350817
     );
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 10px;
 
     box-shadow:
-        0 0 15px rgba(0, 191, 255, 0.25),
+        0 0 15px rgba(255, 215, 0, 0.25),
         0 15px 35px rgba(0, 0, 0, 0.25);
 }
 
@@ -2155,21 +2159,21 @@
 
     background: linear-gradient(
         145deg,
-        #06234F,
+        #49330C,
         #350817
     );
 
-    border: 1px solid #67D6FF;
+    border: 1px solid #FFF1A3;
 
     border-radius: 7px;
 
     box-shadow:
-        0 0 12px rgba(0, 191, 255, 0.25);
+        0 0 12px rgba(255, 215, 0, 0.25);
 }
 
 .kid-total > span {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 
     font-size: 10px;
     font-weight: 600;
@@ -2231,7 +2235,7 @@
 
 .kid-reset:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kid-estimate-disclaimer {
@@ -2430,15 +2434,15 @@
 .kid-process-step:hover
 .kid-process-number {
 
-    background: var(--kid-blue-gradient);
+    background: var(--kid-gold-button-gradient);
 
-    color: #FFFFFF;
+    color: #350817;
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
         0 0 0 5px #350817,
-        0 0 12px #007BFF;
+        0 0 12px #D4AF37;
 }
 
 .kid-process-content {
@@ -2540,10 +2544,10 @@
         #350817
     );
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 
     box-shadow:
-        0 0 10px rgba(0, 123, 255, 0.15);
+        0 0 10px rgba(212, 175, 55, 0.15);
 }
 
 .kid-faq-question {
@@ -2611,11 +2615,11 @@
 .kid-faq-item.active
 .kid-faq-toggle {
 
-    color: #FFFFFF;
+    color: #350817;
 
-    background: var(--kid-blue-gradient);
+    background: var(--kid-gold-button-gradient);
 
-    border-color: #67D6FF;
+    border-color: #FFF1A3;
 }
 
 .kid-faq-answer {
@@ -2778,7 +2782,7 @@
 
 .kid-final-contact a:hover {
 
-    color: #A5EEFF;
+    color: #FFF1A3;
 }
 
 .kid-final-location {
@@ -2798,7 +2802,7 @@
 .kts-interior-page button:focus-visible,
 .kts-interior-page input:focus-visible {
 
-    outline: 3px solid #A5EEFF;
+    outline: 3px solid #FFF1A3;
 
     outline-offset: 3px;
 }
@@ -3636,4 +3640,8 @@
 
     }
 
+}
+/* Maintain contrast on the golden primary button during hover. */
+.kid-primary-button:hover {
+    color: #350817;
 }
